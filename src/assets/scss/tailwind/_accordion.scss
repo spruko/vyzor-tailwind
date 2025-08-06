@@ -1,0 +1,414 @@
+@use "variables";
+.hs-accordion-button {
+    @apply text-defaulttextcolor bg-customwhite py-3 px-4 text-[0.85rem] font-medium;
+    &:not(.collapsed) {
+        @apply text-defaulttextcolor bg-defaultbackground shadow-none;
+    }
+    &:focus {
+        @apply border-primary/3 shadow-none;
+    }
+    &:after,&:not(.collapsed)::after {
+        @apply bg-none;
+    }
+    &:after {
+        @apply bg-defaultbackground text-defaulttextcolor content-["\EA78"] font-[remixicon] text-[1rem] flex items-center justify-center rounded-[3.125rem];
+    }
+}    
+.hs-accordion-body {
+    @apply text-textmuted py-3 px-4 text-[0.8125rem];
+}
+.hs-accordion-item {
+    @apply text-defaulttextcolor bg-customwhite border border-defaultborder;
+}
+.accordions-items-seperate {
+    .hs-accordion-item:not(:first-of-type) {
+        @apply mt-2;
+    }
+    .hs-accordion-item {
+        @apply border-t border-t-defaultborder rounded-defaultradius overflow-hidden;
+    }
+}
+.hs-accordion-item:last-of-type {
+    @apply rounded-ee-[0.35rem] rounded-es-[0.35rem];
+}
+.hs-accordion-item:first-of-type {
+    @apply rounded-ss-[0.35rem] rounded-se-[0.35rem];
+}
+/* Start:: light colored accordions */
+.hs-accordion {
+    &.accordion-primary {
+        .hs-accordion-button {
+            @apply bg-primary/10 text-primary; 
+            &:after { 
+                @apply bg-primary text-white;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-secondary {
+        .hs-accordion-button {
+            @apply bg-secondary/10 text-secondary;
+            &:after { 
+                @apply bg-secondary text-white;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-success {
+        .hs-accordion-button {
+            @apply bg-success/10 text-success;
+            &:after { 
+                @apply bg-success text-white;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-danger {
+        .hs-accordion-button {
+            @apply bg-danger/10 text-danger;
+            &:after { 
+                @apply bg-danger text-white;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-warning {
+        .hs-accordion-button {
+            @apply bg-warning/10 text-warning;
+            &:after { 
+                @apply bg-warning text-white;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-info {
+        .hs-accordion-button {
+            @apply bg-info/10 text-info;
+            &:after { 
+                @apply bg-info text-white;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+}
+/* End:: light colored accordions */
+
+/* Start:: solid colored accordions */
+.hs-accordion {
+    &.accordion-solid-primary {
+        .hs-accordion-button {
+            @apply bg-primary text-white;
+            &:after { 
+                @apply bg-customwhite text-primary;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-solid-secondary {
+        .hs-accordion-button {
+            @apply bg-secondary text-white;
+            &:after { 
+                @apply bg-customwhite text-secondary;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-solid-success {
+        .hs-accordion-button {
+            @apply bg-success text-white;
+            &:after { 
+                @apply bg-customwhite text-success;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-solid-danger {
+        .hs-accordion-button {
+            @apply bg-danger text-white;
+            &:after { 
+                @apply bg-customwhite text-danger;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-solid-warning {
+        .hs-accordion-button {
+            @apply bg-warning text-white;
+            &:after { 
+                @apply bg-customwhite text-warning;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+    &.accordion-solid-info {
+        .hs-accordion-button {
+            @apply bg-info text-white;
+            &:after { 
+                @apply bg-customwhite text-info;
+            }
+            &.collapsed {
+                @apply bg-customwhite text-defaulttextcolor;
+                &:after { 
+                    @apply bg-defaultbackground text-defaulttextcolor;
+                }
+            }
+        }
+    }
+}
+/* End:: solid colored accordions */
+
+/* Start:: border colors */
+.hs-accordion {
+    &.accordion-border-primary {
+        .hs-accordion-item {
+            @apply border border-primary;
+        }
+        .hs-accordion-button {
+            @apply bg-customwhite text-primary border-b-0;
+            &:after { 
+                @apply bg-customwhite text-primary border border-primary;
+            }
+            &:not(.collapsed) {
+                @apply border-b border-b-primary;
+            }
+        }
+    }
+    &.accordion-border-secondary {
+        .hs-accordion-item {
+            @apply border border-secondary;
+        }
+        .hs-accordion-button {
+            @apply bg-customwhite text-secondary border-b-0;
+            &:after { 
+                @apply bg-customwhite text-secondary border border-secondary;
+            }
+            &:not(.collapsed) {
+                @apply border-b border-b-secondary;
+            }
+        }
+    }
+    &.accordion-border-success {
+        .hs-accordion-item {
+            @apply border border-success;
+        }
+        .hs-accordion-button {
+            @apply bg-customwhite text-success border-b-0;
+            &:after { 
+                @apply bg-customwhite text-success border border-success;
+            }
+            &:not(.collapsed) {
+                @apply border-b border-b-success;
+            }
+        }
+    }
+    &.accordion-border-danger {
+        .hs-accordion-item {
+            @apply border border-danger;
+        }
+        .hs-accordion-button {
+            @apply bg-customwhite text-danger border-b-0;
+            &:after { 
+                @apply bg-customwhite text-danger border border-danger;
+            }
+            &:not(.collapsed) {
+                 @apply border-b border-b-danger;
+            }
+        }
+    }
+    &.accordion-border-warning {
+        .hs-accordion-item {
+             @apply border border-e-warning;
+        }
+        .hs-accordion-button {
+             @apply bg-customwhite text-warning border-b-0;
+            &:after { 
+                 @apply bg-customwhite text-warning border border-warning;
+            }
+            &:not(.collapsed) {
+                 @apply  border-b border-b-warning;
+            }
+        }
+    }
+    &.accordion-border-info {
+        .hs-accordion-item {
+             @apply border border-info;
+        }
+        .hs-accordion-button {
+             @apply bg-customwhite text-info border-b-0;
+            &:after { 
+                 @apply  bg-customwhite text-info border border-info;
+            }
+            &:not(.collapsed) {
+                 @apply  border-b border-b-info;
+            }
+        }
+    }
+}
+/* End:: border colors */
+
+/* Start:: no icon */
+.hs-accordion {
+    &.accordionicon-none {
+        .hs-accordion-button:after {
+           @apply hidden;
+        }
+    }
+}
+/* Start:: no icon */
+
+/* Start:: left aligned icon */
+.hs-accordion {
+    &.accordionicon-left {
+        .hs-accordion-button {
+            @apply ps-10;
+            &:after {
+                @apply absolute start-[0.625rem];
+            }
+        }
+    }
+}
+/* End:: left aligned icon */
+
+/* Start:: custom icons */
+.hs-accordion {
+    &.accordion-customicon1 {
+        .hs-accordion-button {
+            &:after {
+                @apply content-["\EA13"] font-[remixicon];
+            }
+            &:not(.collapsed)::after {
+                content: "\F1AF";
+                @apply font-[remixicon];
+            }
+        }
+    }
+}
+/* End:: custom icons */
+
+/* Start:: customized accordion */
+.customized-accordion {
+    .hs-accordion-item{
+        &.custom-accordion-primary {
+            .hs-accordion-button {
+                @apply bg-primary/1 border-s-[0.25rem] border-s-primary/60;
+                &:after {
+                    @apply bg-primary/60 text-white;
+                }
+            }
+            .hs-accordion-body {
+                @apply bg-primary/10 pt-0 border-s-[0.25rem] border-s-primary/60;
+            }
+        }
+        &.custom-accordion-secondary {
+            .hs-accordion-button {
+                @apply bg-secondary/10 border-s-[0.25rem] border-s-secondary/60;
+                &:after {
+                    @apply bg-secondary/60 text-white;
+                }
+            }
+            .hs-accordion-body {
+                @apply bg-secondary/10 pt-0 border-s-[0.25rem] border-s-secondary/60;
+            }
+        }
+        &.custom-accordion-warning {
+            .hs-accordion-button {
+                @apply bg-warning/10 border-s-[0.25rem] border-s-warning/60;
+                &:after {
+                    @apply bg-warning/60 text-white;
+                }
+            }
+            .hs-accordion-body {
+                @apply bg-warning/10 pt-0 border-s-[0.25rem] border-s-warning/60;
+            }
+        }
+        &.custom-accordion-info {
+            .hs-accordion-button {
+                @apply bg-info/10 border-s-[0.25rem] border-s-info/60;
+                &:after {
+                    @apply bg-info/60 text-white;
+                }
+            }
+            .hs-accordion-body {
+                @apply bg-info/10 pt-0 border-s-[0.25rem] border-s-info/60;
+            }
+        }
+        &.custom-accordion-success {
+            .hs-accordion-button {
+                @apply bg-success/10 border-s-[0.25rem] border-s-success/60;
+                &:after {
+                    @apply bg-success/60 text-white;
+                }
+            }
+            .hs-accordion-body {
+                @apply bg-success/10 pt-0 border-s-[0.25rem] border-s-success;
+            }
+        }
+        &.custom-accordion-danger {
+            .hs-accordion-button {
+                @apply bg-danger/10 border-s-[0.25rem] border-s-danger/60;
+                &:after {
+                    @apply bg-danger/60 text-white;
+                }
+            }
+            .hs-accordion-body {
+                @apply bg-danger/10 pt-0 border-s-[0.25rem] border-s-danger/60;
+            }
+        }
+    }
+}
+/* End:: customized accordion */

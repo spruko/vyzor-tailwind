@@ -1,0 +1,1095 @@
+@SPK@include("partials/mainhead.html")
+
+<link rel="stylesheet" href="../assets/libs/swiper/swiper-bundle.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Stocks</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Dashboards</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Stocks</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start:: row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-12 col-span-12">
+                        <h6 class="font-semibold mb-3">My Portfolio</h6>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="swiper stocks-swiper">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="box mb-0">
+                                                <div class="box-body">
+                                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                                        <div class="flex flex-grow-1 items-center">
+                                                            <div class="me-2 leading-none">
+                                                                <span class="avatar avatar-md">
+                                                                    <img src="../assets/images/media/apps/apple.png" alt="" class="invert-1">
+                                                                </span>
+                                                            </div>
+                                                            <div class="leading-none">
+                                                                <span class="block text-defaulttextcolo font-medium">Apple</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-[12px] text-end">
+                                                            <span class="uppercase font-semibold">AAPL</span>
+                                                            <span class="text-success block">+1.50<i class="ti ti-arrow-bear-right"></i></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="flex items-end justify-between">
+                                                        <div>
+                                                            <span class="block !text-textmuted text-[12px]">Current Value</span>
+                                                            <h6 class="font-semibold mb-0">244.60 USD</h6>
+                                                        </div>
+                                                        <div id="apple-stock-chart"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="box mb-0">
+                                                <div class="box-body">
+                                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                                        <div class="flex flex-grow-1 items-center">
+                                                            <div class="me-2 leading-none">
+                                                                <span class="avatar avatar-md">
+                                                                    <img src="../assets/images/media/apps/google.png" alt="" class="invert-1">
+                                                                </span>
+                                                            </div>
+                                                            <div class="leading-none">
+                                                                <span class="block text-defaulttextcolo font-medium">Alphabet</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-[12px] text-end">
+                                                            <span class="uppercase font-semibold">GOOGL</span>
+                                                            <span class="text-danger block">-5.25<i class="ti ti-arrow-bear-right"></i></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="flex items-end justify-between">
+                                                        <div>
+                                                            <span class="block !text-textmuted text-[12px]">Current Value</span>
+                                                            <h6 class="font-semibold mb-0">185.23 USD</h6>
+                                                        </div>
+                                                        <div id="alphabet-stock-chart"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="box mb-0">
+                                                <div class="box-body">
+                                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                                        <div class="flex flex-grow-1 items-center">
+                                                            <div class="me-2 leading-none">
+                                                                <span class="avatar avatar-md">
+                                                                    <img src="../assets/images/media/apps/microsoft.png" alt="" class="invert-1">
+                                                                </span>
+                                                            </div>
+                                                            <div class="leading-none">
+                                                                <span class="block text-defaulttextcolo font-medium">Microsoft Corp</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-[12px] text-end">
+                                                            <span class="uppercase font-semibold">MSFT</span>
+                                                            <span class="text-success block">+2.30%<i class="ti ti-arrow-bear-right"></i></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="flex items-end justify-between">
+                                                        <div>
+                                                            <span class="block !text-textmuted text-[12px]">Current Value</span>
+                                                            <h6 class="font-semibold mb-0">408.43 USD</h6>
+                                                        </div>
+                                                        <div id="microsoft-stock-chart"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="box mb-0">
+                                                <div class="box-body">
+                                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                                        <div class="flex flex-grow-1 items-center">
+                                                            <div class="me-2 leading-none">
+                                                                <span class="avatar avatar-md">
+                                                                    <img src="../assets/images/media/apps/amazon.png" alt="" class="invert-1">
+                                                                </span>
+                                                            </div>
+                                                            <div class="leading-none">
+                                                                <span class="block text-defaulttextcolo font-medium">Amazon.com Inc</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-[12px] text-end">
+                                                            <span class="uppercase font-semibold">AMZN</span>
+                                                            <span class="text-danger block">-10.50%<i class="ti ti-arrow-bear-right"></i></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="flex items-end justify-between">
+                                                        <div>
+                                                            <span class="block !text-textmuted text-[12px]">Current Value</span>
+                                                            <h6 class="font-semibold mb-0">228.68 USD</h6>
+                                                        </div>
+                                                        <div id="amazon-stock-chart"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="box mb-0">
+                                                <div class="box-body">
+                                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                                        <div class="flex flex-grow-1 items-center">
+                                                            <div class="me-2 leading-none">
+                                                                <span class="avatar avatar-md">
+                                                                    <img src="../assets/images/media/apps/tesla.png" alt="" class="invert-1">
+                                                                </span>
+                                                            </div>
+                                                            <div class="leading-none">
+                                                                <span class="block text-defaulttextcolo font-medium">Tesla Inc</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-[12px] text-end">
+                                                            <span class="uppercase font-semibold">TSLA</span>
+                                                            <span class="text-success block">+8.00%<i class="ti ti-arrow-bear-right"></i></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="flex items-end justify-between">
+                                                        <div>
+                                                            <span class="block !text-textmuted text-[12px]">Current Value</span>
+                                                            <h6 class="font-semibold mb-0">355.84 USD</h6>
+                                                        </div>
+                                                        <div id="tesla-stock-chart"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="box mb-0">
+                                                <div class="box-body">
+                                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                                        <div class="flex flex-grow-1 items-center">
+                                                            <div class="me-2 leading-none">
+                                                                <span class="avatar avatar-md">
+                                                                    <img src="../assets/images/media/apps/meta.png" alt="" class="invert-1">
+                                                                </span>
+                                                            </div>
+                                                            <div class="leading-none">
+                                                                <span class="block text-defaulttextcolo font-medium">Meta Platforms Inc.</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-[12px] text-end">
+                                                            <span class="uppercase font-semibold">META</span>
+                                                            <span class="text-danger block">-3.20%<i class="ti ti-arrow-bear-right"></i></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="flex items-end justify-between">
+                                                        <div>
+                                                            <span class="block !text-textmuted text-[12px]">Current Value</span>
+                                                            <h6 class="font-semibold mb-0">736.67 USD</h6>
+                                                        </div>
+                                                        <div id="meta-stock-chart"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="box mb-0">
+                                                <div class="box-body">
+                                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                                        <div class="flex flex-grow-1 items-center">
+                                                            <div class="me-2 leading-none">
+                                                                <span class="avatar avatar-md">
+                                                                    <img src="../assets/images/media/apps/nvidia.png" alt="" class="invert-1">
+                                                                </span>
+                                                            </div>
+                                                            <div class="leading-none">
+                                                                <span class="block text-defaulttextcolo font-medium">NVIDIA Corporation</span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="text-[12px] text-end">
+                                                            <span class="uppercase font-semibold">NVDA</span>
+                                                            <span class="text-success block">+5.75%<i class="ti ti-arrow-bear-right"></i></span>
+                                                        </div>
+                                                    </div>
+                                                    <div class="flex items-end justify-between">
+                                                        <div>
+                                                            <span class="block !text-textmuted text-[12px]">Current Value</span>
+                                                            <h6 class="font-semibold mb-0">138.85 USD</h6>
+                                                        </div>
+                                                        <div id="nvidia-stock-chart"></div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-1 -->
+
+                <!-- Start:: row-2 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-9 col-span-12">
+                        <div class="box">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Portfolio Analysis
+                                </div>
+                                <div class="ti-btn-group !border-0 p-0 gap-0"> 
+                                    <a href="javascript:void(0);" class="ti-btn ti-btn-sm ti-btn-primary-light m-0 !rounded-e-none">1H</a> 
+                                    <a href="javascript:void(0);" class="ti-btn ti-btn-sm ti-btn-primary-light m-0 !rounded-none">6H</a> 
+                                    <a href="javascript:void(0);" class="ti-btn ti-btn-sm ti-btn-primary-light m-0 !rounded-none">12H</a> 
+                                    <a href="javascript:void(0);" class="ti-btn ti-btn-sm ti-btn-primary m-0 !rounded-s-none">1D</a> 
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div class="flex items-center gap-3 p-3 rounded border border-defaultborder border-dashed flex-wrap">
+                                    <div>
+                                        <span class="avatar avatar-lg avatar-rounded">
+                                            <img src="../assets/images/media/apps/apple.png" alt="" class="invert-1">
+                                        </span>
+                                    </div>
+                                    <div class="flex-grow-1">
+                                        <span class="block font-semibold">Apple Inc</span>
+                                        <span class="font-medium text-[13px] !text-textmuted">AAPL</span>
+                                    </div>
+                                    <div class="text-end">
+                                        <div class="flex items-center mb-1 gap-2">
+                                            <span class="badge bg-success rounded-pill"><i class="ti ti-arrow-narrow-up me-1"></i>0.54%</span>
+                                            <h4 class="font-semibold mb-0">$1,63,340</h4>
+                                        </div>
+                                        <span class="text-[13px] !text-textmuted">Last Updated 12:24pm</span>
+                                    </div>
+                                </div>
+                                <div id="portfolio-analysis"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-3 col-span-12">
+                        <div class="box">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    My Watchlist
+                                </div>
+                                <a href="javascript:void(0);" class="!text-textmuted text-[13px]">View All</a>
+                            </div>
+                            <div class="box-body">
+                                <ul class="list-unstyled stocks-watchlist">
+                                    <li>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md p-1">
+                                                    <img src="../assets/images/media/apps/apple.png" alt="" class="invert-1">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="block font-semibold">Apple Inc</span>
+                                                <span class="text-[13px] !text-textmuted">AAPL</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="font-semibold block">$189.32</span>
+                                                <span class="badge bg-danger-transparent">-0.78%</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md p-1">
+                                                    <img src="../assets/images/media/apps/tesla.png" alt="" class="invert-1">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="block font-semibold">Tesla Inc</span>
+                                                <span class="text-[13px] !text-textmuted">TSLA</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="font-semibold block">$342.15</span>
+                                                <span class="badge bg-success-transparent">+1.45%</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md p-1">
+                                                    <img src="../assets/images/media/apps/microsoft.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="block font-semibold">Microsoft Corp</span>
+                                                <span class="text-[13px] !text-textmuted">MSFT</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="font-semibold block">$408.97</span>
+                                                <span class="badge bg-success-transparent">+0.62%</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md p-1">
+                                                    <img src="../assets/images/media/apps/amazon.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="block font-semibold">Amazon.com Inc</span>
+                                                <span class="text-[13px] !text-textmuted">AMZN</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="font-semibold block">$156.48</span>
+                                                <span class="badge bg-danger-transparent">-0.23%</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md p-1">
+                                                    <img src="../assets/images/media/apps/nvidia.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="block font-semibold">NVIDIA Corp</span>
+                                                <span class="text-[13px] !text-textmuted">NVDA</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="font-semibold block">$732.20</span>
+                                                <span class="badge bg-success-transparent">+2.14%</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md p-1">
+                                                    <img src="../assets/images/media/apps/meta.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="block font-semibold">Meta Platforms Inc</span>
+                                                <span class="text-[13px] !text-textmuted">META</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="font-semibold block">$678.56</span>
+                                                <span class="badge bg-danger-transparent">-1.35%</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md p-1">
+                                                    <img src="../assets/images/media/apps/google.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="block font-semibold">Alphabet Inc</span>
+                                                <span class="text-[13px] !text-textmuted">GOOGL</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="font-semibold block">$138.75</span>
+                                                <span class="badge bg-success-transparent">+0.89%</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md p-1">
+                                                    <img src="../assets/images/media/apps/alibaba.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="block font-semibold">Alibaba Group</span>
+                                                <span class="text-[13px] !text-textmuted">BABA</span>
+                                            </div>
+                                            <div class="text-end">
+                                                <span class="font-semibold block">$104.23</span>
+                                                <span class="badge bg-danger-transparent">-0.47%</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-2 -->
+
+                <!-- Start:: row-3 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-12 col-span-12">
+                        <h6 class="font-semibold mb-3">
+                            Trending Stocks :
+                        </h6>
+                        <div class="grid grid-cols-12 gap-x-6">
+                            <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 sm:col-span-12 col-span-12">
+                                <div class="p-3 box border  border-defaultborder bg-white rounded">
+                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                        <div class="flex flex-grow-1 items-center">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-rounded bg-light p-2">
+                                                    <i class="bi bi-apple !text-textmuted text-[18px]"></i>
+                                                </span>
+                                            </div>
+                                            <div class="leading-none">
+                                                <span class="font-semibold block mb-2 text-defaulttextcolo">Apple</span>
+                                                <span class="block !text-textmuted text-[12px]">$12,289.44</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-success text-[12px] text-end">
+                                            <span class="block">0.14%<i class="ti ti-arrow-bear-right"></i></span>
+                                            <span class="block">+$1,780.80</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-light flex-grow-1">Short</button>
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-primary-light flex-grow-1">Buy</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 sm:col-span-12 col-span-12">
+                                <div class="p-3 box border  border-defaultborder bg-white rounded">
+                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                        <div class="flex flex-grow-1 items-center">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-rounded bg-light p-2">
+                                                    <i class="bi bi-currency-bitcoin text-warning text-[18px]"></i>
+                                                </span>
+                                            </div>
+                                            <div class="leading-none">
+                                                <span class="font-semibold block mb-2 text-defaulttextcolo">Bitcoin</span>
+                                                <span class="block !text-textmuted text-[12px]">$58,151.02</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-success text-[12px] text-end">
+                                            <span class="block">2.14%<i class="ti ti-arrow-bear-right"></i></span>
+                                            <span class="block">+$5,745.62</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-light flex-grow-1">Short</button>
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-primary-light flex-grow-1">Buy</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 sm:col-span-12 col-span-12">
+                                <div class="p-3 box border  border-defaultborder bg-white rounded">
+                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                        <div class="flex flex-grow-1 items-center">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-rounded bg-light p-2">
+                                                    <i class="bi bi-card-list text-success text-[18px]"></i>
+                                                </span>
+                                            </div>
+                                            <div class="leading-none">
+                                                <span class="font-semibold block mb-2 text-defaulttextcolo">Tesla</span>
+                                                <span class="block !text-textmuted text-[12px]">$14,452.36</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-success text-[12px] text-end">
+                                            <span class="block">4.02%<i class="ti ti-arrow-bear-right"></i></span>
+                                            <span class="block">+$4,125.63</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-light flex-grow-1">Short</button>
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-primary-light flex-grow-1">Buy</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 sm:col-span-12 col-span-12">
+                                <div class="p-3 box border  border-defaultborder bg-white rounded">
+                                    <div class="flex gap-2 flex-wrap items-center justify-between mb-3">
+                                        <div class="flex flex-grow-1 items-center">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-rounded bg-light p-2">
+                                                    <i class="bi bi-gift text-primary text-[18px]"></i>
+                                                </span>
+                                            </div>
+                                            <div class="leading-none">
+                                                <span class="font-semibold block mb-2 text-defaulttextcolo">Amazon</span>
+                                                <span class="block !text-textmuted text-[12px]">$63,251.11</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-success text-[12px] text-end">
+                                            <span class="block">5.14%<i class="ti ti-arrow-bear-right"></i></span>
+                                            <span class="block">+$936.30</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-light flex-grow-1">Short</button>
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-primary-light flex-grow-1">Buy</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 sm:col-span-12 col-span-12">
+                                <div class="p-3 box border  border-defaultborder bg-white rounded">
+                                    <div class="flex flex-wrap items-center justify-between mb-3">
+                                        <div class="flex flex-grow-1 items-center">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-rounded bg-light p-2">
+                                                    <i class="bi bi-truck text-danger text-[18px]"></i>
+                                                </span>
+                                            </div>
+                                            <div class="leading-none">
+                                                <span class="font-semibold block mb-2 text-defaulttextcolo">Aliexpress</span>
+                                                <span class="block !text-textmuted text-[12px]">$5,401.50</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-success text-[12px] text-end">
+                                            <span class="block">3.32%<i class="ti ti-arrow-bear-right"></i></span>
+                                            <span class="block">+$4,360.65</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-light flex-grow-1">Short</button>
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-primary-light flex-grow-1">Buy</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 sm:col-span-12 col-span-12">
+                                <div class="p-3 box border  border-defaultborder bg-white rounded">
+                                    <div class="flex flex-wrap items-center justify-between mb-3">
+                                        <div class="flex flex-grow-1 items-center">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-rounded bg-light p-2">
+                                                    <i class="bi bi-phone text-secondary text-[18px]"></i>
+                                                </span>
+                                            </div>
+                                            <div class="leading-none">
+                                                <span class="font-semibold block mb-2 text-defaulttextcolo">Samsung</span>
+                                                <span class="block !text-textmuted text-[12px]">$10,732.12</span>
+                                            </div>
+                                        </div>
+                                        <div class="text-success text-[12px] text-end">
+                                            <span class="block">1.24%<i class="ti ti-arrow-bear-right"></i></span>
+                                            <span class="block">+$3,221.29</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-light flex-grow-1">Short</button>
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-primary-light flex-grow-1">Buy</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-3 -->
+
+                <!-- Start:: row-4 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-3 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Recent Activities
+                                </div>
+                                <a href="javascript:void(0);" class="text-[12px] !text-textmuted py-1 tag-link"> View All<i
+                                        class="ti ti-arrow-narrow-right ms-1"></i> </a>
+                            </div>
+                            <div class="box-body">
+                                <ul class="list-unstyled stocks-recent-activities-list">
+                                    <li>
+                                        <div class="flex gap-2 flex-wrap items-start justify-between mb-2">
+                                            <div class="flex flex-grow-1 items-center">
+                                                <div class="me-2">
+                                                    <span class="avatar avatar-md p-1">
+                                                        <img src="../assets/images/media/apps/apple.png" alt=""
+                                                            class="invert-1">
+                                                    </span>
+                                                </div>
+                                                <div class="leading-none">
+                                                    <span class="font-semibold block mb-2 text-defaulttextcolo">Apple Inc</span>
+                                                    <span class="!text-textmuted">AAPL</span>
+                                                </div>
+                                            </div>
+                                            <div class="font-medium text-[14px] text-end">
+                                                <span class="block">+$5,000</span>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="progress progress-xs progress-animate">
+                                                <div class="progress-bar progress-bar-animated bg-primary progress-bar-striped progress-bar-animated"
+                                                    style="width: 85%;"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div
+                                            class="flex gap-2 flex-wrap items-start justify-between mb-2">
+                                            <div class="flex flex-grow-1 items-center">
+                                                <div class="me-2">
+                                                    <span class="avatar avatar-md p-1">
+                                                        <img src="../assets/images/media/apps/microsoft.png" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="leading-none">
+                                                    <span class="font-semibold block mb-2 text-defaulttextcolo">Microsoft Corp</span>
+                                                    <span class="!text-textmuted">MSFT</span>
+                                                </div>
+                                            </div>
+                                            <div class="font-medium text-[14px] text-end">
+                                                <span class="block">+$11,246</span>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="progress progress-xs progress-animate">
+                                                <div class="progress-bar progress-bar-animated bg-secondary progress-bar-striped progress-bar-animated"
+                                                    style="width: 80%;"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div
+                                            class="flex gap-2 flex-wrap items-start justify-between mb-2">
+                                            <div class="flex flex-grow-1 items-center">
+                                                <div class="me-2">
+                                                    <span class="avatar avatar-md p-1">
+                                                        <img src="../assets/images/media/apps/nvidia.png" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="leading-none">
+                                                    <span class="font-semibold block mb-2 text-defaulttextcolo">NVIDIA Corp</span>
+                                                    <span class="!text-textmuted">NVDA</span>
+                                                </div>
+                                            </div>
+                                            <div class="font-medium text-[14px] text-end">
+                                                <span class="block">+$1,566</span>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="progress progress-xs progress-animate">
+                                                <div class="progress-bar progress-bar-animated bg-success progress-bar-striped progress-bar-animated"
+                                                    style="width: 50%;"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div
+                                            class="flex gap-2 flex-wrap items-start justify-between mb-2">
+                                            <div class="flex flex-grow-1 items-center">
+                                                <div class="me-2">
+                                                    <span class="avatar avatar-md p-1">
+                                                        <img src="../assets/images/media/apps/amazon.png" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="leading-none">
+                                                    <span class="font-semibold block mb-2 text-defaulttextcolo">Amazon.com Inc</span>
+                                                    <span class="!text-textmuted">AMZN</span>
+                                                </div>
+                                            </div>
+                                            <div class="font-medium text-[14px] text-end">
+                                                <span class="block">$23,855</span>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="progress progress-xs progress-animate">
+                                                <div class="progress-bar progress-bar-animated bg-warning progress-bar-striped progress-bar-animated"
+                                                    style="width: 60%;"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div
+                                            class="flex gap-2 flex-wrap items-start justify-between mb-2">
+                                            <div class="flex flex-grow-1 items-center">
+                                                <div class="me-2">
+                                                    <span class="avatar avatar-md p-1">
+                                                        <img src="../assets/images/media/apps/google.png" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="leading-none">
+                                                    <span class="font-semibold block mb-2 text-defaulttextcolo">Alphabet Inc</span>
+                                                    <span class="!text-textmuted">GOOGL</span>
+                                                </div>
+                                            </div>
+                                            <div class="font-medium text-[14px] text-end">
+                                                <span class="block">+$6,274</span>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="progress progress-xs progress-animate">
+                                                <div class="progress-bar progress-bar-animated bg-info progress-bar-striped progress-bar-animated"
+                                                    style="width: 70%;"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div
+                                            class="flex gap-2 flex-wrap items-start justify-between mb-2">
+                                            <div class="flex flex-grow-1 items-center">
+                                                <div class="me-2">
+                                                    <span class="avatar avatar-md p-1">
+                                                        <img src="../assets/images/media/apps/tesla.png" alt="" class="invert-1">
+                                                    </span>
+                                                </div>
+                                                <div class="leading-none">
+                                                    <span class="font-semibold block mb-2 text-defaulttextcolo">Tesla Inc</span>
+                                                    <span class="!text-textmuted">TSLA</span>
+                                                </div>
+                                            </div>
+                                            <div class="font-medium text-[14px] text-end">
+                                                <span class="block">+$8,643</span>
+                                            </div>
+                                        </div>
+                                        <div>
+                                            <div class="progress progress-xs progress-animate">
+                                                <div class="progress-bar progress-bar-animated bg-danger progress-bar-striped progress-bar-animated"
+                                                    style="width: 50%;"></div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-9 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    My Stocks
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <div>
+                                        <input class="form-control form-control-sm" type="text"
+                                            placeholder="Search Here" aria-label=".form-control-sm example">
+                                    </div>
+                                    <div class="hs-dropdown ti-dropdown">
+                                        <a href="javascript:void(0);"
+                                            class="ti-btn ti-btn-primary ti-btn-sm ti-btn-wave waves-effect waves-light"
+                                            data-bs-toggle="dropdown" aria-expanded="false"> Sort By<i
+                                                class="ri-arrow-down-s-line align-middle ms-1 inline-block"></i>
+                                        </a>
+                                        <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu">
+                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);">New</a></li>
+                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);">Popular</a></li>
+                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);">Relevant</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box-body !p-0">
+                                <div class="table-responsive">
+                                <table class="table text-nowrap ti-custom-table ti-custom-table-head">
+                                    <thead>
+                                        <tr>
+                                            <th scope="col">S.No</th>
+                                            <th scope="col">Name</th>
+                                            <th scope="col">Price</th>
+                                            <th scope="col">Date Invested</th>
+                                            <th scope="col">Market Cap</th>
+                                            <th scope="col">Price Change</th>
+                                            <th scope="col">Volume</th>
+                                            <th scope="col">Actions</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td>
+                                                <div class="flex items-start gap-3"> 
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-sm">
+                                                            <img src="../assets/images/media/apps/apple.png" alt="" class="invert-1">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1 leading-none">  <a href="javascript:void(0);"
+                                                            class="block mb-1 text-[14px] font-medium">Apple Inc</a>
+                                                        <span class="block text-[12px] !text-textmuted">AAPL</span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td> $244.60 </td>
+                                            <td> <span class="!text-textmuted">Jan 15, 2025</span> </td>
+                                            <td> 2.5 Trillion USD </td>
+                                            <td> <span class="badge bg-success-transparent text-success">+3.51% </span>
+                                            </td>
+                                            <td>18.5M </td>
+                                            <td>
+                                                <div class="ti-btn-list flex"> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm"> 
+                                                            <i class="bi bi-pencil-square"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Edit </span> 
+                                                        </button> 
+                                                    </div> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm"> 
+                                                            <i class="bi bi-trash"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Delete </span> 
+                                                        </button> 
+                                                    </div> 
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>2</td>
+                                            <td>
+                                                <div class="flex items-start gap-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-sm">
+                                                            <img src="../assets/images/media/apps/nvidia.png" alt="">
+                                                        </span>
+                                                    </div> 
+                                                    <div class="flex-grow-1 leading-none">  <a href="javascript:void(0);"
+                                                            class="block mb-1  text-[14px] font-medium">NVIDIA Corp</a> <span
+                                                            class="block text-[12px] !text-textmuted">NVDA</span> </div>
+                                                </div>
+                                            </td>
+                                            <td> $138.85 </td>
+                                            <td> <span class="!text-textmuted">Feb 10, 2025</span> </td>
+                                            <td> 1.1 Trillion USD </td>
+                                            <td> <span class="badge bg-danger-transparent  text-danger">-3.51% </span>
+                                            </td>
+                                            <td> 20.2M </td>
+                                            <td>
+                                                <div class="ti-btn-list flex"> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm"> 
+                                                            <i class="bi bi-pencil-square"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Edit </span> 
+                                                        </button> 
+                                                    </div> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm"> 
+                                                            <i class="bi bi-trash"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Delete </span> 
+                                                        </button> 
+                                                    </div> 
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>3</td>
+                                            <td>
+                                                <div class="flex items-start gap-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-sm bg-success-transparent"> 
+                                                            <img src="../assets/images/media/apps/amazon.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1 leading-none">  <a href="javascript:void(0);"
+                                                            class="block mb-1  text-[14px] font-medium">Amazon.com Inc</a> <span
+                                                            class="block text-[12px] !text-textmuted">AMZN</span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td> $228.68 </td>
+                                            <td> <span class="!text-textmuted">Nov 5, 2024</span> </td>
+                                            <td> 1.7 Trillion USD </td>
+                                            <td> <span class="badge bg-success-transparent text-success">+0.72% </span>
+                                            </td>
+                                            <td>30.3M </td>
+                                            <td>
+                                                <div class="ti-btn-list flex"> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm"> 
+                                                            <i class="bi bi-pencil-square"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Edit </span> 
+                                                        </button> 
+                                                    </div> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm"> 
+                                                            <i class="bi bi-trash"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Delete </span> 
+                                                        </button> 
+                                                    </div> 
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>4</td>
+                                            <td>
+                                                <div class="flex items-start gap-3"> 
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-sm">
+                                                            <img src="../assets/images/media/apps/microsoft.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1 leading-none">  <a href="javascript:void(0);"
+                                                            class="block mb-1  text-[14px] font-medium">Microsoft Corp</a> <span
+                                                            class="block text-[12px] !text-textmuted">MSFT</span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td> $408.43 </td>
+                                            <td> <span class="!text-textmuted">Aug 20, 2024</span> </td>
+                                            <td> 3.0 Trillion USD </td>
+                                            <td> <span class="badge bg-danger-transparent  text-danger">-1.11%</span>
+                                            </td>
+                                            <td> 25.6M </td>
+                                            <td>
+                                                <div class="ti-btn-list flex"> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm"> 
+                                                            <i class="bi bi-pencil-square"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Edit </span> 
+                                                        </button> 
+                                                    </div> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm"> 
+                                                            <i class="bi bi-trash"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Delete </span> 
+                                                        </button> 
+                                                    </div> 
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>5</td>
+                                            <td>
+                                                <div class="flex items-start gap-3"> 
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-sm"> 
+                                                            <img src="../assets/images/media/apps/google.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1 leading-none">  <a href="javascript:void(0);"
+                                                            class="block mb-1  text-[14px] font-medium">Alphabet Inc</a> <span
+                                                            class="block text-[12px] !text-textmuted">GOOGL</span> </div>
+                                                </div>
+                                            </td>
+                                            <td> $185.23 </td>
+                                            <td> <span class="!text-textmuted">Dec 3, 2024</span> </td>
+                                            <td> 1.8 Trillion USD </td>
+                                            <td> <span class="badge bg-success-transparent  text-success">+0.96% </span>
+                                            </td>
+                                            <td> 15.7M</td>
+                                            <td>
+                                                <div class="ti-btn-list flex"> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm"> 
+                                                            <i class="bi bi-pencil-square"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Edit </span> 
+                                                        </button> 
+                                                    </div> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm"> 
+                                                            <i class="bi bi-trash"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Delete </span> 
+                                                        </button> 
+                                                    </div> 
+                                                </div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td>6</td>
+                                            <td>
+                                                <div class="flex items-start gap-3"> 
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-sm"> 
+                                                            <img src="../assets/images/media/apps/tesla.png" alt="" class="invert-1">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1 leading-none">  <a href="javascript:void(0);"
+                                                            class="block mb-1  text-[14px] font-medium">Tesla Inc</a>
+                                                        <span class="block text-[12px] !text-textmuted">TSLA</span>
+                                                    </div>
+                                                </div>
+                                            </td>
+                                            <td> $355.84 </td>
+                                            <td> <span class="!text-textmuted">Jan 10, 2025</span> </td>
+                                            <td> 710 Billion USD </td>
+                                            <td> <span class="badge bg-danger-transparent  text-danger">-0.06%</span>
+                                            </td>
+                                            <td> 22.4M </td>
+                                            <td>
+                                                <div class="ti-btn-list flex"> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm"> 
+                                                            <i class="bi bi-pencil-square"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Edit </span> 
+                                                        </button> 
+                                                    </div> 
+                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm"> 
+                                                            <i class="bi bi-trash"></i> 
+                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Delete </span> 
+                                                        </button> 
+                                                    </div> 
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                                </div>
+                            </div>
+                            <div class="box-footer border-t-0">
+                                <div class="flex items-center">
+                                    <div> Showing 6 Entries <i class="bi bi-arrow-right !ms-2 font-semibold"></i> </div>
+                                    <div class="!ms-auto">
+                                        <nav aria-label="Page navigation" class="pagination-style-4">
+                                            <ul class="ti-pagination !border-0 !mb-0">
+                                                <li class="page-item disabled"> <a class="page-link !text-textmuted !border-0 !text-[14px]"
+                                                        href="javascript:void(0);"> Prev </a> </li>
+                                                <li class="page-item active bg-primary"><a class="page-link !text-white !text-[14px]"
+                                                        href="javascript:void(0);">1</a></li>
+                                                <li class="page-item"><a class="page-link !border-0 !text-[14px]"
+                                                        href="javascript:void(0);">2</a></li>
+                                                <li class="page-item"> <a class="page-link text-primary !border-0 !text-[14px]"
+                                                        href="javascript:void(0);"> next </a> </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-4 -->
+
+            </div>
+        </div> 
+        <!-- End::app-content -->
+
+
+       @SPK@include("partials/footer.html")
+        <!-- @SPK@include("partials/responsive-search-modal.html") -->
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    <!-- Apex Charts JS -->
+    <script src="../assets/libs/apexcharts/apexcharts.min.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="../assets/libs/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Stocks Dashboard --> 
+    <script src="../assets/js/stocks-dashboard.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+ 
+    <!-- @SPK@include("partials/custom_switcherjs.html") -->
+    
+</body>
+
+</html> 

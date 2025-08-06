@@ -1,0 +1,268 @@
+@use "variables";
+[data-nav-layout="horizontal"] {
+    @media (min-width: 992px) {
+        &[data-theme-mode="light"],&[data-theme-mode="dark"] {
+            .app-sidebar .side-menu__item{
+                &.active,&:hover {
+                    @apply bg-transparent;
+                }
+            }
+        }
+        .app-sidebar {
+            @apply shadow-none;
+        }
+        .app-sidebar .side-menu__icon {
+            @apply text-[0.9rem] w-[0.9rem] h-[0.9rem]
+        }
+        .sidemenu-layout-styles {
+           @apply hidden;
+        }
+        .main-menu {
+            @apply flex transition-all duration-[0.05s] ease-[ease];
+            &.container {
+                @apply inline-flex;
+            }
+            // @apply flex-wrap // To enable wrap version of horizontal
+        }
+        .app-sidebar .slide-menu.child1 .side-menu__item, .app-sidebar .slide-menu.child2 .side-menu__item {
+            @apply py-[0.45rem] px-4;
+        }
+        .side-menu__label .badge {
+            @apply hidden;
+        }
+        .mega-menu {
+            @apply columns-3 ;
+        }
+        .app-header {
+            @apply ps-0 z-[104] shadow-none;
+            .header-search-bar {
+                @apply ms-5;
+            }
+        }
+        .app-content {
+            @apply min-h-[calc(100vh_-_10.5rem)] mt-36 ms-0;
+            > .container-fluid {
+                @apply w-[94%] ms-auto me-auto;
+            }
+        }
+        .app-sidebar {
+            .main-sidebar,
+            .simplebar-mask {
+                @apply overflow-visible;
+            }
+            .main-menu > .slide {
+                @apply my-0 mx-[.1875rem];
+            }
+            .main-sidebar {
+                @apply shadow-none;
+            }
+            .slide-menu{
+                &.child1,&.child2,&.child3 {
+                    .side-menu__item:before {
+                        @apply hidden;
+                    }
+                }
+            } 
+        }
+        .simplebar-offset {
+            position: inherit !important; 
+        }
+        .simplebar-wrapper {
+            @apply w-full;
+        }
+        .main-sidebar .simplebar-vertical {
+            @apply invisible;
+        }
+        .main-sidebar,
+        .main-header-container {
+            @apply w-[94%] my-0 mx-auto;
+        }
+        .horizontal-logo {
+            @apply block py-4 px-0;
+            @media (min-width: 992px) {
+                .header-logo {
+                    img {
+                        @apply h-7 leading-7
+                    }
+                    .desktop-logo {
+                        @apply block;
+                    }
+                    .desktop-dark,
+                    .toggle-logo,
+                    .toggle-dark {
+                        @apply hidden;
+                    }
+                }
+            }
+        }
+        .main-header-container .sidemenu-toggle {
+            @apply hidden;
+        }
+        .app-sidebar {
+            @apply w-full h-auto border-t border-t-menubordercolor top-[4.25rem];
+            .slide-menu.child1,
+            .slide-menu.child2,
+            .slide-menu.child3 {
+                li {
+                    @apply ps-2;
+                }
+                .side-menu__item:before {
+                    @apply top-4;
+                }
+            }
+            .simplebar-content {
+                @apply p-0 overflow-hidden;
+            }
+            .simplebar-content-wrapper {
+                @apply overflow-visible h-auto;
+            }
+            .main-sidebar {
+                @apply h-12 p-0;
+            }
+            .slide.has-sub .slide-menu {
+                &.child1 {
+                    @apply start-6 py-[.1875rem] px-0;
+                }
+                &.child2,
+                &.child3 {
+                    @apply end-full py-[.1875rem] px-0;
+                }
+                &.active {
+                    @apply start-auto end-auto;
+                }
+            }
+            .slide-menu.child1 {
+                @apply absolute;
+            }
+            .side-menu__item {
+                @apply w-full flex rounded-none p-[0.92rem];
+            }
+            .side-menu__angle {
+                @apply end-1 block;
+            }
+            .side-menu__icon {
+                @apply end-1 mb-0;
+            }
+            .slide.has-sub .slide-menu.child1 {
+                @apply bg-menubg top-full min-w-48;
+            }
+            .slide {
+                @apply p-0;
+            }
+            .slide-menu {
+                &.child1 {
+                    .slide.has-sub,.slide {
+                        @apply w-full flex py-0 px-[.1875rem] rounded-se-none rounded-ee-none rounded-es-sm rounded-ss-sm;
+                    }
+                }
+                &.child2,
+                &.child3 {
+                    @apply rounded-sm;
+                }
+            }
+            .slide,.slide.has-sub {
+               @apply static;
+                .slide-menu {
+                    &.child1,&.child2,&.child3 {
+                        @apply shadow-[0_0_.375rem_rgba(0,0,0,0.1)];
+                    }
+                }
+            }
+            .main-menu {
+                @apply mb-0;
+            }
+        }
+        .main-sidebar-header {
+            @apply hidden;
+        }
+        .main-sidebar {
+            @apply mt-0 pb-12;
+        }
+        .slide__category {
+            @apply hidden;
+        }
+        /* horizontal arrows */
+        .main-menu-container .slide-left {
+            @apply start-[1.438rem];
+        }
+        .main-menu-container .slide-left,
+        .main-menu-container .slide-right {
+            @apply absolute top-[0.563rem] text-white flex items-center justify-center z-[1] cursor-pointer border border-defaultborder rounded-[3.125rem];
+        }
+
+        .main-menu-container .slide-left,
+        .main-menu-container .slide-right {
+            @apply absolute top-[0.313rem] p-1.5 text-white flex items-center justify-center z-[1] cursor-pointer border border-defaultborder bg-white;
+        }
+
+        .main-menu-container {
+            .slide-right {
+                @apply end-[-2%];
+            }
+            .slide-left {
+                  @apply start-[-2%];
+            }
+        }
+        &[page-style="classic"] {
+            .app-sidebar {
+                @apply border border-defaultborder;
+            }
+        }
+        &[dir="rtl"] {
+            .main-menu-container {
+                .slide-right,.slide-left {
+                    @apply rotate-180;
+                }
+            }
+        }
+        &[data-menu-styles="transparent"][data-theme-mode="dark"][data-icon-overlay="open"] .app-sidebar:hover {
+            @apply backdrop-blur-[0px];
+        }
+        &[data-page-style="modern"] {
+        .app-sidebar {
+                @apply border border-headerbordercolor;
+            }
+        }
+        &[data-menu-styles="transparent"][data-theme-mode="dark"] {
+            .app-sidebar {
+                @apply backdrop-blur-[30px];
+            }
+        }
+        &[data-nav-style="menu-click"],
+        &[data-nav-style="menu-hover"],
+        &[data-nav-style="icon-click"],
+        &[data-nav-style="icon-hover"] {
+          .app-sidebar {
+            .slide.has-sub .slide-menu {
+                &.child1 {
+                    &.force-left {
+                      @apply start-0;
+                    }
+                    
+                }
+              &.child2,
+              &.child3 {
+                &.force-left {
+                      @apply start-full;
+                }
+              }
+            }
+          }
+        }
+    }
+    .doublemenu_bottom-menu{
+        @apply hidden;
+    }
+}
+@media (max-width: 991.98px) {
+    [data-nav-layout=horizontal] {
+        .horizontal-logo .header-logo img {
+            @apply h-7 leading-7;
+        }
+        &[data-menu-position="scrollable"] {
+            .app-sidebar {
+                @apply h-full;
+            }
+        }
+    } 
+}

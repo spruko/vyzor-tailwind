@@ -1,0 +1,243 @@
+@use "variables";
+/* Start:: mail-app */
+.main-mail-container {
+  @apply relative overflow-hidden;
+}
+.mail-navigation,
+.total-mails {
+  @apply bg-customwhite h-[calc(100vh_-_14rem)] overflow-hidden rounded-defaultradius;
+}
+.mail-info-body {
+  @apply max-h-[calc(100vh_-_3.75rem)];
+}
+.mail-msg,.mail-user-container {
+  @apply cursor-pointer;
+}
+.mail-msg-content {
+  @apply overflow-hidden text-ellipsis;
+//   display: -webkit-box;
+//   -webkit-line-clamp: 1;
+//   -webkit-box-orient: vertical;
+}
+@media (min-width: 1400px) and (max-width: 1489.98px) {
+  .responsive-mail-action-icons {
+    .dropdown {
+      @apply block;
+    }
+    .close-button {
+      @apply hidden;
+    }
+  }
+  .mail-action-icons {
+    @apply hidden;
+  }
+}
+@media (max-width: 1399.98px) {
+  .responsive-mail-action-icons {
+    @apply block flex;
+  }
+  .mail-action-icons {
+    @apply hidden;
+  }
+}
+@media (min-width: 1489px) {
+  .responsive-mail-action-icons {
+    @apply hidden;
+  }
+}
+@media (max-width: 991.98px) {
+  .mail-navigation {
+    @apply w-full;
+  }
+}
+@media (min-width: 992px) {
+  .mail-navigation {
+    @apply min-w-[20rem] max-w-[20rem];
+  }
+}
+.total-mails {
+  @apply w-full;
+  .total-mails-header {
+    @apply py-3 px-5;
+  }
+  .mail-messages {
+   @apply max-h-[calc(100vh_-_18.4rem)];
+    li {
+        @apply border-b-defaultborder pt-[1.1rem] pb-2.5 px-5 border-b  border-l-2 border-l-transparent border-solid;
+      &.active {
+        @apply bg-primary/50 border-l-2 border-l-primary border-solid;
+      }
+      &:last-child {
+        @apply border-b-0;
+      }
+      .avatar.mail-msg-avatar {
+        @apply w-8 h-8;
+        &.online:before,
+        &.offline:before {
+          @apply w-[0.55rem] h-[0.55rem];
+        }
+      }
+    }
+    .mail-starred {
+      i {
+        @apply text-lg;
+      }
+      i {
+         @apply opacity-50 text-textmuted;
+      }
+      &.true {
+        i {
+          @apply opacity-100 text-warning;
+        }
+      }
+    }
+    .mail-important {
+      i {
+        @apply text-xl leading-none;
+      }
+      i {
+        @apply opacity-50 text-textmuted;
+      }
+      &.true {
+        i {
+          @apply opacity-100 text-primary;
+        }
+      }
+    }
+  }
+}
+.mail-navigation {
+  ul.mail-main-nav {
+     @apply max-h-[calc(100vh_-_17.5rem)] p-4 mb-0;
+    li {
+      @apply rounded-defaultradius font-medium p-2 mb-1; 
+      &:last-child {
+        @apply mb-0;
+      }                                 
+      div {
+        @apply text-textmuted;
+        svg {
+          @apply fill-textmuted;
+        }
+      }
+      &.active {
+        @apply bg-primary/10;
+        div {
+          @apply text-primary font-semibold;
+        }
+      }
+      &:hover {
+        div {
+          @apply text-primary;
+          svg {
+            @apply fill-primary;
+          }
+        }
+      }
+    }
+  }
+}
+@media (min-width: 576px) {
+  .mail-msg-content {
+    @apply w-full;
+  }
+}
+@media (max-width: 575.98px) {
+  .mail-msg-content {
+    @apply max-w-[180px];
+  }
+}
+.mails-information {
+  @apply w-full;
+  .mail-info-header {
+    @apply p-3 border-b border-solid border-b-defaultborder;
+  }
+  .mail-info-footer {
+    @apply mt-4;
+  }
+  .mail-attachment {
+     @apply w-48 h-11 border flex items-center p-1 rounded-defaultradius border-solid border-defaultborder;
+    .attachment-icon {
+      svg,
+      i {
+        @apply w-6 h-6 text-[2rem] me-2;
+      }
+    }
+    .attachment-name {
+      @apply max-w-[7rem] inline-block text-xs font-medium;
+    }
+  }
+}
+.mail-reply {
+  .ql-toolbar.ql-snow .ql-formats {
+     @apply my-[5px];
+  }
+}
+#mail-compose-editor {
+  .ql-editor {
+   @apply min-h-[12.62rem];
+  }
+}
+.mail-compose {
+  .ql-toolbar.ql-snow .ql-formats {
+    @apply my-[5px];
+  }
+}
+.ti-offcanvas.ti-offcanvas-right.mail-info-offcanvas {
+  @apply w-[40rem];
+}
+.mail-menu-icon svg {
+  @apply w-[20px] h-[20px];
+}
+.mail-messages .table tbody tr {
+  @apply border-l-2 border-l-transparent border-solid;
+  &.mail-selected {
+    @apply border-l-2 border-l-primary border-solid;
+    td {
+      @apply bg-defaultbackground;
+    }
+  }
+}
+#mail-reply-editor.ql-container {
+  @apply max-h-[150px] overflow-y-scroll;
+}
+.mail-reply .ql-toolbar {
+    @apply border-b-0;
+    border-bottom: 0px !important
+}
+/* End:: mail-app */
+
+/* Start:: mail-settings */
+.mail-notification-settings,.mail-security-settings {
+  @apply w-[60%];
+}
+@media (max-width: 575.98px) {
+  #account-settings {
+    .btn-group label {
+      @apply text-[0.625rem];
+    }
+  }
+}
+
+.choices__list--dropdown .choices__item--selectable,
+.choices__list[aria-expanded] .choices__item--selectable {
+  @apply p-2.5;
+}
+.choices__list--dropdown .choices__item--selectable::after,
+.choices__list[aria-expanded] .choices__item--selectable::after {
+  @apply hidden;
+}
+.mail-sesttings-tab {
+  li {
+    @apply flex items-center gap-[0.5rem] m-1;
+    svg {
+      @apply w-[20px] h-[20px] fill-defaulttextcolor text-defaulttextcolor;
+    }
+    &.active,&:hover {
+      svg {
+        @apply fill-primary text-primary;
+      }
+    }
+  }
+}
+/* End:: mail-settings */

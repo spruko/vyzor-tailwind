@@ -1,0 +1,29 @@
+@use "variables";
+[data-vertical-style="closed"] {
+    &[data-toggled="close-menu-close"] {
+        .app-sidebar {
+            @apply hidden;
+        }
+        @media (min-width: 992px) {
+            .app-content {
+                @apply ms-0;
+            }
+            .app-header {
+                @apply ps-0;
+            }
+        }    
+    }    
+    &[data-toggled="close-menu-open"] {
+        .app-sidebar {
+           @apply block;
+        }
+        @media (min-width: 992px) {
+            .app-content {
+                @apply ms-64;
+            }
+            .app-header {
+                @apply ps-64;
+            }
+        }    
+    }    
+}

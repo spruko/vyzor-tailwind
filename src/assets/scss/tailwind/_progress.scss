@@ -1,0 +1,135 @@
+@use "variables";
+.progress {
+  @apply bg-light h-[0.75rem] rounded-sm flex w-full;
+}
+.progress-stacked {
+  @apply bg-light;
+}
+.progress-bar {
+  @apply text-white;
+}
+
+@keyframes progress-animate {
+  0% {
+    width:0;
+  }
+}
+.progress-animate {
+  @apply relative rounded-[0.625rem] ;
+  .progress-bar {
+    @apply relative rounded-[0.625rem];
+  }
+}
+/* Start:: progressbar-height */
+.progress,.progress-stacked {
+    &.progress-xs {
+        @apply h-[5px];
+    }
+    &.progress-sm {
+        @apply h-2;
+    }
+    &.progress-lg {
+       @apply h-4;
+    }
+    &.progress-xl {
+        @apply h-5;
+    }
+}
+/* End:: progressbar-height */
+/* Start:: custom-progress */
+.progress-custom {
+   @apply overflow-visible relative;
+    .progress-bar {
+        @apply relative overflow-visible;
+        & {
+            @apply after:content-[""] after:w-[1.15rem] after:h-[1.15rem] after:rounded-[50%] after:bg-white shadow-[0_0.313rem_0.313rem-primary/20] after:absolute after:-end-[0.375rem] after:-top-[0.375rem] after:border-[0.25rem] after:border-primary;
+        }
+        &.bg-secondary:after {
+            @apply border-[0.25rem] border-secondary shadow-[0_0.313rem_0.313rem-secondary/20]
+        }
+        &.bg-warning:after {
+           @apply border-[0.25rem] border-warning shadow-[0_0.313rem_0.313rem-warniborder-warning/20]
+        }
+        &.bg-info {
+            @apply after:border-[0.25rem] after:border-info after:shadow-[0_0.313rem_0.313rem-info/20]
+        }
+        &.bg-success:after {
+            @apply border-[0.25rem] border-success shadow-[0_0.313rem_0.313rem-success/20]
+        }
+        &.bg-danger:after {
+            @apply border-[0.25rem] border-danger shadow-[0_0.313rem_0.313rem-danger/20]
+        }
+    }
+    .progress-bar-title{
+        @apply py-[0.313rem] px-[0.625rem] m-0 bg-primary rounded-se-[0.313rem] rounded-ee-none rounded-es-none rounded-ss-[0.313rem] text-[0.625rem] font-medium text-white uppercase absolute -top-[0.438rem] start-0 z-[1];
+        & {
+            @apply  after:content-[""] after:absolute after:top-[0] after:-end-[1.063rem] after:border-t-[0.688rem] after:border-t-transparent after:border-s-[1.063rem] after:border-s-primary after:border-b-[0.688rem] after:border-b-transparent
+        }
+        &.bg-secondary {
+            @apply bg-secondary;
+            & {
+                @apply after:border-s-[1.063rem] after:border-s-secondary;
+            }
+        }
+        &.bg-success {
+           @apply bg-success;
+            & {
+                @apply after:border-s-[1.063rem] after:border-s-success;
+            }
+        }
+        &.bg-warning {
+            @apply bg-warning;
+            & {
+                @apply after:border-s-[1.063rem] after:border-s-warning;
+            }
+        }
+        &.bg-danger {
+            @apply bg-danger;
+            & {
+                @apply after:border-s-[1.063rem] after:border-s-danger;
+            }
+        }
+        &.bg-info {
+            @apply bg-info;
+            & {
+                @apply after:border-s-[1.063rem] after:border-s-info;
+            }
+        }
+    }
+    .progress-bar-value{
+        @apply w-[1.875rem] h-5 leading-5 rounded-[0.188rem] bg-primary shadow-[0_0.313rem_0.313rem_rgba(0,0,0,.4)] text-[0.625rem] font-normal text-white text-center absolute bottom-6 -end-[0.688rem];
+        &:after{
+            @apply after:content-[""] after:border-t-[0.438rem] after:border-t-primary after:border-s-[0.438rem] after:border-s-transparent after:absolute after:-bottom-[0.375rem] after:start-[28%];
+        }
+        &.bg-secondary {
+            @apply bg-secondary;
+            & {
+                @apply after:border-t-[0.438rem] after:border-t-secondary;
+            }
+        }
+        &.bg-success {
+            @apply bg-success;
+            & {
+                @apply after:border-t-[0.438rem] after:border-t-secondary;
+            }
+        }
+        &.bg-warning {
+            @apply bg-success;
+            & {
+                @apply after:border-t-[0.438rem] after:border-t-warning;
+            }
+        }
+        &.bg-danger {
+            @apply bg-danger;
+            & {
+                @apply after:border-t-[0.438rem] after:border-t-danger;
+            }
+        }
+        &.bg-info {
+            @apply bg-info;
+            & {
+                @apply after:border-t-[0.438rem] after:border-t-info;
+            }
+        }
+    }
+}

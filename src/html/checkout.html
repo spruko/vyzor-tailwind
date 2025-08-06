@@ -1,0 +1,365 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Checkout</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Dashboards</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Ecommerce</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Checkout</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="container">
+                    <div class="grid grid-cols-12 gap-x-6">
+                        <div class="xl:col-span-8 col-span-12">
+                            <div class="box">
+                                <div class="box-body">
+                                    <h5 class="mb-3">
+                                        Personal Info
+                                    </h5>
+                                    <div class="grid grid-cols-12 gap-x-6 gap-y-4">
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="text" class="form-control" id="firstName" placeholder="First Name">
+                                        </div>
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="text" class="form-control" id="lastName" placeholder="Last Name">
+                                        </div>
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="emailAddress" placeholder="Email Address">
+                                        </div>
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="mobileNumber" placeholder="Mobile Number">
+                                        </div>
+                                    </div>
+                                    <div class="mt-5 mb-3 flex items-center justify-between flex-wrap">
+                                        <h5 class="font-semibold mb-0">Shipping Address</h5>
+                                         <a href="#select-address"  class="link-primary text-primary" data-hs-overlay="#select-address"> Select From Address Book </a>
+                                    </div>
+                                    <div class="grid grid-cols-12 gap-x-6 mb-4">
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="fullName" placeholder="Full Name">
+                                        </div>
+                                    </div>
+                                    <div class="grid sm:grid-cols-12 gap-x-6 gap-y-4">
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="address1" placeholder="Address 1">
+                                        </div>
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="address2" placeholder="Address 2">
+                                        </div>
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="landMark" placeholder="Landmark">
+                                        </div>
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="pinZipCode" placeholder="Pincode / Zipcode">
+                                        </div>
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="city" placeholder="City">
+                                        </div>
+                                        <div class="md:col-span-6 col-span-12">
+                                            <input type="email" class="form-control" id="stateDistrict" placeholder="State, District">
+                                        </div>
+                                        <div class="md:col-span-12 sm:col-span-12 col-span-12">
+                                            <textarea rows="3" class="form-control" id="deliveryInstructions" placeholder="Delivery Instructions"></textarea>
+                                        </div>
+                                        <div class="md:col-span-12 sm:col-span-12 col-span-12">
+                                            <div class="form-group flex items-center flex-wrap">
+                                                <div class="min-w-fit-content me-4">
+                                                    <p class="mb-0 font-medium">Address Type:</p>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <div class="flex gap-4 flex-wrap">
+                                                        <div class="form-check mb-0">
+                                                            <input class="form-check-input mt-1" type="radio" name="addressType" id="radio-1" checked>
+                                                            <label class="form-check-labe text-[13px]" for="radio-1">Home</label>
+                                                        </div>
+                                                        <div class="form-check mb-0">
+                                                            <input class="form-check-input mt-1" type="radio" name="addressType" id="radio-2">
+                                                            <label class="form-check-label text-[13px]" for="radio-2">Work</label>
+                                                        </div>
+                                                        <div class="form-check mb-0">
+                                                            <input class="form-check-input mt-1" type="radio" name="addressType" id="radio-3">
+                                                            <label class="form-check-label text-[13px]" for="radio-3">Other</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="mt-5">
+                                        <h5 class="font-semibold mb-3">Payment Method</h5>
+                                        <nav class="flex space-x-2 rtl:space-x-reverse !sm:flex-nowrap p-2 gap-x-6" aria-label="Tabs" role="tablist">
+                                            <button type="button" class="hs-tab-active:text-primary text-textmuted justify-center hs-tab-active:bg-primary/10 border border-dashed border-defaultborder hs-tab-active:border-primary p-4 inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full active" data-hs-tab="#paypal-tab">
+                                                <span class="min-w-fit-content me-3"><i class="bi bi-paypal text-[20px]"></i></span>
+                                                <div class="flex-grow-1">PayPal</div>
+                                            </button>
+                                            <button type="button" class="hs-tab-active:text-primary text-textmuted justify-center hs-tab-active:bg-primary/10 border border-dashed border-defaultborder hs-tab-active:border-primary p-4 inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#card-tab">
+                                                <span class="min-w-fit-content me-3"><i class="bi bi-credit-card text-[20px]"></i></span>
+                                                    <div class="flex-grow-1">Credit Or Debit Card</div>
+                                            </button>
+                                            <button type="button" class="hs-tab-active:text-primary text-textmuted justify-center hs-tab-active:bg-primary/10 border border-dashed border-defaultborder hs-tab-active:border-primary p-4 inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#netbanking-tab">
+                                                <span class="min-w-fit-content me-3"><i class="bi bi-globe text-[20px]"></i></span>
+                                                <div class="flex-grow-1">UPI / Net Banking</div>
+                                            </button>
+                                            <button type="button" class="hs-tab-active:text-primary text-textmuted justify-center hs-tab-active:bg-primary/10 border border-dashed border-defaultborder hs-tab-active:border-primary p-4 inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#cod-tab">
+                                                <span class="min-w-fit-content me-3"><i class="bi bi-cash-stack text-[20px]"></i></span>
+                                                <div class="flex-grow-1">Cash On Delivery</div>
+                                            </button>
+                                        </nav>
+                                        <div class="tab-content box-body todo-tab"> 
+                                            <div class="">
+                                                <div id="paypal-tab" class="!border-0" role="tabpanel">
+                                                    <p class="mb-3 mt-4 text-textmuted">Order will be placed once the payment is done. Please read all the terms &amp; conditions about <a href="javascript:void(0);" class="text-primary text-decoration-underline">refund policy</a>.</p>
+                                                    <a href="javascript:void(0);" class="ti-btn ti-btn-primary">Proceed to pay <i class="ti ti-arrow-right text-[18px] ms-2 align-middle"></i></a>
+                                                </div>
+                                                <div id="card-tab" class="hidden !border-0" role="tabpanel">
+                                                    <p class="mb-2 mt-4 font-medium">Card Details:</p>
+                                                    <div class="grid sm:grid-cols-12 gap-x-6 gap-y-4">
+                                                        <div class="md:col-span-6 col-span-12">
+                                                            <input type="text" class="form-control" id="cardHolderName" placeholder="Card Holder Name">
+                                                        </div>
+                                                        <div class="md:col-span-6 col-span-12">
+                                                            <input type="text" class="form-control" id="cardNumber" placeholder="Card Number">
+                                                        </div>
+                                                        <div class="col-md-3">
+                                                            <input type="text" class="form-control" id="expDate" placeholder="Expiry Date">
+                                                        </div>
+                                                        <div class="col-md-2">
+                                                            <input type="text" class="form-control" id="cvv" placeholder="CVV">
+                                                        </div>
+                                                    </div>
+                                                    <p class="mb-3 mt-2 text-[13px] text-textmuted">
+                                                        <span><i class="ti ti-lock text-[16px]"></i></span>
+                                                        <span>Your transaction is secured with encryption.</span>
+                                                    </p>
+                                                    <a href="javascript:void(0);" class="ti-btn ti-btn-primary">Proceed to pay <i class="ti ti-arrow-right text-[18px] ms-2 align-middle"></i></a>
+                                                </div>
+                                                <div id="netbanking-tab" class="hidden !border-0" role="tabpanel">
+                                                    <p class="mb-3 mt-4 text-textmuted">Order will be placed once the payment is done. Please read all the terms & conditions about <a href="javascript:void(0);" class="text-primary text-decoration-underline">refund policy</a>.</p>
+                                                    <a href="javascript:void(0);" class="ti-btn ti-btn-primary">Proceed to pay <i class="ti ti-arrow-right text-[18px] ms-2 align-middle"></i></a>
+                                                </div>
+                                                <div id="cod-tab" class=" hidden !border-0" role="tabpanel">
+                                                    <p class="mb-3 mt-4 text-textmuted">Proceed to place order. If you have any doubts regarding returning/exchanging products, checkout <a href="javascript:void(0);" class="text-primary text-decoration-underline">Return & Exchange policy</a></p>
+                                                    <a href="javascript:void(0);" class="ti-btn ti-btn-primary">Proceed to checkout <i class="ti ti-arrow-right align-middle text-[18px] ms-2"></i></a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="xl:col-span-4 col-span-12">
+                            <div class="box overflow-hidden">
+                                <div class="box-body !p-0">
+                                    <ul class="ti-list-group ti-list-group-flush">
+                                        <li class="ti-list-group-item">
+                                            <div class="flex items-center gap-3 flex-wrap sm:flex-nowrap">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-xxl">
+                                                        <img src="../assets/images/ecommerce/jpg/1.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="font-semibold block mb-2">Adidas UltraBoost 2023</span>
+                                                    <span class="text-textmuted block text-[13px] mb-1">Color : Green</span>
+                                                    <div class="flex items-center justify-between flex-wrap">
+                                                        <span class="text-textmuted block text-[13px]">Qty : 2 x $159.99 </span>
+                                                        <div class="font-semibold">$319.98</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="ti-list-group-item">
+                                            <div class="flex items-center gap-3 flex-wrap sm:flex-nowrap">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-xxl">
+                                                        <img src="../assets/images/ecommerce/jpg/2.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="font-semibold block mb-2">Reebok Classic Leather</span>
+                                                    <span class="text-textmuted block text-[13px] mb-1">Color : Blue</span>
+                                                    <div class="flex items-center justify-between flex-wrap">
+                                                        <span class="text-textmuted block text-[13px]">Qty : 1 x $89.99 </span>
+                                                        <div class="font-semibold">$89.99</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li class="ti-list-group-item">
+                                            <div class="flex items-center gap-3 flex-wrap sm:flex-nowrap">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-xxl">
+                                                        <img src="../assets/images/ecommerce/jpg/4.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="font-semibold block mb-2">Nike Air Max 2025 Sneakers</span>
+                                                    <span class="text-textmuted block text-[13px] mb-1">Color : Teal Blue</span>
+                                                    <div class="flex items-center justify-between flex-wrap">
+                                                        <span class="text-textmuted block text-[13px]">Qty : 1 x $129.99 </span>
+                                                        <div class="font-semibold">$129.99</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="box-footer">
+                                    <span class="block text-[14px] text-textmuted mb-1">Have a coupon ? Enter below</span>
+                                    <div class="input-group mb-1"> 
+                                        <input type="text" class="form-control form-control-sm" placeholder="Coupon Code" aria-label="coupon-code" aria-describedby="coupons"> 
+                                        <button class="ti-btn !ti-btn-primary input-group-text" id="coupons">Apply</button> 
+                                    </div>
+                                    <ul class="list-unstyled cart-order-summary-list mt-3">
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>Sub Total</div>
+                                                <div class="font-medium">$929.79</div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>Discount (10%)</div>
+                                                <div class="font-medium">- $92.97</div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>Tax</div>
+                                                <div class="font-medium">$0.00</div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>Shipping</div>
+                                                <div class="font-medium text-success">Free</div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between text-primary">
+                                                <div>Total</div>
+                                                <div class="font-semibold h5 mb-0 text-primary">$836.82</div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+                <!-- Start:: select address modal -->
+                <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500" id="select-address" aria-expanded="true">
+                    <div class="hs-overlay-open:mt-7 ti-modal-box max-w-[var(--bs-modal-width)] mx-auto mt-0 ease-out flex items-center min-h-[calc(100%_-_1.75rem_*_2)] lg:!max-w-4xl lg:w-full m-3 lg:mx-auto">
+                        <div class="ti-modal-content">
+                            <div class="ti-modal-body">
+                                <div class="flex items-start justify-between mb-4">
+                                    <h6 class="!text-[18px] mb-0">Select Address</h6>
+                                    <button type="button" class="btn-close hs-dropdown-toggle" data-hs-overlay="#select-address" aria-label="Close"></button>
+                                </div>
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="md:col-span-12 sm:col-span-12 col-span-12">
+                                        <div class="box checkout-address-card">
+                                            <div class="box-body">
+                                                <!-- form-check -->
+                                                <input class="form-check-input hidden" type="radio" id="address1_select" name="select-address" checked="">
+                                                <label class="absolute all-0 cursor-pointer" for="address1_select"></label>
+                                                <!-- form-check -->
+            
+                                                <span class="badge bg-secondary rounded-pill custom-badge-3">Default</span>
+            
+                                                <div class="flex items-center gap-2 mb-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-md avatar-rounded border !border-defaultborder"><i class="ti ti-home text-[20px]"></i></span>
+                                                    </div>
+                                                    <h6 class="text-[16px] mb-0">Home</h6>
+                                                </div>
+                                                <p class="mb-1 font-medium">Ruby Disousa</p>
+                                                <p class="mb-1 font-medium text-textmuted text-[13px]">rubyakuner@ginna.mail</p>
+                                                <p class="mb-2 font-medium text-textmuted text-[13px]">+11-23-1116773</p>
+                                                <p class="mb-0 text-[13px] text-textmuted">
+                                                    H.No: 3-116/458, Golden Park, Marias St.,
+                                                    Near 12Amet Residency, 14756, United States Of America
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="md:col-span-12 sm:col-span-12 col-span-12">
+                                        <div class="box checkout-address-card">
+                                            <div class="box-body">
+            
+                                            <!-- form-check -->
+                                            <input class="form-check-input hidden" type="radio" id="address2_select" name="select-address">
+                                            <label class="absolute all-0 cursor-pointer" for="address2_select"></label>
+                                            <!-- form-check -->
+            
+                                                <div class="flex items-center gap-2 mb-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-md avatar-rounded border border-defaultborder"><i class="ti ti-briefcase text-[16px]"></i></span>
+                                                    </div>
+                                                    <h6 class="text-[16px] mb-0">Work</h6>
+                                                </div>
+                                                <p class="mb-1 font-medium">Ruby Disousa</p>
+                                                <p class="mb-1 font-medium text-textmuted text-[13px]">rubyakuner@ginna.mail</p>
+                                                <p class="mb-2 font-medium text-textmuted text-[13px]">+11-23-1116773</p>
+                                                <p class="mb-0 text-[13px] text-textmuted">
+                                                    Taj Building, 3rd Floor, Room No: 3, Silver St.,
+                                                    Adugiahsuk, LICE, 14756, United States Of America
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-2 justify-end">
+                                    <a href="javascript:void(0);" class="ti-btn ti-btn-light hs-dropdown-toggle" data-hs-overlay="#select-address">Cancel</a>
+                                    <a href="javascript:void(0);" class="ti-btn ti-btn-primary">Select address</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: select address modal -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

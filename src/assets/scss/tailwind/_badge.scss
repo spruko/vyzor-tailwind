@@ -1,0 +1,107 @@
+@use "variables";
+.app-sidebar .badge {
+    @apply py-[0.15rem] px-[0.3rem] font-medium rounded-sm;
+}
+.badge {
+    @apply text-white py-1 px-[0.45rem] font-semibold rounded-sm text-[10px];
+}
+.badge-sm {
+    @apply text-[0.625rem] font-normal;
+}
+.min-w-badge {
+    @apply min-w-[80px];
+}
+.btn {
+    &.btn-outline-primary {
+        .badge {
+            @apply bg-primary text-white;
+        }
+        &:hover,&:focus,&:active {
+            .badge {
+                @apply bg-customwhite text-defaulttextcolor;
+            }   
+        }
+    }
+    &.btn-outline-secondary {
+        .badge {
+            @apply bg-secondary text-white;
+        }
+        &:hover,&:focus,&:active {
+            .badge {
+                @apply bg-customwhite text-defaulttextcolor;
+            }   
+        }
+    }
+    &.btn-outline-warning {
+        .badge {
+            @apply bg-warning text-white;
+        }
+        &:hover,&:focus,&:active {
+            .badge {
+                @apply bg-customwhite text-defaulttextcolor;
+            }   
+        }
+    }
+    &.btn-outline-info {
+        .badge {
+            @apply bg-info text-white;
+        }
+        &:hover,&:focus,&:active {
+            .badge {
+                @apply bg-customwhite text-defaulttextcolor;
+            }   
+        }
+    }
+    &.btn-outline-success {
+        .badge {
+            @apply bg-success text-white;
+        }
+        &:hover,&:focus,&:active {
+            .badge {
+                @apply bg-customwhite text-defaulttextcolor;
+            }   
+        }
+    }
+    &.btn-outline-danger {
+        .badge {
+            @apply bg-danger text-white;
+        }
+        &:hover,&:focus,&:active {
+            .badge {
+                @apply bg-customwhite text-defaulttextcolor;
+            }   
+        }
+    }
+}
+.custom-badge {
+    @apply text-[0.7rem] font-normal;
+}
+.icon-badge {
+    @apply relative;
+    .icon {
+        @apply w-8 h-8 fill-textmuted text-[2rem];
+    }
+    .badge {
+        @apply absolute -end-2;
+    }
+}
+.text-badge {
+    @apply relative;
+    .badge {
+        @apply absolute -end-4 -top-4;
+    }
+}
+
+[data-theme-mode="dark"] {
+    .box {
+        &.card-bg-primary,&.card-bg-secondary,&.card-bg-warning,&.card-bg-info,&.card-bg-success,&.card-bg-purple,&.card-bg-danger,&.card-bg-pink,&.card-bg-orange {
+            .bg-dark-transparent {
+                @apply bg-light/15 text-light;
+            }
+        }
+    }
+}
+.rounded-pill {
+    @apply rounded-[50rem];
+    border-radius: 50rem !important;
+}

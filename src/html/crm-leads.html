@@ -1,0 +1,770 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Leads</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Apps</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">CRM</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Leads</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header flex items-center justify-between flex-wrap gap-3">
+                                <div class="box-title">
+                                    Leads
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <button class="ti-btn ti-btn-primary" data-bs-toggle="modal" data-bs-target="#create-contact"><i class="ri-add-line me-1 font-medium align-middle"></i>Create Lead</button>
+                                    <button class="ti-btn ti-btn-success">Export As CSV</button>
+                                    <div class="ti-dropdown hs-dropdown">
+                                        <a href="javascript:void(0);" class="ti-btn ti-btn-light ti-btn-wave waves-effect waves-light" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Sort By<i class="ri-arrow-down-s-line align-middle ms-1 inline-block"></i>
+                                        </a>
+                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu">
+                                            <li><a class="ti-dropdown-item" href="javascript:void(0);">Newest</a></li>
+                                            <li><a class="ti-dropdown-item" href="javascript:void(0);">Date Added</a></li>
+                                            <li><a class="ti-dropdown-item" href="javascript:void(0);">A - Z</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box-body !p-0">
+                                <div class="table-responsive">
+                                    <table class="table text-nowrap ti-custom-table ti-custom-table-head">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel" value="" aria-label="...">
+                                                </th>
+                                                <th scope="col">Contact Name</th>
+                                                <th scope="col">Email</th>
+                                                <th scope="col">Phone</th>
+                                                <th scope="col">Lead Status</th>
+                                                <th scope="col">Company</th>
+                                                <th scope="col">Lead Source</th>
+                                                <th scope="col">Tags</th>
+                                                <th scope="col">Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel1" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/9.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">John Doe</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>john.doe@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(123) 456-7890</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">New Lead</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/1.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>ABC Corp</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Web
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-primary-transparent">Interested</span>
+                                                        <span class="badge bg-primary-transparent">VIP</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel2" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Jane Smith</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>jane.smith@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(987) 654-3210</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Contacted</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/3.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>XYZ Ltd</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Referral
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-primary-transparent">Follow-up</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel33" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/2.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Emily Johnson</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>emily.johnson@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(555) 123-4567</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Qualified</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/4.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>FutureTech</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Social Media
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-success-transparent">High Priority</span>
+                                                        <span class="badge bg-primary-transparent">VIP</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel3" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/10.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Michael Brown</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>michael.brown@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(333) 777-8888</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Negotiation</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/5.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Innovate Solutions</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Web
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-light !text-defaulttextcolor">Potential</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel4" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/3.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Sara White</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>sara.white@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(222) 333-4444</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Lead Closed</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/6.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>DesignWorks</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Event 
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-pink-transparent">Converted</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel5" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">David Lee</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>david.lee@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(444) 555-6666</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Contacted</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/7.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Tech Innovations</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Referral
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-danger-transparent">Follow-up</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel6" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/4.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Olivia Green</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>olivia.green@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(555) 777-8888</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Contacted</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/8.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>GreenTech</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Web
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-warning-transparent">Interested</span>
+                                                        <span class="badge bg-purple-transparent">VIP</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel7" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/13.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Liam Turner</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>liam.turner@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(888) 999-0000</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Negotiation</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/9.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Innovators Inc</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Event
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-success-transparent">Potential</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel8" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/5.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Mia Martinez</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>mia.martinez@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(777) 888-9999</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Qualified</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/10.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Creativa Solutions</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Social Media
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-primary-transparent">VIP</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel9" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/15.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Noah Harris</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>noah.harris@example.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted"></i>(444) 222-3333</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-light !text-defaulttextcolor">Lead Closed</span>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/2.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>GreenFuture</div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Referral
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-primary-transparent">Converted</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="box-footer border-t-0">
+                                <div class="flex items-center flex-wrap">
+                                    <div>
+                                        Showing 10 Entries <i class="bi bi-arrow-right ms-2 font-medium"></i>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <nav aria-label="Page navigation" class="pagination-style-2">
+                                            <ul class="ti-pagination mb-0">
+                                                <li class="page-item disabled">
+                                                    <a class="page-link" href="javascript:void(0);">
+                                                        Prev
+                                                    </a>
+                                                </li>
+                                                <li class="page-item active"><a class="page-link bg-primary !text-white" href="javascript:void(0);">1</a></li>
+                                                <li class="page-item"><a class="page-link" href="javascript:void(0);">2</a></li>
+                                                <li class="page-item">
+                                                    <a class="page-link text-primary" href="javascript:void(0);">
+                                                        next
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+                <!-- Start:: Create Contact -->
+                <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500" id="create-contact" tabindex="-1" aria-hidden="true">
+                    <div class="hs-overlay-open:mt-7 ti-modal-box max-w-[var(--bs-modal-width)] mx-auto mt-0 ease-out flex items-center min-h-[calc(100%_-_1.75rem_*_2)] lg:!max-w-4xl lg:w-full m-3 lg:mx-auto">
+                        <div class="ti-modal-content">
+                            <div class="ti-modal-header">
+                                <h6 class="ti-modal-title">Create Lead</h6>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="ti-modal-body !px-4">
+                                <div class="grid grid-cols-12 gap-x-6 gy-3">
+                                    <div class="xl:col-span-9 col-span-12">
+                                        <div class="mb-0 text-center">
+                                            <span class="avatar avatar-xxl avatar-rounded">
+                                                <img src="../assets/images/faces/9.jpg" alt="" id="profile-img">
+                                                <span class="badge rounded-pill bg-primary avatar-badge">
+                                                    <input type="file" name="photo" class="absolute w-full h-full opacity-0" id="profile-change">
+                                                    <i class="fe fe-camera"></i>
+                                                </span>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="xl:col-span-9 col-span-12">
+                                        <label for="contact-name" class="form-label">Contact Name</label>
+                                        <input type="text" class="form-control" id="contact-name" placeholder="Contact Name">
+                                    </div>
+                                    <div class="xl:col-span-9 col-span-12">
+                                        <label for="contact-mail" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="contact-mail" placeholder="Enter Email">
+                                    </div>
+                                    <div class="xl:col-span-9 col-span-12">
+                                        <label for="contact-phone" class="form-label">Phone No</label>
+                                        <input type="tel" class="form-control" id="contact-phone" placeholder="Enter Phone Number">
+                                    </div>
+                                    <div class="xl:col-span-9 col-span-12">
+                                        <label for="company-name" class="form-label">Company Name</label>
+                                        <input type="text" class="form-control" id="company-name" placeholder="Company Name">
+                                    </div>
+                                    <div class="xl:col-span-9 col-span-12">
+                                        <label class="form-label">Lead Status</label>
+                                        <select class="form-control" name="choices-multiple-remove-button3" id="choices-multiple-remove-button3">
+                                            <option value="">Select Status</option>
+                                            <option value="Choice 1">New</option>
+                                            <option value="Choice 2">Follow-up</option>
+                                            <option value="Choice 3">Closed</option>
+                                            <option value="Choice 4">Contacted</option>
+                                            <option value="Choice 5">Disqualified</option>
+                                            <option value="Choice 6">Qualified</option>
+                                        </select>
+                                    </div>
+                                    <div class="xl:col-span-9 col-span-12">
+                                        <label class="form-label">Lead Source</label>
+                                        <select class="form-control" name="choices-multiple-remove-button1" id="choices-multiple-remove-button1">
+                                            <option value="Choice 1">Social Media</option>
+                                            <option value="Choice 2">Direct mail</option>
+                                            <option value="Choice 3">Blog Articles</option>
+                                            <option value="Choice 4">Affiliates</option>
+                                            <option value="Choice 5">Organic search</option>
+                                        </select>
+                                    </div>
+                                    <div class="xl:col-span-9 col-span-12">
+                                        <label class="form-label">Tags</label>
+                                        <select class="form-control" name="choices-multiple-remove-button2" id="choices-multiple-remove-button2" multiple>
+                                            <option value="Choice 1">New Lead</option>
+                                            <option value="Choice 2">Prospect</option>
+                                            <option value="Choice 3">Customer</option>
+                                            <option value="Choice 4">Hot Lead</option>
+                                            <option value="Choice 5">Partner</option>
+                                            <option value="Choice 6">LostCustomer</option>
+                                            <option value="Choice 7">Influencer</option>
+                                            <option value="Choice 8">Subscriber</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="modal-footer">
+                                <button type="button" class="ti-btn ti-btn-light hs-dropdown-toggle" data-hs-overlay="create-contact">Cancel</button>
+                                <button type="button" class="ti-btn ti-btn-primary">Create Contact</button>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+                <!-- End:: Create Contact -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Flat Picker JS -->
+    <script src="../assets/libs/flatpickr/flatpickr.min.js"></script>
+
+    <!-- CRM Contacts JS -->
+    <script src="../assets/js/crm-leads.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

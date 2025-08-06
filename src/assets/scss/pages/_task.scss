@@ -1,0 +1,192 @@
+@use "variables";
+/* Start::task-kanboard-board */
+.VYZOR-kanban-board {
+    @apply flex overflow-x-auto items-stretch mb-3 pb-4;
+    .kanban-tasks-type {
+        @apply min-w-80 me-2 w-full;
+        .kanban-tasks{
+            .box {
+                @apply touch-none;
+            }
+        }
+    }
+    &::-webkit-scrollbar-thumb {
+         @apply rounded-[0.3125rem] bg-dark/10;
+    }
+    &::-webkit-scrollbar-track {
+         @apply rounded-[0.3125rem];
+    }
+    .task-image {
+        .kanban-image {
+            @apply h-[150px] w-full;
+        }
+    } 
+    .kanban-content {
+        @apply mt-3;
+    }
+    .kanban-task-description {
+        @apply text-defaulttextcolor text-[0.82rem];
+    }
+    .kanban-tasks-type {
+        &.new {
+            .kanban-tasks .box {
+                @apply bg-primary/5 border border-solid border-primary/10;
+                .badge {
+                    @apply text-primary bg-primary/10;
+                }
+            }
+        }
+        &.todo {
+            .kanban-tasks .box {
+                @apply bg-warning/5 border border-solid border-warning/10;
+                .badge {
+                    @apply text-warning bg-warning/10;
+                }
+            }
+        }
+        &.in-progress {
+            .kanban-tasks .box {
+                @apply bg-info/5 border border-solid border-info/10;
+                .badge {
+                    @apply text-info bg-info/10;
+                }
+            }
+        }
+        &.inreview {
+            .kanban-tasks .box {
+                @apply bg-danger/5 border border-solid border-danger/10;
+                .badge {
+                    @apply text-danger bg-danger/10;
+                }
+            }
+        }
+        &.completed {
+            .kanban-tasks .box {
+                @apply bg-success/5 border border-solid border-success/10;
+                .badge {
+                    @apply text-success bg-success/10;
+                }
+            }
+        }
+    }
+    #new-tasks,#todo-tasks,#inprogress-tasks,#inreview-tasks,#completed-tasks {
+        .box:last-child {
+           @apply mb-0;
+        }
+    }
+    #new-tasks,#todo-tasks,#inprogress-tasks,#inreview-tasks,#completed-tasks {
+        @apply relative max-h-[35rem];
+        .simplebar-content {
+             @apply pl-0 pr-4 py-0;
+            padding: 0 1rem 0 0 !important;
+        }
+    }
+    .task-null-background {
+        @apply hidden;
+    }
+    .task-Null {
+        @apply relative min-h-[12.5rem]; 
+        .task-null-background {
+            @apply absolute w-full h-[12.5rem] start-0 top-0 block pointer-events-none;
+            img {
+                @apply w-full h-full object-cover;
+            }
+        }
+    }
+    .view-more-button {
+        @apply me-4;
+    }
+}
+.kanban-header {
+    .choices {
+        @apply mb-0;
+    }
+}
+/* end::task-kanboard-board */
+
+/* Start::task-details */
+.task-title {
+    @apply relative start-4;
+    &::before {
+        @apply bg-primary absolute content-[""] w-2 h-2 -start-4 top-3 rounded-[50%];
+    }
+}
+.task-details-key-tasks {
+    @apply list-decimal;
+    li {
+        @apply text-textmuted mb-2 text-sm;
+        &:last-child {
+           @apply mb-0;
+        }
+    }
+}
+.task-description {
+    @apply text-sm;
+}
+.task-details-progress {
+    @apply w-[6.25rem];
+}
+.task-comment-new {
+    @apply bg-customwhite absolute w-full start-0 bottom-0 p-5 border-t border-solid border-defaultborder;
+}
+#task-comments-area {
+    @apply h-[367px] pb-24;
+     li {
+        @apply ps-12;
+     }
+}
+ul.task-additional-list {
+    @apply mb-0;
+    li {
+        @apply mb-[1.29rem];
+        &:last-child {
+            @apply mb-0;
+        }
+    }
+}
+ul.task-files-list {
+    @apply mb-0;
+    li {
+        @apply mb-[0.62rem] p-1 border border-defaultborder rounded-[30px];
+        &:last-child {
+            @apply mb-0;
+        }
+    }
+}
+ul.sub-tasks-list {
+    @apply mb-0;
+    li {
+        @apply mb-[1.62rem];
+        &:last-child {
+            @apply mb-0;
+        }
+    }
+}
+.sub-tasks-list .form-check-input:checked + .form-check-label {
+    @apply line-through text-textmuted;
+  }
+    // transition: color 0.3s, -webkit-text-decoration 0.3s;
+    // transition: color 0.3s, text-decoration 0.3s;
+    // transition: color 0.3s, text-decoration 0.3s, -webkit-text-decoration 0.3s;
+    // font-weight: 400;
+    // font-size: 0.8rem;
+  .sub-tasks-list .form-check-label {
+     @apply transition-[color] duration-[0.3s,text-decoration]  delay-[0.3s] font-normal text-[0.8rem];
+  }
+  
+  .task-profile-timeline {
+  @apply relative;
+
+  &::before {
+    @apply content-[""] absolute start-[18px] top-[22px] h-[80%] w-[1px] border-s border-dashed border-defaultborder;
+  }
+
+  li {
+    @apply mb-4;
+  }
+
+  .profile-timeline-avatar {
+    @apply absolute start-[5px];
+  }
+}
+/* End::task-details */

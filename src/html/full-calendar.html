@@ -1,0 +1,276 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+              <!-- Start::page-header -->
+              <div class="page-header-breadcrumb mb-3">
+                  <div class="flex align-center justify-between flex-wrap">
+                      <h1 class="page-title font-medium !text-[18px] mb-0">Full Calendar</h1>
+                      <ol class="breadcrumb mb-0">
+                        <li class="breadcrumb-item"><a href="javascript:void(0);">Apps</a></li>
+                          <li class="breadcrumb-item active" aria-current="page">Full Calendar</li>
+                      </ol>
+                  </div>
+              </div>
+              <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="sm:grid grid-cols-12 gap-x-6">
+                  <div class="2xl:col-span-3 col-span-12">
+                    <div class="box">
+                      <div class="box-header justify-between">
+                        <div class="box-title">All Events</div>
+                        <button class="ti-btn ti-btn-primary ti-btn-wave" data-hs-overlay="#addEvent"><i class="ri-add-line align-middle me-1 font-medium inline-block"></i>Create New Event</button>
+                      </div>
+                      <div class="box-body">
+                          <div id="external-events">
+                              <div class="fc-event fc-h-event fc-daygrid-event fc-daygrid-block-event !bg-primary">
+                                <div class="fc-event-main !text-white">Calendar Events</div>
+                              </div>
+                              <div
+                                class="fc-event fc-h-event fc-daygrid-event fc-daygrid-block-event !bg-secondary"
+                                data-class="!bg-secondary">
+                                <div class="fc-event-main !text-white">Birthday Events</div>
+                              </div>
+                              <div class="fc-event fc-h-event fc-daygrid-event fc-daygrid-block-event !bg-success"
+                                data-class="!bg-success text-success">
+                                <div class="fc-event-main !text-white">Holiday Calendar</div>
+                              </div>
+                              <div class="fc-event fc-h-event fc-daygrid-event fc-daygrid-block-event !bg-info"
+                                data-class="!bg-info text-info">
+                                <div class="fc-event-main !text-white">Office Events</div>
+                              </div>
+                              <div
+                                class="fc-event fc-h-event fc-daygrid-event fc-daygrid-block-event !bg-warning"
+                                data-class="!bg-warning">
+                                <div class="fc-event-main !text-white">Other Events</div>
+                              </div>
+                              <div class="fc-event fc-h-event fc-daygrid-event fc-daygrid-block-event !bg-danger"
+                                data-class="!bg-danger">
+                                <div class="fc-event-main !text-white">Festival Events</div>
+                              </div>
+                              <div class="fc-event fc-h-event fc-daygrid-event fc-daygrid-block-event !bg-tealmain"
+                                data-class="!bg-teal">
+                                <div class="fc-event-main !text-white">Timeline Events</div>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+                    <div class="box">
+                      <div class="box-body !p-0">
+                        <div class="p-3">
+                          <div class="flex items-center justify-between">
+                            <h6 class="font-medium mb-0">
+                              Upcoming Events
+                            </h6>
+                            <a href="javascript:void(0);" class="text-[13px] text-textmuted text-decoration-underline">View All<i class="ti ti-arrow-narrow-right"></i></a>
+                          </div>
+                        </div>
+                        <div class="p-3" id="full-calendar-activity">
+                          <ul class="list-unstyled mb-0 fullcalendar-events-activity">
+                            <li>
+                              <div class="flex items-center justify-between flex-wrap">
+                                <p class="mb-1 font-medium">
+                                  Annual School Day
+                                </p>
+                                <span class="badge !bg-primary mb-1">02 Mar, 2025</span>
+                              </div>
+                              <p class="mb-0 text-textmuted text-[13px]">
+                                A celebration of the school year with various events and activities for students and staff.
+                              </p>
+                            </li>
+                            <li>
+                              <div class="flex items-center justify-between flex-wrap">
+                                <p class="mb-1 font-medium">
+                                  Science Fair
+                                </p>
+                                <span class="badge !bg-secondary mb-1">17 Mar, 2025</span>
+                              </div>
+                              <p class="mb-0 text-textmuted text-[13px]">
+                                Students will showcase their science projects. Open to all parents and students.
+                              </p>
+                            </li>
+                            <li>
+                              <div class="flex items-center justify-between flex-wrap">
+                                <p class="mb-1 font-medium">
+                                  Parent-Teacher Meeting
+                                </p>
+                                <span class="badge !bg-warning mb-1">15 Mar, 2025</span>
+                              </div>
+                              <p class="mb-0 text-textmuted text-[13px]">
+                                An important event where parents meet teachers to discuss the progress of their children.
+                              </p>
+                            </li>
+                            <li>
+                              <div class="flex items-center justify-between flex-wrap">
+                                <p class="mb-1 font-medium">
+                                  Spring Break
+                                </p>
+                                <span class="badge !bg-info mb-1">13 Mar,2025</span>
+                              </div>
+                              <p class="mb-0 text-textmuted text-[13px]">
+                                The students get a break for the spring holidays. No school during this period.
+                              </p>
+                            </li>
+                            <li>
+                              <div class="flex items-center justify-between flex-wrap">
+                                <p class="mb-1 font-medium">
+                                  Holiday Celebrations
+                                </p>
+                                <span class="badge !bg-success mb-1">Due Date</span>
+                              </div>
+                              <p class="mb-0 text-textmuted text-[13px]">
+                                Celebrating the upcoming national holiday with various cultural activities and festivities.
+                              </p>
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                    <div class="2xl:col-span-9 col-span-12">
+                        <div class="box">
+                          <div class="box-header">
+                              <div class="box-title">Full Calendar</div>
+                          </div>
+                          <div class="box-body">
+                              <div id='calendar'></div>
+                          </div>
+                      </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+    <!-- Add Event Modal -->
+    <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500 modal-lg" id="addEvent" tabindex="-1" aria-labelledby="addEventLabel" aria-hidden="true">
+      <div class="hs-overlay-open:mt-7 ti-modal-box max-w-[500px] mx-auto  ease-out flex items-center">
+          <div class="ti-modal-content">
+              <div class="ti-modal-header">
+                  <h6 class="ti-modal-title" id="addEventLabel1">Add Event</h6>
+                  <button type="button" class="btn-close hs-dropdown-toggle" data-hs-overlay="addEvent"></button>
+              </div>
+              <div class="ti-modal-body">
+                  <div class="grid grid-cols-12 gap-x-6 gap-y-3">
+                      <div class="md:col-span-12">
+                          <div class="form-group">
+                              <label class="form-label" for="eventType">Event Type:</label>
+                              <select class="form-control" data-trigger id="eventType">
+                                  <option value="!bg-primary">Primary</option>
+                                  <option value="!bg-secondary">Secondary</option>
+                                  <option value="!bg-success">Success</option>
+                                  <option value="!bg-info">Info</option>
+                                  <option value="!bg-warning">Warning</option>
+                                  <option value="!bg-danger">Danger</option>
+                                  <option value="!bg-teal">Teal</option>
+                              </select>
+                          </div>
+                      </div>
+                      <div class="md:col-span-12">
+                          <div class="form-group">
+                              <label class="form-label" for="eventName">Event Name:</label>
+                              <input type="text" class="form-control" placeholder="Enter event" id="eventName">
+                          </div>
+                      </div>
+                      <div class="md:col-span-6">
+                          <div class="form-group">
+                              <label class="form-label" for="fromDate">From:</label>
+                              <input type="text" class="form-control" id="fromDate" placeholder="From Date">
+                          </div>
+                      </div>
+                      <div class="md:col-span-6">
+                          <div class="form-group">
+                              <label class="form-label" for="toDate">To:</label>
+                              <input type="text" class="form-control" id="toDate" placeholder="To Date">
+                          </div>
+                      </div>
+                      <div class="xl:col-span-12">
+                          <div class="form-group">
+                              <label class="form-label" for="description">Description:</label>
+                              <textarea class="form-control" id="event-description" rows="3"></textarea>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+              <div class="ti-modal-footer">
+                  <button type="button" class="ti-btn ti-btn-primary" id="addEventButton">Add Event</button>
+              </div>
+          </div>
+      </div>
+    </div>
+    <!-- Add Event Modal -->
+
+    <!-- Event Details Modal -->
+    <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500 modal-lg" id="eventModal" tabindex="-1" aria-labelledby="eventModalLabel" aria-hidden="true">
+      <div class="modal-dialog hs-overlay-open:mt-7 ti-modal-box max-w-[500px] mx-auto mt-0 ease-out flex items-center min-h-[calc(100%_-_1.75rem_*_2)] lg:!max-w-4xl lg:w-full m-3 lg:mx-auto">
+          <div class="ti-modal-content">
+              <div class="ti-modal-body !p-5">
+                  <div id="eventDetails">
+                      <div class="flex items-center gap-2 mb-2">
+                        <h5 class="font-semibold mb-0" id="modalEventName"></h5>
+                        <span class="badge !bg-success-transparent">Full Day</span>
+                      </div>
+                      <span class="block text-textmuted mb-3" id="modalEventDescription"></span>
+                      <div class="flex items-center gap-2 mb-3">
+                          <div class="text-[10px] text-textmuted leading-none">
+                            <i class="ti ti-circle align-middle text-success"></i>
+                          </div>
+                          <span class="font-semibold" id="modalEventStart"></span>
+                      </div>
+                      <div class="flex items-center gap-2 mb-0">
+                        <div class="text-[10px] text-textmuted leading-none">
+                          <i class="ti ti-circle align-middle text-danger"></i>
+                        </div>
+                        <span class="font-semibold" id="modalEventEnd"></span>
+                      </div>
+                  </div>
+                  <div class="ti-btn-list float-end mt-3">
+                    <button type="button" class="ti-btn ti-btn-danger" id="deleteEventButton"><i class="ti ti-trash me-2"></i>Delete</button>
+                    <button type="button" class="ti-btn ti-btn-light border hs-dropdown-toggle" data-hs-overlay="eventModal"><i class="ti ti-x me-2 align-middle"></i>Close</button>
+                  </div>
+              </div>
+          </div>
+      </div>
+    </div>
+    <!-- Event Modal -->
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+    
+    <!-- Moment JS -->
+    <script src="../assets/libs/moment/min/moment.min.js"></script>
+
+    <!-- Fullcalendar JS -->
+    <script src="../assets/libs/fullcalendar/index.global.min.js"></script>
+    <script src="../assets/js/fullcalendar.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

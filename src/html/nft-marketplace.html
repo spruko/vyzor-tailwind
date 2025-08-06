@@ -1,0 +1,1053 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Market Place</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Dashboards</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">NFT</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Market Place</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center justify-between flex-wrap gap-2">
+                                    <div>
+                                        <ul class="nav nav-tabs nav-tabs-header mb-0" role="tablist">
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link active" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-all" aria-selected="true">All</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-art" aria-selected="false" tabindex="-1">Art</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-gaming" aria-selected="false" tabindex="-1">Gaming</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-domain" aria-selected="false" tabindex="-1">Domain</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-music" aria-selected="false" tabindex="-1">Music</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-realestate" aria-selected="false" tabindex="-1">Real Estate</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-sports" aria-selected="false" tabindex="-1">Sports</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-fashion" aria-selected="false" tabindex="-1">Fashion</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-avatars" aria-selected="false" tabindex="-1">Avatars</a>
+                                            </li>
+                                            <li class="nav-item" role="presentation">
+                                                <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page" href="#nft-memes" aria-selected="false" tabindex="-1">Memes</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="flex gap-2">
+                                        <button type="button" class="ti-btn ti-btn-sm ti-btn-secondary ti-btn-wave">Filters</button>
+                                        <div class="ti-dropdown hs-dropdown">
+                                            <a href="javascript:void(0);" class="ti-btn ti-btn-sm ti-btn-wave ti-btn-primary waves-effect waves-light" data-bs-toggle="dropdown" aria-expanded="false">
+                                                Sort By<i class="ri-arrow-down-s-line align-middle ms-1 inline-block"></i>
+                                            </a>
+                                            <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu">
+                                                <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);">New Collection</a></li>
+                                                <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);">High - Low</a></li>
+                                                <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);">Low - High</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+                <!-- Start:: row-2 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-12 col-span-12">
+                        <div class="tab-content">
+                            <div class="tab-pane show active p-0 border-0" id="nft-all" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-4 lg:col-span-4 md:col-span-6 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>1.32k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    04hrs : 24m : 38s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/2.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Neon Samurai: Blade of the Future</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By Kairo Tetsuo</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    12.45ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-4 lg:col-span-4 md:col-span-6 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>1.26k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    04hrs : 24m : 38s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/3.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Cybercity Uprising: Rebels of the Neon Streets</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By Aiko Nakamura</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    18.34ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-4 lg:col-span-4 md:col-span-6 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>2.45k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    04hrs : 24m : 38s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/4.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Holo-Vision: The Last Cyberpunk Hero</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By Ryo Takahashi</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    26.50ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-4 lg:col-span-4 md:col-span-6 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>1.2k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    02hrs : 34m : 12s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/44.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Neon Assassin</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By TrixTheArtist</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    1.5 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-4 lg:col-span-4 md:col-span-6 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>2.3k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    03hrs : 15m : 22s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/45.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Cyber Samurai</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By PixelWarrior</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    2.0 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-4 lg:col-span-4 md:col-span-6 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>800</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    01hrs : 47m : 08s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/18.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Robo-Revolution</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By Holo-Creator</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    0.75 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-4 lg:col-span-4 md:col-span-6 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>1.6k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    04hrs : 05m : 40s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/14.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Neon District</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By TechnoVision</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    1.6k
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-4 lg:col-span-4 md:col-span-6 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>2.1k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    05hrs : 28m : 59s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/13.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Synthwave Dream</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By CyborgDreamer</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    1.8 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <nav aria-label="Page navigation">
+                                        <ul class="pagination justify-end mb-4 custom-pagination">
+                                            <li class="page-item disabled">
+                                                <a class="page-link">Previous</a>
+                                            </li>
+                                            <li class="page-item"><a class="page-link" href="javascript:void(0);">1</a></li>
+                                            <li class="page-item"><a class="page-link" href="javascript:void(0);">2</a></li>
+                                            <li class="page-item"><a class="page-link" href="javascript:void(0);">3</a></li>
+                                            <li class="page-item">
+                                                <a class="page-link" href="javascript:void(0);">Next</a>
+                                            </li>
+                                        </ul>
+                                    </nav>
+                                </div>
+                            </div>
+                            <div class="tab-pane !p-0 !border-0" id="nft-art" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>3.5k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    03hrs : 10m : 45s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/12.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Chrome Guardian</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By NeonRider</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    2.5 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>2.7k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    02hrs : 58m : 12s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/10.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Electric Reaper</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By DarkSynth</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    3.1 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>1.8k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    06hrs : 45m : 20s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/7.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Robo-Punk Revolution</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By UrbanPixel</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    2.3 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane p-0 border-0" id="nft-gaming" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>900</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    02hrs : 30m : 50s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/5.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Virtual Dreams</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By PixelMystic</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    1.0 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>2.9k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    04hrs : 12m : 33s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/2.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">CyberTech Warlord</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By MechaFury</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    3.5 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane p-0 border-0" id="nft-domain" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>1.26k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    04hrs : 24m : 38s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/3.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Cybercity Uprising: Rebels of the Neon Streets</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By Aiko Nakamura</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    18.34ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane p-0 border-0" id="nft-music" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>2.45k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    04hrs : 24m : 38s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/4.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Holo-Vision: The Last Cyberpunk Hero</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By Ryo Takahashi</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    26.50ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane p-0 border-0" id="nft-realestate" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>1.2k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    02hrs : 34m : 12s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/44.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Neon Assassin</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By TrixTheArtist</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    1.5 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane p-0 border-0" id="nft-sports" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>2.3k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    03hrs : 15m : 22s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/45.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Cyber Samurai</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By PixelWarrior</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    2.0 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane p-0 border-0" id="nft-fashion" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>800</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    01hrs : 47m : 08s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/18.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Robo-Revolution</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By Holo-Creator</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    0.75 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane p-0 border-0" id="nft-avatars" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>1.6k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    04hrs : 05m : 40s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/14.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Neon District</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By TechnoVision</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    1.6k
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane p-0 border-0" id="nft-memes" role="tabpanel">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="2xl:col-span-3 xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-6 col-span-12">
+                                        <div class="box">
+                                            <div class="flex items-center justify-between nft-like-section w-full px-3">
+                                                <div class="flex-grow-1">
+                                                    <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger rounded-pill ti-btn-wave">
+                                                        <i class="ri-heart-fill"></i>
+                                                    </button>
+                                                </div>
+                                                <div>
+                                                    <span class="badge nft-like-badge text-default"><i class="ri-heart-fill me-1 text-danger align-middle inline-block"></i>2.1k</span>
+                                                </div>
+                                                <p class="mb-0 nft-auction-time">
+                                                    05hrs : 28m : 59s
+                                                </p>
+                                            </div>
+                                            <div class="box-body !p-2">
+                                                <img src="../assets/images/nft-images/13.png" class="card-img mb-3" alt="...">
+                                                <div class="p-2">
+                                                    <div class="mb-3">
+                                                        <a href="nft-details.html"><h6 class="font-semibold mb-1 truncate">Synthwave Dream</h6></a>
+                                                        <a href="javascript:void(0);"><span class="text-[13px] text-textmuted font-medium">By CyborgDreamer</span></a>
+                                                    </div>
+                                                    <div class="flex items-end justify-between gap-2 flex-wrap">
+                                                        <div class="flex-grow-1">
+                                                            <span class="text-textmuted text-[12px] block mb-1">Current Bid</span>
+                                                            <div class="flex items-center gap-2 font-semibold">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/crypto-currencies/crypto-icons/ethereum-eth-logo.svg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div>
+                                                                    1.8 ETH
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                        <div>
+                                                            <button class="ti-btn ti-btn-primary">Place a Bid</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-2 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

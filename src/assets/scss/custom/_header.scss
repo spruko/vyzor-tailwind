@@ -1,0 +1,417 @@
+@use "variables";
+/* Start::app-header */
+.app-header {
+    @apply max-w-full h-[4.25rem] z-[100] fixed top-[0] inset-x-[0] bg-headerbg border-b border-b-headerbordercolor transition-all duration-[0.1s] ease-[ease];
+
+  #mainHeaderProfile {
+    @apply text-headerprimecolor;
+  }
+}
+.header-element.header-search {
+  .header-search-icon {
+    @apply w-[1.9rem] h-[1.9rem] text-headerprimecolor rounded-[50%] flex items-center justify-center top-[2px] end-[3px];
+  }
+}
+@media (min-width: 1165px) {
+  .header-element.header-search input {
+    @apply w-[350px];
+  }
+}
+@media (min-width: 992px) {
+  .app-header {
+    @apply ps-64;
+  }
+}
+
+.header-icon-pulse {
+  @apply absolute w-[5px] h-[5px] top-[1.35rem] end-[18px];
+}
+
+.related-app {
+@apply text-center rounded-defaultradius border border-defaultborder;
+
+  &:hover {
+    @apply bg-light;
+  }
+}
+
+.header-profile-dropdown {
+  @apply min-w-48;
+}
+
+/* End::app-header */
+
+/* Start::main-header-container */
+.main-header-container {
+  @apply flex items-stretch justify-between h-full;
+
+  .header-content-left,
+  .header-content-right {
+    @apply flex items-stretch my-auto;
+  } 
+  .header-content-right {
+    @apply start-0;
+  }
+  .header-element {
+    @apply flex items-stretch;
+  }
+
+  .header-link {
+    @apply flex items-center py-4 px-2;
+
+    &:hover,
+    &.show {
+      .header-link-icon {
+        @apply text-primary fill-primary;
+      }
+    }
+  }
+
+  .header-link-icon {
+    @apply w-9 h-9 text-base fill-headericoncolor text-headericoncolor transition-all duration-[0.05s] ease-[ease] relative p-1.5 rounded-[50%] bg-white border border-defaultborder;
+  }
+
+  .dropdown-toggle {
+    @apply decoration-["none"];
+
+    &::after {
+      @apply content-[""];
+    }
+  }
+
+  .main-profile-user {
+    .hs-dropdown-menu {
+      @apply w-52;
+    }
+
+    .ti-dropdown-item {
+      @apply font-normal text-[0.813rem] py-5 px-4 h-[2.375rem] flex items-center text-defaulttextcolor;
+
+      &:hover {
+        @apply text-primary;
+
+        i {
+         @apply text-primary opacity-[1];
+        }
+      }
+    }
+  }
+
+  .main-header-dropdown {
+    @apply border-0 shadow-[0px_4px_16px_rgba(0,_0,_0,_0.1)] top-[0]; 
+    inset-block-start: 0 !important;
+    li {
+    @apply border-b border-b-defaultborder;
+      &:last-child {
+        @apply border-b-0;
+      }
+      ul.sub-list {
+        li {
+         @apply border-b-0;
+        }
+      }
+    }
+    .ti-dropdown-item {
+      @apply py-[0.6rem] px-4;
+      &:last-child {
+        @apply bottom-[0];
+      }
+    }
+  }
+
+  .cart-dropdown .main-header-dropdown {
+    @apply w-[21rem];
+  }
+
+  .notifications-dropdown .main-header-dropdown {
+    @apply w-[21rem];
+  }
+}
+
+// @keyframes slideIn {
+//   0% {
+//     opacity: 0;
+//     transform: translateY(6rem);
+//   }
+
+//   100% {
+//     opacity: 1;
+//   }
+
+//   0% {
+//     opacity: 0;
+//     transform: translateY(6rem);
+//   }
+// }
+
+[dir="rtl"] {
+  .sidemenu-toggle {
+    .open-toggle {
+      @apply rotate-180;
+    }
+  }
+  .app-header {
+    .ti-dropdown-menu-end {
+      --bs-position: end;
+    }
+  }
+}
+
+/* End::main-header-container */
+
+/* Start::Header-dropdown */
+.header-product-item {
+  @apply start-0 flex;
+
+  li {
+    @apply relative list-[none] text-[0.75rem] font-normal text-textmuted pe-[0.938rem];
+  }
+
+  li:nth-child(2),
+  li:nth-child(3),
+  li:nth-child(4) {
+    & {
+      @apply before:absolute before:content-[""] before:-start-[0.438rem] before:w-[1px] before:top-1 h-2.5 before:bg-textmuted before:opacity-[0.1];
+    }
+  }
+}
+
+.header-cart-remove {
+  i {
+    @apply text-defaulttextcolor opacity-[0.5] font-semibold;
+  }
+  &:hover i {
+    @apply text-danger opacity-[1];
+  }
+}
+.ti-dropdown-item-close1 {
+  i {
+    @apply text-defaulttextcolor opacity-[0.2];
+  }
+  &:hover i {
+    @apply opacity-[1];
+  }
+}
+@media(max-width: 575.98px) {
+  .header-element.dropdown {
+    position: initial;
+  }
+}
+/* End::Header-dropdown */
+
+/* Start::header-search */
+#searchModal {
+  .form-control {
+    @apply relative;
+  }
+
+  .input-group {
+    @apply border-2 border-primary rounded-[0.25rem];
+
+    i {
+      @apply text-textmuted;
+    }
+  }
+}
+
+.header-search {
+  @apply relative my-auto;
+}
+.autoComplete_wrapper > {
+  .header-search-bar {
+    @apply relative min-w-80 rounded-[0.5rem] pt-1.5 pe-8 pb-1.5 ps-3 border border-defaultborder bg-transparent;
+    &:focus {
+      @apply border border-defaultborder bg-transparent;
+    }
+  }
+}
+.header-search-bar{
+  @apply pe-8;
+}
+.header-search-icon {
+@apply absolute top-[.5625rem] end-3 text-textmuted;
+}
+.header-profile-img {
+  @apply w-8 h-8;
+}
+
+/* End::header-search */
+
+/* Start::header-country-selector */
+.country-selector {
+  .header-link img {
+    @apply w-7 h-7;
+  }
+}
+
+/* End::header-country-selector */
+
+/* Start:header dropdowns scroll */
+#header-notification-scroll,
+#header-cart-items-scroll {
+  @apply min-h-80 overflow-scroll;
+   max-height: 20rem !important;
+}
+
+/* End:header dropdowns scroll */
+
+/* Start::header badge pulse */
+.pulse {
+  @apply block cursor-pointer;
+  // @apply block cursor-pointer animate-pulsesecondary;
+  &.pulse-secondary {
+    @apply shadow-[0_0_0_secondary/40];
+  }
+}
+
+.pulse {
+  &.pulse-secondary {
+    @apply animate-[pulse-secondary_2s_linear_infinite];
+  }
+}
+
+/* End::header badge pulse */
+
+/* Start::Header fullscreen responsive */
+@media (max-width: 767.98px) {
+  .header-element.header-fullscreen {
+    @apply hidden;
+  }
+}
+
+/* End::Header fullscreen responsive */
+
+/* Start::Responsive header dropdowns */
+@media (max-width: 575.98px) {
+  .app-header {
+    .hs-dropdown-menu {
+      @apply w-full;
+    }
+  }
+}
+
+/* End::Responsive header dropdowns */
+
+/* Start::Responsive Search */
+[dir="rtl"] {
+  .header-element.header-search {
+    .autoComplete_wrapper > .header-search-bar {
+      @apply pt-1.5 pe-3 pb-1.5 ps-8;
+    }
+  }
+}
+/* End::Responsive Search */
+
+/* Start::toggle */
+.animated-arrow.hor-toggle {
+  @apply text-center w-8 text-[1.2rem] relative my-[0.3125rem] mx-0 me-4; 
+}
+
+.animated-arrow {
+  @apply absolute start-0 top-[0] z-[102] cursor-pointer p-4 mt-1.5 mb-0 ms-2 me-0 transition-all duration-[0.05s] ease-in-out;
+}
+
+.animated-arrow.hor-toggle span {
+  @apply align-middle;
+}
+
+.animated-arrow span {
+  @apply cursor-pointer !h-[0.075rem] w-3 bg-textmuted absolute block content-[""] !transition-all !duration-[0.05s] !ease-in-out;
+}
+
+.animated-arrow span:before,
+.animated-arrow span:after {
+  @apply transition-all duration-[0.05s] ease-in-out;
+}
+
+.animated-arrow span:before {
+  @apply -top-[0.375rem] w-[1.4375rem];
+}
+
+.animated-arrow span:after {
+  @apply -bottom-[0.375rem] w-[15px];
+}
+
+.animated-arrow span:before,
+.animated-arrow span:after {
+  @apply cursor-pointer !h-[0.075rem] w-4 bg-textmuted absolute block content-[""];
+}
+
+/* End::toggle */
+.switcher-icon svg {
+ @apply animate-spin;
+}
+/* Start::header notification dropdown */
+.header-notification-text {
+  @apply max-w-[14.5rem];
+}
+/* Start::header notification dropdown */
+
+/* Start::header dashboards dropdown */
+.btn.header-dashboards-button {
+  @apply min-w-56 border-0 py-2 px-[0.85rem] rounded-[0.5rem] text-headerprimecolor font-light  min-h-[2.3994rem] text-[13px];  
+}
+.dashboard-dropdown {
+  @apply min-w-56 top-[11px];
+  li {
+    @apply border-b border-b-defaultborder;
+    &:last-child {
+      @apply border-b-0;
+
+    }
+  }
+  .dashboards-dropdown-item {
+    @apply py-3 px-4;
+  }
+}
+/* End::header dashboards dropdown */
+
+@media (max-width: 1199.98px) {
+  .btn.header-dashboards-button,.dashboard-dropdown {
+    @apply min-w-48;
+  }
+  .header-search-bar {
+    @apply w-44;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .main-header-container .main-header-dropdown {
+    @apply rounded-none  -top-[0.0625rem];
+  }
+}
+
+@media (max-width: 575.98px) {
+  .main-header-container .header-element .header-link {
+    @apply py-2 px-[0.3rem];
+  }
+}
+/* Start:: cart color indicator */
+.text-cart-headset {
+  @apply text-[#19719e];
+}
+.text-cart-handbag {
+  @apply text-[#de8cb2];
+}
+.text-cart-alaramclock {
+  @apply text-[#06a7ef];
+}
+.text-cart-sweatshirt {
+  @apply text-[#decac1];
+}
+.text-cart-smartwatch {
+  @apply text-[#fb6c67];
+}
+/* End:: cart color indicator */
+
+/* Start:: header animate bell */
+.animate-bell {
+  @apply ring origin-[50%_4px];
+}
+/* End:: header animate bell */
+
+/* Start:: Cart Dropdown */
+.form-control-cart {
+  @apply w-4 p-0 text-[13px] bg-transparent;
+}
+/* End:: Cart Dropdown */

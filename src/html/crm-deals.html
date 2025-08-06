@@ -1,0 +1,679 @@
+@SPK@include("partials/mainhead.html")
+
+<!-- FlatPickr CSS -->
+<link rel="stylesheet" href="../assets/libs/flatpickr/flatpickr.min.css">
+
+<link rel="stylesheet" href="../assets/libs/dragula/dragula.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Deals</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Apps</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">CRM</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Deals</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center flex-wrap gap-2 justify-between">
+                                    <div class="flex items-center">
+                                        <span class="font-medium text-[16px] me-1">Deals</span>
+                                    </div>
+                                    <div class="flex flex-wrap gap-2">
+                                        <button class="ti-btn ti-btn-primary" data-hs-overlay="#create-contact"><i class="ri-add-line me-1 font-medium align-middle"></i>New Deal</button>
+                                        <button class="ti-btn ti-btn-success">Export As CSV</button>
+                                        <div class="ti-dropdown hs-dropdown">
+                                            <a href="javascript:void(0);" class="ti-btn ti-btn-light ti-btn-wave waves-effect waves-light" data-bs-toggle="dropdown" aria-expanded="false">
+                                                Sort By<i class="ri-arrow-down-s-line align-middle ms-1 inline-block"></i>
+                                            </a>
+                                            <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu">
+                                                <li><a class="ti-dropdown-item" href="javascript:void(0);">Newest</a></li>
+                                                <li><a class="ti-dropdown-item" href="javascript:void(0);">Date Added</a></li>
+                                                <li><a class="ti-dropdown-item" href="javascript:void(0);">A - Z</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+                <!-- Start::row-2 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 col-span-12">
+                        <div class="box">
+                            <div class="box-body !p-3">
+                                <div class="!flex items-top !flex-wrap !justify-between">
+                                    <div>
+                                        <div class="font-medium text-[15px] lead-discovered">Leads Discovered</div>
+                                        <span class=" badge bg-light !text-defaulttextcolor">24 Leads</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-primary font-medium">$25,238</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 col-span-12">
+                        <div class="box">
+                            <div class="box-body !p-3">
+                                <div class="!flex items-top !flex-wrap !justify-between">
+                                    <div>
+                                        <div class="font-medium text-[15px] lead-qualified">Qualified Leads</div>
+                                        <span class=" badge bg-light !text-defaulttextcolor">17 Leads</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-warning font-medium">$32,453</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 col-span-12">
+                        <div class="box">
+                            <div class="box-body !p-3">
+                                <div class="!flex items-top !flex-wrap !justify-between">
+                                    <div>
+                                        <div class="font-medium text-[15px] contact-initiated">Contact Initiated</div>
+                                        <span class=" badge bg-light !text-defaulttextcolor">5 Leads</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-success font-medium">$13,756</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 col-span-12">
+                        <div class="box">
+                            <div class="box-body !p-3">
+                                <div class="!flex items-top !flex-wrap !justify-between">
+                                    <div>
+                                        <div class="font-medium text-[15px] need-identified">Needs Identified</div>
+                                        <span class=" badge bg-light !text-defaulttextcolor">43 Leads</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-info font-medium">$47,093</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 col-span-12">
+                        <div class="box">
+                            <div class="box-body !p-3">
+                                <div class="!flex items-top !flex-wrap !justify-between">
+                                    <div>
+                                        <div class="font-medium text-[15px] negotiation">Negotiation</div>
+                                        <span class=" badge bg-light !text-defaulttextcolor">15 Leads</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-danger font-medium">$26,146</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 xl:col-span-4 lg:col-span-6 md:col-span-6 col-span-12">
+                        <div class="box">
+                            <div class="box-body !p-3">
+                                <div class="!flex items-top !flex-wrap !justify-between">
+                                    <div>
+                                        <div class="font-medium text-[15px] deal-finalized">Deal Finalized</div>
+                                        <span class=" badge bg-light !text-defaulttextcolor">127 Deals</span>
+                                    </div>
+                                    <div>
+                                        <span class="text-secondary font-medium">$1,74,679</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End::row-2 -->
+
+                <!-- Start::row-3 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-2 col-span-12" id="leads-discovered">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/12.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Service Upgrade</div>
+                                    </div>
+                                    <div>$5000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Spruko Technologies</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">24,Jun 2024 - 12:45PM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/5.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Product Demo</div>
+                                    </div>
+                                    <div>$50,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Acme Corporation LTD</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">18,Apr 2024 - 11:22AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/15.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Website Redesign</div>
+                                    </div>
+                                    <div>$20,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Embark Technologies</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">12,Jul 2024 - 10:15AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/6.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Consulting Services</div>
+                                    </div>
+                                    <div>$10,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Adam Johnson</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">29,Jul 2024 - 4:45PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 col-span-12" id="leads-qualified">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Event Sponsorship</div>
+                                    </div>
+                                    <div>$10,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Initech Info</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">21,May 2024 - 10:25AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Sales Training</div>
+                                    </div>
+                                    <div>$6,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Soylent Corp</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">10,May 2024 - 9:20AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/14.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Content Creation</div>
+                                    </div>
+                                    <div>$3,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Hooli Technologies</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">25,Aug 2024 - 3:38PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 col-span-12" id="contact-initiated">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/3.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">E-commerce Integration</div>
+                                    </div>
+                                    <div>$12,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Spice Infotech</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">15,Sep 2024 - 8:32PM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/16.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Ad Campaign</div>
+                                    </div>
+                                    <div>$5,500</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Umbrella Corp</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">17,Jun 2024 - 10:54AM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 col-span-12" id="needs-identified">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/10.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Webinar Series</div>
+                                    </div>
+                                    <div>$9,500</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Massive Dynamic</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">16,May 2024 - 11:22AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/13.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">SEO Audit</div>
+                                    </div>
+                                    <div>$3,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Logitech ecostics</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">27,Apr 2024 - 5:15PM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/8.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Loyalty Program</div>
+                                    </div>
+                                    <div>$12,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">Globex Corp</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">26,Jul 2024 - 5:28AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/9.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">CRM Integration</div>
+                                    </div>
+                                    <div>$10,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">CrystalClear Consulting</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">14,May 2024 - 11:29PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 col-span-12" id="negotiation">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/16.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Media Analytics</div>
+                                    </div>
+                                    <div>$9,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">GlobalConnect</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">18,Mar 2024 - 2:32PM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded bg-light">
+                                                <img src="../assets/images/faces/21.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Lead Nurturing Strategy</div>
+                                    </div>
+                                    <div>$4,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">AlphaTech Solutions</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">16,Jul 2024 - 7:53AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                PL
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Website Maintenance</div>
+                                    </div>
+                                    <div>$7,500</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">RedRock Industries</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">30,Jul 2024 - 6:30AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/2.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Newsletter Campaign</div>
+                                    </div>
+                                    <div>$2,500</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">CoreTech Solutions</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">12,May 2024 - 10:22AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/17.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Graphic Design</div>
+                                    </div>
+                                    <div>$5,000</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">TechPro Services</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">10,Jul 2024 - 10:15PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-2 col-span-12" id="deal-finalized">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">CRM Training</div>
+                                    </div>
+                                    <div>$4,200</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">BlueSky Industries</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">15,May 2024 - 8:20AM</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center font-medium justify-between gap-1 flex-wrap">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <div class="leading-none">
+                                            <span class="avatar avatar-sm avatar-rounded">
+                                                <img src="../assets/images/faces/10.jpg" alt="">
+                                            </span>
+                                        </div>
+                                        <div class="text-[14px]">Market Research</div>
+                                    </div>
+                                    <div>$10,500</div>
+                                </div>
+                                <div class="deal-description">
+                                    <div class="my-1">
+                                        <a href="javascript:void(0);" class="company-name">BrightStar Solutions</a>
+                                    </div>
+                                    <div class="text-textmuted text-[12px]">28,Jun 2024 - 9:27PM</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End::row-3 -->
+
+                <!-- Start:: New Deal -->
+                <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500" id="create-contact" tabindex="-1" aria-hidden="true">
+                    <div class="hs-overlay-open:mt-7 ti-modal-box max-w-[var(--bs-modal-width)] mx-auto mt-0 ease-out flex items-center min-h-[calc(100%_-_1.75rem_*_2)] lg:!max-w-4xl lg:w-full m-3 lg:mx-auto">
+                        <div class="ti-modal-content">
+                            <div class="ti-modal-header">
+                                <h6 class="ti-modal-title">New Deal</h6>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="ti-modal-body px-4">
+                                <div class="grid grid-cols-12 gap-x-6 gap-y-3">
+                                    <div class="xl:col-span-12">
+                                        <div class="mb-0 text-center">
+                                            <span class="avatar avatar-xxl avatar-rounded">
+                                                <img src="../assets/images/faces/9.jpg" alt="" id="profile-img">
+                                                <span class="badge rounded-pill bg-primary avatar-badge">
+                                                    <input type="file" name="photo" class="absolute w-full h-full opacity-0" id="profile-change">
+                                                    <i class="fe fe-camera"></i>
+                                                </span>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="xl:col-span-6">
+                                        <label for="deal-name" class="form-label">Contact Name</label>
+                                        <input type="text" class="form-control" id="deal-name" placeholder="Contact Name">
+                                    </div>
+                                    <div class="xl:col-span-6">
+                                        <label for="deal-lead-score" class="form-label">Deal Value</label>
+                                        <input type="number" class="form-control" id="deal-lead-score" placeholder="Deal Value">
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label for="company-name" class="form-label">Company Name</label>
+                                        <input type="text" class="form-control" id="company-name" placeholder="Company Name">
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label class="form-label">Last Contacted</label>
+                                        <div class="input-group">
+                                             <div class="input-group-text text-textmuted"> <i class="ri-calendar-line"></i> </div>
+                                            <input type="text" class="form-control" id="datetime" placeholder="Choose date with time">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ti-modal-footer">
+                                <button type="button" class="ti-btn ti-btn-light hs-dropdown-toggle" data-hs-overlay="create-contact">Cancel</button>
+                                <button type="button" class="ti-btn ti-btn-primary">Create Deal</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: New Deal -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Dragula JS -->
+    <script src="../assets/libs/dragula/dragula.min.js"></script>
+
+    <!-- Flat Picker JS -->
+    <script src="../assets/libs/flatpickr/flatpickr.min.js"></script>
+
+    <!-- CRM Deals JS -->
+    <script src="../assets/js/crm-deals.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,616 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Faq's</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Pages</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Faq's</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start:: row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12">
+                        <div class="box faq-banner-card">
+                            <div class="box-body !text-center">
+                                <div class="faq-banner-background">
+                                    <img src="../assets/images/media/media-65.png" alt="">
+                                </div>
+                                <h3 class="font-semibold text-primary">Frequently Asked Questions</h3>
+                                <span class="block text-textmuted mb-4">Find quick answers to common queries about using the admin panel.</span>
+                                <div class="grid justify-center">
+                                    <div class="xl:col-span-6">
+                                        <input type="text" class="form-control form-control-lg border-0 shadow-none" id="input-text" placeholder="Search Faq's">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-1 -->
+
+                <!-- Start:: row-2 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-3">
+                        <div class="box">
+                            <div class="box-body">
+                                <ul class="nav nav-tabs flex space-x-2 rtl:space-x-reverse !sm:flex-nowrap flex-wrap faq-nav" aria-label="Tabs" role="tablist">
+                                    <li type="button" class="hs-tab-active:bg-primary m-1 hs-tab-active:text-white p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white active w-full" data-hs-tab="#faq1">
+                                        <i class="ri-question-line me-2 text-[16px]"></i>General
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary m-1 hs-tab-active:text-white p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#faq2">
+                                        <i class="ri-user-line me-2 text-[16px]"></i>Account & Login
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary m-1 hs-tab-active:text-white p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#faq3">
+                                        <i class="ri-wallet-line me-2 text-[16px]"></i>Payments & Billing
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary m-1 hs-tab-active:text-white p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#faq4">
+                                        <i class="ri-global-line me-2 text-[16px]"></i>Website Usage & Features
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary m-1 hs-tab-active:text-white p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#faq5">
+                                        <i class="ri-customer-service-2-line me-2 text-[16px]"></i>Technical Support
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary m-1 hs-tab-active:text-white p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#faq6">
+                                        <i class="ri-lock-line me-2 text-[16px]"></i>Privacy & Security
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="xl:col-span-9 my-auto">
+                        <div class="grid grid-cols-12 gap-x-6 mb-4">
+                            <div class="xl:col-span-12">
+                                <div class="tab-content"> 
+                                    <div id="faq1" class=" border-0" role="tabpanel">
+                                        <div class="hs-accordion-group py-2 faq-accordion accordions-items-seperate">
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 active" id="accordionFAQ1">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2One">
+                                                    <h6>
+                                                        <i class="ri-information-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary"></i>What is this website about?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2One"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ1">
+                                                    <p class="!text-textmuted">
+                                                        This website provides information, services, and tools related to [your niche].
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10" id="hs-basic-with-title-and-arrow-stretched-heading-">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="headingcustomicon2Two">
+                                                    <h6>
+                                                        <i class="ri-user-add-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary"></i>How do I create an account?
+                                                    </h6>
+                                                </button>
+                                                <div id="headingcustomicon2Two"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ1">
+                                                    <p class="!text-textmuted">
+                                                        Click on the "Sign Up" button, fill in your details, and verify your email.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10" id="hs-basic-with-title-and-arrow-stretched-heading-">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="headingcustomicon2Three">
+                                                    <h6>
+                                                        <i class="ri-money-dollar-circle-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary"></i>Is this website free to use?
+                                                    </h6>
+                                                </button>
+                                                <div id="headingcustomicon2Three"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ1">
+                                                    <p class="!text-textmuted">
+                                                        Some features are free, while premium features may require a subscription.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10" id="hs-basic-with-title-and-arrow-stretched-heading-">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                aria-controls="collapsecustomicon2Four">
+                                                <h6>
+                                                    <i class="ri-headphone-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary"></i>How can I contact support?
+                                                </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Four"
+                                                class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                aria-labelledby="#accordionFAQ1">
+                                                <p class="!text-textmuted">
+                                                    You can reach our support team via the "Contact Us" page or email us at [support email].
+                                                </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10" id="hs-basic-with-title-and-arrow-stretched-heading-">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                aria-controls="collapsecustomicon2Five">
+                                                <h6>
+                                                    <i class="ri-shield-check-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary"></i>Is my personal data safe on this website?
+                                                </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Five" class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                aria-labelledby="#accordionFAQ1">
+                                                <p class="!text-textmuted">
+                                                    Yes, we use encryption and follow strict security measures to protect your data.
+                                                </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="faq2" class="hidden border-0" role="tabpanel">
+                                        <div class="hs-accordion-group py-2 faq-accordion accordions-items-seperate">
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 active" id="accordionFAQ2">
+                                            <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                aria-controls="collapsecustomicon2Six">
+                                                <h6>
+                                                    <i class="ri-lock-password-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How do I reset my password?
+                                                </h6>
+                                            </button>
+                                            <div id="collapsecustomicon2Six"
+                                                class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                aria-labelledby="#accordionFAQ2">
+                                                <p class="!text-textmuted">
+                                                    Click on "Forgot Password" on the login page and follow the instructions.
+                                                </p>
+                                            </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10" id="hs-basic-with-title-and-arrow-stretched-heading-">
+                                            <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                aria-controls="collapsecustomicon2Seven">
+                                                <h6>
+                                                    <i class="ri-mail-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Can I change my registered email? 
+                                                </h6>
+                                            </button>
+                                            <div id="collapsecustomicon2Seven"
+                                                class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                aria-labelledby="#accordionFAQ2">
+                                                <p class="!text-textmuted">
+                                                    Yes, go to account settings and update your email address. 
+                                                </p>
+                                            </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10" id="hs-basic-with-title-and-arrow-stretched-heading-">
+                                                    <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Eight">
+                                                    <h6>
+                                                        <i class="ri-mail-send-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Why am I not receiving the verification email?
+                                                    </h6>
+                                                    </button>
+                                                    <div id="collapsecustomicon2Eight"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ2">
+                                                    <p class="!text-textmuted">
+                                                        Check your spam folder or try resending the email from the login page.
+                                                    </p>
+                                                    </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10" id="hs-basic-with-title-and-arrow-stretched-heading-">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                aria-controls="collapsecustomicon2Nine">
+                                                <h6>
+                                                    <i class="ri-delete-bin-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Can I delete my account permanently?
+                                                </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Nine" class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                aria-labelledby="#accordionFAQ2">
+                                                <p class="!text-textmuted">
+                                                    Yes, you can request account deletion from your account settings. 
+                                                </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10" id="hs-basic-with-title-and-arrow-stretched-heading-">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                aria-controls="collapsecustomicon2Ten">
+                                                <h6>
+                                                    <i class="ri-user-settings-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How do I update my profile information?
+                                                </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Ten"
+                                                class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                aria-labelledby="#accordionFAQ2">
+                                                <p class="!text-textmuted">
+                                                    Go to your profile page and edit your details as needed.
+                                                </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="faq3" class="hidden border-0" role="tabpanel">
+                                        <div class="hs-accordion-group py-2 faq-accordion accordions-items-seperate">
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ3">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="headingcustomicon2Eleven">
+                                                    <h6>
+                                                        <i class="ri-bank-card-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>What payment methods do you accept?
+                                                    </h6>
+                                                </button>
+                                                <div id="headingcustomicon2Eleven"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ3">
+                                                    <p class="!text-textmuted">
+                                                        We accept credit/debit cards, PayPal, and other online payment gateways.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ3">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Twelve">
+                                                    <h6>
+                                                        <i class="ri-file-text-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How can I get an invoice for my purchase?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Twelve"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ3">
+                                                    <p class="!text-textmuted">
+                                                        You can download invoices from the "Billing" section in your account.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ3">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Thirteen">
+                                                    <h6>
+                                                        <i class="ri-refund-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Do you offer refunds?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Thirteen"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ3">
+                                                    <p class="!text-textmuted">
+                                                        Refunds are subject to our refund policy. Please check our terms and conditions.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ3">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="headingcustomicon2Fourteen">
+                                                    <h6>
+                                                        <i class="ri-shield-check-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Is my payment information secure?
+                                                    </h6>
+                                                </button>
+                                                <div id="headingcustomicon2Fourteen"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ3">
+                                                    <p class="!text-textmuted">
+                                                        Yes, all transactions are processed securely using encrypted payment gateways.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ3">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Fifteen">
+                                                    <h6>
+                                                        <i class="ri-close-circle-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Can I cancel my subscription anytime?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Fifteen"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ3">
+                                                    <p class="!text-textmuted">
+                                                        Yes, you can cancel your subscription from your account settings.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="faq4" class="hidden border-0" role="tabpanel">
+                                        <div class="hs-accordion-group py-2 faq-accordion accordions-items-seperate">
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ4">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Sixteen">
+                                                    <h6>
+                                                        <i class="ri-search-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How do I search for specific content on the website?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Sixteen"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ4">
+                                                    <p class="!text-textmuted">
+                                                        Use the search bar at the top of the page to find what you need.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ4">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Seventeen">
+                                                    <h6>
+                                                        <i class="ri-bookmark-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Can I save my favorite content for later?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Seventeen"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ4">
+                                                    <p class="!text-textmuted">
+                                                        Yes, you can bookmark or save items to your profile for easy access.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ4">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Eighteen">
+                                                    <h6>
+                                                        <i class="ri-bug-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How do I report a bug or issue?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Eighteen"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ4">
+                                                    <p class="!text-textmuted">
+                                                        You can report bugs via the "Report Issue" form in the help section.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ4">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Nineteen">
+                                                    <h6>
+                                                        <i class="ri-smartphone-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Does the website support mobile devices?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Nineteen"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ4">
+                                                    <p class="!text-textmuted">
+                                                        Yes, the website is fully responsive and works on all devices.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ4">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Twenty">
+                                                    <h6>
+                                                        <i class="ri-share-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Can I share website content on social media?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Twenty"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ4">
+                                                    <p class="!text-textmuted">
+                                                        Yes, use the share buttons to post content on your preferred platform.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="faq5" class="hidden border-0" role="tabpanel">
+                                        <div class="hs-accordion-group py-2 faq-accordion accordions-items-seperate">
+                                            <div class="hs-accordion !border-0 active border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ5">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2TwentyOne">
+                                                    <h6>
+                                                        <i class="ri-time-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Why is the website not loading properly?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2TwentyOne"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ5">
+                                                    <p class="!text-textmuted">
+                                                        Try clearing your browser cache or switching to a different browser.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ5">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2TwentyTwo">
+                                                    <h6>
+                                                        <i class="ri-wifi-off-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>What should I do if I experience slow loading times?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2TwentyTwo"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ5">
+                                                    <p class="!text-textmuted">
+                                                        Check your internet connection and try reloading the page.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ5">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2TwentyThree">
+                                                    <h6>
+                                                        <i class="ri-notification-2-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How do I enable notifications on this website??
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2TwentyThree"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ5">
+                                                    <p class="!text-textmuted">
+                                                        Allow notifications when prompted by your browser or enable them in settings.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ5">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2TwentyFour">
+                                                    <h6>
+                                                        <i class="ri-apps-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Is there a mobile app for this website?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2TwentyFour"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ5">
+                                                    <p class="!text-textmuted">
+                                                        If available, you can download it from the App Store or Google Play.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ5">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2TwentyFive">
+                                                    <h6>
+                                                        <i class="ri-flag-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How can I report inappropriate content?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2TwentyFive"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ5">
+                                                    <p class="!text-textmuted">
+                                                        Click the "Report" button next to the content or contact support.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="faq6" class="hidden border-0" role="tabpanel">
+                                        <div class="hs-accordion-group py-2 faq-accordion accordions-items-seperate">
+                                            <div class="hs-accordion !border-0  border-defaultborder dark:border-defaultborder/10 active" id="accordionFAQ6">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2TwentySix">
+                                                    <h6>
+                                                        <i class="ri-shield-keyhole-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How do you protect my personal data?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2TwentySix"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ6">
+                                                    <p class="!text-textmuted">
+                                                        We use encryption, secure servers, and strict access controls to protect your data.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ6">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2TwentySeven">
+                                                    <h6>
+                                                        <i class="ri-eye-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Can I control who sees my information?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2TwentySeven"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ6">
+                                                    <p class="!text-textmuted">
+                                                        Yes, you can adjust privacy settings in your account preferences.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ6">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2TwentyEight">
+                                                    <h6>
+                                                        <i class="ri-forbid-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>Do you sell my data to third parties?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2TwentyEight"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ6">
+                                                    <p class="!text-textmuted">
+                                                        No, we do not sell or share your personal information without your consent.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ6">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="headingcustomicon2TwentyNine">
+                                                    <h6>
+                                                        <i class="ri-alarm-warning-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>How do I report a security concern?
+                                                    </h6>
+                                                </button>
+                                                <div id="headingcustomicon2TwentyNine"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ6">
+                                                    <p class="!text-textmuted">
+                                                        Contact our security team via the "Report Security Issue" option in the Help section.
+                                                    </p>
+                                                </div>
+                                            </div>
+                                            <div class="hs-accordion !border-0 border-defaultborder dark:border-defaultborder/10 " id="accordionFAQ6">
+                                                <button class="hs-accordion-toggle hs-accordion-button hs-accordion-active:text-primary !bg-white inline-flex items-center justify-between gap-x-3 w-full font-semibold text-start text-gray-800 rounded-lg disabled:opacity-50 disabled:pointer-events-none dark:hs-accordion-active:text-blue-500 dark:text-gray-200 dark:hover:text-gray-400 dark:focus:outline-none dark:focus:text-gray-400"
+                                                    aria-controls="collapsecustomicon2Thirty">
+                                                    <h6>
+                                                        <i class="ri-lock-line font-medium avatar avatar-sm avatar-rounded bg-primary-transparent !text-[1.25rem] me-2 text-primary flex-shrink-0"></i>What should I do if I suspect unauthorized access to my account?
+                                                    </h6>
+                                                </button>
+                                                <div id="collapsecustomicon2Thirty"
+                                                    class="hs-accordion-content hs-accordion-body hidden w-full overflow-hidden transition-[height] duration-300"
+                                                    aria-labelledby="#accordionFAQ6">
+                                                    <p class="!text-textmuted">
+                                                        Change your password immediately and enable two-factor authentication (2FA).
+                                                    </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-2 -->
+
+                <!-- Start:: row-3 -->
+                <div class="grid grid-cols-12 gap-x-6 col-span-12">
+                    <div class="xl:col-span-3 col-span-12">
+                        <div class="box bg-primary-transparent border-0">
+                            <div class="box-body p-0 text-center">
+                                <img src="../assets/images/media/media-74.png" alt="" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="xl:col-span-9 col-span-12">
+                        <h5 class="font-semibold">Still Have Questions? Post them here!</h5>
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="grid grid-cols-12 gap-x-6 gap-y-2 mb-3">  
+                                    <div class="xl:col-span-6"> 
+                                        <label for="user-name" class="form-label">Your Name</label> 
+                                        <input type="text" class="form-control" id="user-name" placeholder="Enter Your Name"> 
+                                    </div> 
+                                    <div class="xl:col-span-6"> 
+                                        <label for="user-email" class="form-label">Email Id</label> 
+                                        <input type="text" class="form-control" id="user-email" placeholder="Enter Email"> 
+                                    </div> 
+                                    <div class="xl:col-span-12"> 
+                                        <label for="text-area" class="form-label">Post Your Question</label> 
+                                        <textarea class="form-control" placeholder="Enter your question here" id="text-area" rows="2"></textarea> 
+                                    </div> 
+                                </div>
+                                <button type="button" class="ti-btn ti-btn-success float-end">Send<i class="ri-send-plane-2-line ms-2"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-3 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

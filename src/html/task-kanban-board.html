@@ -1,0 +1,891 @@
+@SPK@include("partials/mainhead.html")
+
+<link rel="stylesheet" href="../assets/libs/filepond/filepond.min.css">
+<link rel="stylesheet" href="../assets/libs/filepond-plugin-image-preview/filepond-plugin-image-preview.min.css">
+<link rel="stylesheet" href="../assets/libs/filepond-plugin-image-edit/filepond-plugin-image-edit.min.css">
+
+<link rel="stylesheet" href="../assets/libs/dragula/dragula.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Kanban Board</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Apps</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Task</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Kanban Board</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start:: row-1 -->
+                <div class="sm:grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-body p-3">
+                                <div class="sm:flex items-center flex-wrap gap-3 kanban-header justify-between">
+                                    <div class="sm:flex items-center flex-wrap gap-3 sm:w-50 sm:mb-0 mb-3">
+                                        <div class="sm:mb-0 mb-3">
+                                            <button class="ti-btn ti-btn-primary me-2" data-hs-overlay="#add-board"><i class="ri-add-line me-1 font-medium align-middle"></i>New Board</button>
+                                        </div>
+                                        <div>
+                                            <div class="avatar-list-stacked">
+                                                <span class="avatar avatar-sm avatar-rounded">
+                                                    <img src="../assets/images/faces/2.jpg" alt="img">
+                                                </span>
+                                                <span class="avatar avatar-sm avatar-rounded">
+                                                    <img src="../assets/images/faces/8.jpg" alt="img">
+                                                </span>
+                                                <span class="avatar avatar-sm avatar-rounded">
+                                                    <img src="../assets/images/faces/2.jpg" alt="img">
+                                                </span>
+                                                <span class="avatar avatar-sm avatar-rounded">
+                                                    <img src="../assets/images/faces/10.jpg" alt="img">
+                                                </span>
+                                                <span class="avatar avatar-sm avatar-rounded">
+                                                    <img src="../assets/images/faces/4.jpg" alt="img">
+                                                </span>
+                                                <span class="avatar avatar-sm avatar-rounded">
+                                                    <img src="../assets/images/faces/13.jpg" alt="img">
+                                                </span>
+                                                <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                    +8
+                                                </a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="sm:flex items-center flex-wrap justify-end gap-3">
+                                        <select class="form-control kanban-sortby" data-trigger name="choices-single-default" id="choices-single-default">
+                                            <option value="">Sort By</option>
+                                            <option value="Newest">Newest</option>
+                                            <option value="Date Added">Date Added</option>
+                                            <option value="Type">Type</option>
+                                            <option value="A - Z">A - Z</option>
+                                        </select>
+                                        <div class="flex sm:mt-0 mt-3" role="search">
+                                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                                            <button class="ti-btn ti-btn-light" type="submit">Search</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-1 -->
+
+                <!-- Start::row-2 -->
+                <div class="VYZOR-kanban-board">
+                    <div class="kanban-tasks-type new">
+                        <div class="pe-3 mb-3">
+                            <div class="flex justify-between items-center">
+                                <span class="block font-medium text-[15px]">New - 04</span>
+                                <div>
+                                    <a aria-label="anchor" href="javascript:void(0)" class="ti-btn ti-btn-sm bg-white text-defaulttextcolor  border border-defaultborder ti-btn-wave" data-hs-overlay="#add-task">
+                                        <i class="ri-add-line align-middle me-1 font-medium"></i>Add Task
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kanban-tasks" id="new-tasks">
+                            <div id="new-tasks-draggable" data-view-ti-btn="new-tasks">
+                                <div class="task-null-background" draggable="false">
+                                    <img src="../assets/images/media/media-81.svg" alt="">
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 28 May</div>
+                                                <div>2 days left</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 11</span><span class="ms-1 badge">UI/UX</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <h6 class="font-medium mb-1 text-[15px]">New Dashboard design.</h6>
+                                                <div class="kanban-task-description">Lorem ipsum dolor sit amet consectetur adipisicing elit, Nulla soluta consectetur sit amet elit dolor sit amet.</div>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">12</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">02</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/11.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/12.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/7.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/8.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 30 May</div>
+                                                <div>2 days left</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 05</span><span class="ms-1 badge">Marketing</span><span class="ms-1 badge">Finance</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <h6 class="font-medium mb-1 text-[15px]">Marketing next projects.</h6>
+                                                <div class="kanban-task-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla soluta </div>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">40</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">08</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/13.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/6.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 02 Jun</div>
+                                                <div>1 days left</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 08</span><span class="ms-1 badge">Designing</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <div class="task-image mt-2">
+                                                    <img src="../assets/images/media/media-36.jpg" class="img-fluid rounded kanban-image" alt="">
+                                                </div>
+                                                <h6 class="font-medium mb-0 mt-2">Design multi usage landing.</h6>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">16</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">28</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/2.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/8.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/5.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/10.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid view-more-button mt-3">
+                            <button class="ti-btn ti-btn-primary-light ti-btn-wave">View More</button>
+                        </div>
+                    </div>
+                    <div class="kanban-tasks-type todo">
+                        <div class="pe-3 mb-3">
+                            <div class="flex justify-between items-center">
+                                <span class="block font-medium text-[15px]">Todo - 36</span>
+                                <div>
+                                    <a aria-label="anchor" href="javascript:void(0)" class="ti-btn ti-btn-sm bg-white text-defaulttextcolor border border-defaultborder ti-btn-wave" data-hs-overlay="#add-task">
+                                        <i class="ri-add-line align-middle me-1 font-medium"></i>Add Task
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kanban-tasks" id="todo-tasks">
+                            <div id="todo-tasks-draggable" data-view-ti-btn="todo-tasks">
+                                <div class="task-null-background" draggable="false">
+                                    <img src="../assets/images/media/media-81.svg" alt="">
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 01 Jun</div>
+                                                <div>10 days left</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 07</span><span class="ms-1 badge">Admin</span><span class="ms-1 badge">Authentication</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <h6 class="font-medium mb-1 text-[15px]">Adding Authentication Pages.</h6>
+                                                <div class="kanban-task-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla soluta </div>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">06</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">02</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/9.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/8.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/14.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 05 Jun</div>
+                                                <div>14 days left</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 15</span><span class="ms-1 badge">Planning</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <div class="task-image mt-2">
+                                                    <img src="../assets/images/media/media-41.jpg" class="img-fluid rounded kanban-image" alt="">
+                                                </div>
+                                                <h6 class="font-medium mb-0 mt-2">New Project Discussion.</h6>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">17</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">06</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/2.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/8.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/5.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/10.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid view-more-button mt-3">
+                            <button class="ti-btn ti-btn-warning-light ti-btn-wave">View More</button>
+                        </div>
+                    </div>
+                    <div class="kanban-tasks-type in-progress">
+                        <div class="pe-3 mb-3">
+                            <div class="flex justify-between items-center">
+                                <span class="block font-medium text-[15px]">On Going - 25</span>
+                                <div>
+                                    <a aria-label="anchor" href="javascript:void(0)" class="ti-btn ti-btn-sm bg-white text-defaulttextcolor border border-defaultborder ti-btn-wave"  data-hs-overlay="#add-task">
+                                        <i class="ri-add-line align-middle me-1 font-medium"></i>Add Task
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kanban-tasks" id="inprogress-tasks">
+                            <div id="inprogress-tasks-draggable" data-view-ti-btn="inprogress-tasks">
+                                <div class="task-null-background" draggable="false">
+                                    <img src="../assets/images/media/media-81.svg" alt="">
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 02 Jun</div>
+                                                <div>5 days left</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 13</span><span class="ms-1 badge">UI Design</span><span class="ms-1 badge">Development</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <h6 class="font-medium mb-1 text-[15px]">Create Calendar & Mail pages.</h6>
+                                                <div class="kanban-task-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla soluta </div>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">05</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">13</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/13.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/6.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 03 Jun</div>
+                                                <div>12 days left</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge ms-1">#SPK - 09</span><span class="ms-1">Product</span></div>
+                                                <div class="ti-dropdown hs-dropdown"> 
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <h6 class="font-medium mb-1 text-[15px]">Project design Figma,Sketch.</h6>
+                                                <div class="kanban-task-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla soluta </div>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">02</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">0</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/12.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid view-more-button mt-3">
+                            <button class="ti-btn ti-btn-info-light ti-btn-wave">View More</button>
+                        </div>
+                    </div>
+                    <div class="kanban-tasks-type inreview">
+                        <div class="pe-3 mb-3">
+                            <div class="flex justify-between items-center">
+                                <span class="block font-medium text-[15px]">In Review - 02</span>
+                                <div>
+                                    <a aria-label="anchor" href="javascript:void(0)" class="ti-btn ti-btn-sm bg-white text-defaulttextcolor border ti-btn-wave border-defaultborder"  data-hs-overlay="#add-task">
+                                        <i class="ri-add-line align-middle me-1 font-medium"></i>Add Task
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kanban-tasks" id="inreview-tasks">
+                            <div id="inreview-tasks-draggable" data-view-ti-btn="inreview-tasks">
+                                <div class="task-null-background" draggable="false">
+                                    <img src="../assets/images/media/media-81.svg" alt="">
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 05 Jun</div>
+                                                <div>14 days left</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 15</span><span class="ms-1 badge">Review</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <div class="task-image mt-2">
+                                                    <img src="../assets/images/media/media-43.jpg" class="img-fluid rounded kanban-image" alt="">
+                                                </div>
+                                                <h6 class="font-medium mb-0 mt-2">Design Architecture strategy.</h6>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">09</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">35</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/3.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/5.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/7.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid view-more-button mt-3">
+                            <button class="ti-btn ti-btn-danger-light ti-btn-wave">View More</button>
+                        </div>
+                    </div>
+                    <div class="kanban-tasks-type completed">
+                        <div class="pe-3 mb-3">
+                            <div class="flex justify-between items-center">
+                                <span class="block font-medium text-[15px]">Completed - 36</span>
+                                <div>
+                                    <a aria-label="anchor" href="javascript:void(0)" class="ti-btn ti-btn-sm bg-white text-defaulttextcolor border border-defaultborder ti-btn-wave"  data-hs-overlay="#add-task">
+                                        <i class="ri-add-line align-middle me-1 font-medium"></i>Add Task
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="kanban-tasks" id="completed-tasks">
+                            <div id="completed-tasks-draggable" data-view-ti-btn="completed-tasks">
+                                <div class="task-null-background" draggable="false">
+                                    <img src="../assets/images/media/media-81.svg" alt="">
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 12 Jun</div>
+                                                <div class="text-success"><i class="ri-check-fill me-1 align-middle inline-block"></i>Done</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 04</span><span class="ms-1 badge">UI/UX</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <h6 class="font-medium mb-1 text-[15px]">Sash project update.</h6>
+                                                <div class="kanban-task-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla soluta </div>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">18</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">03</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/6.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/13.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 10 Jun</div>
+                                                <div class="text-success"><i class="ri-check-fill me-1 align-middle inline-block"></i>Done</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 10</span><span class="ms-1 badge">Development</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <h6 class="font-medium mb-1 text-[15px]">React JS new version update.</h6>
+                                                <div class="kanban-task-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla soluta </div>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">22</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">12</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/10.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/11.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/1.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box">
+                                    <div class="box-body !p-0">
+                                        <div class="p-3 kanban-board-head">
+                                            <div class="flex text-textmuted justify-between mb-1 text-[12px] font-medium">
+                                                <div><i class="ri-time-line me-1 align-middle inline-block"></i>Created - 07 Jun</div>
+                                                <div class="text-success"><i class="ri-check-fill me-1 align-middle inline-block"></i>Done</div>
+                                            </div>
+                                            <div class="flex items-center justify-between">
+                                                <div class="task-badges"><span class="badge">#SPK - 16</span><span class="ms-1 badge">Discussion</span></div>
+                                                <div class="ti-dropdown hs-dropdown">
+                                                    <a aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-white border border-defaultborder" data-bs-toggle="dropdown" aria-expanded="false">
+                                                        <i class="fe fe-more-vertical"></i>
+                                                    </a>
+                                                    <ul class="hs-dropdown-menu ti-dropdown-menu hidden dropdown-menu-end">
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line me-1 align-middle inline-block"></i>View</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-1 align-middle inline-block"></i>Edit</a></li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="kanban-content mt-2">
+                                                <div class="task-image mt-2">
+                                                    <img src="../assets/images/media/media-69.jpg" class="img-fluid rounded kanban-image bg-light" alt="">
+                                                </div>
+                                                <h6 class="font-medium mb-0 mt-2">Project discussion with client.</h6>
+                                            </div>
+                                        </div>
+                                        <div class="p-3 border-t border-dashed border-defaultborder">
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <a href="javascript:void(0);" class="me-2 text-primary">
+                                                        <span class="me-1"><i class="ri-thumb-up-fill align-middle font-normal"></i></span><span class="font-medium text-[12px]">11</span>
+                                                    </a>
+                                                    <a href="javascript:void(0);" class="text-textmuted">
+                                                        <span class="me-1"><i class="ri-message-2-line align-middle font-normal"></i></span><span class="font-medium text-[12px]">05</span>
+                                                    </a>
+                                                </div>
+                                                <div class="avatar-list-stacked">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/4.jpg" alt="img">
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="grid view-more-button mt-3">
+                            <button class="ti-btn ti-btn-success-light ti-btn-wave">View More</button>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-2 -->
+
+                <!-- Start::add board modal -->
+                <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500 modal-lg" id="add-board" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog hs-overlay-open:mt-7 ti-modal-box max-w-[500px] mx-auto mt-0 ease-out flex items-center min-h-[calc(100%_-_1.75rem_*_2)] lg:!max-w-4xl lg:w-full m-3 lg:mx-auto">
+                        <div class="ti-modal-content">
+                            <div class="ti-modal-header">
+                                <h6 class="ti-modal-title">Add Board</h6>
+                                <button type="button" class="btn-close" data-hs-overlay="add-board"></button>
+                            </div>
+                            <div class="ti-modal-body !px-4">
+                                <div class="grid grid-cols-12 gap-x-6">
+                                    <div class="xl:col-span-12">
+                                        <label for="board-title" class="form-label">Task Board Title</label>
+                                        <input type="text" class="form-control" id="board-title" placeholder="Board Title">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ti-modal-footer">
+                                <button type="button" class="ti-btn ti-btn-light hs-dropdown-toggle" data-hs-overlay="add-board">Cancel</button>
+                                <button type="button" class="ti-btn ti-btn-primary">Add Board</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End::add board modal -->
+
+                <!-- Start::add task modal -->
+                <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500 modal-lg" id="add-task" tabindex="-1" aria-hidden="true">
+                    <div class="modal-dialog hs-overlay-open:mt-7 ti-modal-box max-w-[500px] mx-auto mt-0 ease-out flex items-center min-h-[calc(100%_-_1.75rem_*_2)] lg:!max-w-4xl lg:w-full m-3 lg:mx-auto ">
+                        <div class="ti-modal-content">
+                            <div class="ti-modal-header">
+                                <h6 class="ti-modal-title">Add Task</h6>
+                                <button type="button" class="btn-close" data-hs-overlay="add-task"></button>
+                            </div>
+                            <div class="ti-modal-body !px-4">
+                                <div class="grid grid-cols-12 gap-x-6 gap-y-2">
+                                    <div class="xl:col-span-6">
+                                        <label for="task-name" class="form-label">Task Name</label>
+                                        <input type="text" class="form-control" id="task-name" placeholder="Task Name">
+                                    </div>
+                                    <div class="xl:col-span-6">
+                                        <label for="task-id" class="form-label">Task ID</label>
+                                        <input type="text" class="form-control" id="task-id" placeholder="Task ID">
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label for="text-area" class="form-label">Task Description</label>
+                                        <textarea class="form-control" id="text-area" rows="2" placeholder="Write Description"></textarea>
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label for="text-area" class="form-label">Task Images</label>
+                                        <input type="file" class="multiple-filepond" name="filepond" multiple data-allow-reorder="true" data-max-file-size="3MB" data-max-files="6">
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label class="form-label">Assigned To</label>
+                                        <select class="form-control" name="choices-multiple-remove-button1" id="choices-multiple-remove-button1" multiple>
+                                            <option value="Choice 1">Angelina May</option>
+                                            <option value="Choice 2">Kiara advain</option>
+                                            <option value="Choice 3">Hercules Jhon</option>
+                                            <option value="Choice 4">Mayor Kim</option>
+                                        </select>
+                                    </div>
+                                    <div class="xl:col-span-6">
+                                        <label class="form-label">Target Date</label>
+                                        <div class="form-group">
+                                            <div class="input-group">
+                                                <div class="input-group-text text-textmuted"> <i class="ri-calendar-line"></i> </div>
+                                                <input type="text" class="form-control" id="targetDate" placeholder="Choose date and time">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="xl:col-span-6">
+                                        <label class="form-label">Tags</label>
+                                        <select class="form-control" name="choices-multiple-remove-button2" id="choices-multiple-remove-button2" multiple>
+                                            <option value="">Select Tag</option>
+                                            <option value="UI/UX">UI/UX</option>
+                                            <option value="Marketing">Marketing</option>
+                                            <option value="Finance">Finance</option>
+                                            <option value="Designing">Designing</option>
+                                            <option value="Admin">Admin</option>
+                                            <option value="Authentication">Authentication</option>
+                                            <option value="Product">Product</option>
+                                            <option value="Development">Development</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ti-modal-footer">
+                                <button type="button" class="ti-btn ti-btn-lighths-dropdown-toggle" data-hs-overlay="add-task">Cancel</button>
+                                <button type="button" class="ti-btn ti-btn-primary">Add Task</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End::add task modal -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+        
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Filepond JS -->
+    <script src="../assets/libs/filepond/filepond.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-image-preview/filepond-plugin-image-preview.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-image-exif-orientation/filepond-plugin-image-exif-orientation.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-file-validate-size/filepond-plugin-file-validate-size.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-file-encode/filepond-plugin-file-encode.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-image-edit/filepond-plugin-image-edit.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-file-validate-type/filepond-plugin-file-validate-type.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-file-validate-type/filepond-plugin-file-validate-type.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-image-crop/filepond-plugin-image-crop.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-image-resize/filepond-plugin-image-resize.min.js"></script>
+    <script src="../assets/libs/filepond-plugin-image-transform/filepond-plugin-image-transform.min.js"></script>
+
+    <!-- Flat Picker JS -->
+    <script src="../assets/libs/flatpickr/flatpickr.min.js"></script>
+
+    <!-- Dragula JS -->
+    <script src="../assets/libs/dragula/dragula.min.js"></script>
+
+    <!-- Internal Task  JS -->
+    <script src="../assets/js/task-kanban-board.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

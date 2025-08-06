@@ -1,0 +1,237 @@
+@use "variables";
+.app-header {
+  .dropdown-toggle {
+    @apply relative;
+  }
+}
+// @keyframes slideIn {
+//   0% {
+//     transform: translateY(1rem);
+//     opacity: 0;
+//   }
+//   100% {
+//     transform: translateY(0rem);
+//     opacity: 1;
+//   }
+//   0% {
+//     transform: translateY(1rem);
+//     opacity: 0;
+//   }
+// }
+
+// @-webkit-keyframes slideIn {
+//   0% {
+//     -webkit-transform: transform;
+//     -webkit-opacity: 0;
+//   }
+//   100% {
+//     -webkit-transform: translateY(0);
+//     -webkit-opacity: 1;
+//   }
+//   0% {
+//     -webkit-transform: translateY(1rem);
+//     -webkit-opacity: 0;
+//   }
+// }
+.hs-dropdown-menu {
+  // animation-duration: 0.2s;
+  // -webkit-animation-duration: 0.2s;
+  // animation-fill-mode: both;
+  // -webkit-animation-fill-mode: both;
+  // -webkit-animation-name: slideIn;
+  // animation-name: slideIn;
+  @apply border-defaultborder border shadow-boxshadow text-[0.875rem] text-defaulttextcolor bg-white p-0 z-10 rounded-defaultradius overflow-hidden;
+}
+
+.ti-dropdown-item-text {
+  @apply text-defaulttextcolor;
+}
+.dropdown-header {
+  @apply text-defaulttextcolor;
+}
+.ti-dropdown-item {
+  white-space: unset;
+  @apply text-defaulttextcolor !py-2 !px-[0.9375rem] !text-[0.85rem] font-normal !min-w-40;
+  &:not(.active) {
+    &:hover,
+    &:focus,
+    &:active {
+    @apply text-primary bg-primary/5;
+    }
+  }
+  &.active {
+    @apply text-primary bg-primary/50;
+  }
+}
+.dropdown-toggle::after {
+  @apply inline-block ms-1 align-[0] content-["\f282"] font-["bootstrap-icons"] border-0 text-[0.6rem] font-normal;
+}
+.dropup .dropdown-toggle::after {
+  @apply inline-block ms-1 align-[0]  content-["\F286"]  font-["bootstrap-icons"] border-0 text-[0.6rem] font-normal;
+
+}
+.dropend .dropdown-toggle::after {
+  @apply inline-block ms-1 align-[0]  content-["\F285"]  font-["bootstrap-icons"] border-0 text-[0.6rem] font-normal;
+}
+.dropstart .dropdown-toggle::before {
+  @apply inline-block ms-1 align-[0]  content-["\F284"]  font-["bootstrap-icons"] border-0 text-[0.6rem] font-normal;
+}
+.btn.dropdown-toggle-split {
+  @apply opacity-[0.85];
+}
+.dropdown-menu-dark {
+  @apply bg-dark border-[rgba(255,_255,_255,_0.1)];
+  li a {
+    @apply text-white;
+  }
+}
+.ti-btn-list a.ti-dropdown-item {
+  @apply mb-0;
+}
+/* Start:: Custom Dropdown Menu */
+.hs-dropdown-menu {
+  @mixin dropdown-menu-color($color) {
+    // background-color: $color; ***
+    li a {
+      @apply text-[rgba(255,_255,_255,_0.9)];
+    }
+    .ti-dropdown-item {
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        @apply text-white;
+      }
+    }
+  }
+  &.dropdown-menu-primary {
+    // @include dropdown-menu-color(variables.$primary);
+  }
+  &.dropdown-menu-secondary {
+    // @include dropdown-menu-color(variables.$secondary);
+  }
+  &.dropdown-menu-warning {
+    // @include dropdown-menu-color(variables.$warning);
+  }
+  &.dropdown-menu-info {
+    // @include dropdown-menu-color(variables.$info);
+  }
+  &.dropdown-menu-success {
+    // @include dropdown-menu-color(variables.$success);
+  }
+  &.dropdown-menu-danger {
+    // @include dropdown-menu-color(variables.$danger);
+  }
+}
+.hs-dropdown-menu {
+  &.dropmenu-item-primary {
+    .ti-dropdown-item {
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        @apply bg-primary/10 text-primary;
+      }
+    }
+  }
+  &.dropmenu-item-secondary {
+    .ti-dropdown-item {
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        @apply bg-secondary/10 text-secondary;
+      }
+    }
+  }
+  &.dropmenu-item-warning {
+    .ti-dropdown-item {
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        @apply bg-warning/10 text-warning;
+      }
+    }
+  }
+  &.dropmenu-item-info {
+    .ti-dropdown-item {
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        @apply bg-info/10 text-info;
+      }
+    }
+  }
+  &.dropmenu-item-success {
+    .ti-dropdown-item {
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        @apply bg-success/10 text-success;
+      }
+    }
+  }
+  &.dropmenu-item-danger {
+    .ti-dropdown-item {
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        @apply bg-danger/10 text-danger;
+      }
+    }
+  }
+}
+.hs-dropdown-menu {
+  @mixin dropmenu-light-color($color) {
+    @apply filter:blur(2rem);
+    .ti-dropdown-item {
+      &:hover,
+      &:focus,
+      &:active,
+      &.active {
+        // background-color: $color !important;
+        @apply text-whute;
+      }
+    }
+  }
+  &.dropmenu-light-primary {
+    // @include dropmenu-light-color(variables.$primary);
+    @apply bg-primary/10;
+  }
+  &.dropmenu-light-secondary {
+    // @include dropmenu-light-color(variables.$secondary);
+     @apply bg-secondary/10;
+  }
+  &.dropmenu-light-info {
+    // @include dropmenu-light-color(variables.$info);
+    @apply bg-info/10;
+  }
+  &.dropmenu-light-warning {
+    // @include dropmenu-light-color(variables.$warning);
+     @apply bg-warning/10;
+  }
+  &.dropmenu-light-success {
+    // @include dropmenu-light-color(variables.$success);
+    @apply bg-success/10;
+  }
+  &.dropmenu-light-danger {
+    // @include dropmenu-light-color(variables.$danger);
+    @apply bg-danger/10;
+  }
+}
+/* End:: Custom Dropdown Menu */
+
+/* Start:: Dropdown divider */
+.dropdown-divider {
+  @apply border-defaultborder m-0 border-t;
+}
+/* End:: Dropdown divider */
+
+.ti-dropdown-item.disabled,
+.ti-dropdown-item:disabled {
+  @apply text-defaulttextcolor opacity-[0.5];
+}

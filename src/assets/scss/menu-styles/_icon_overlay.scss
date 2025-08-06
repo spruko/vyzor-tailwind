@@ -1,0 +1,142 @@
+@use "variables";
+[data-vertical-style="overlay"][data-toggled="icon-overlay-close"] {
+    @media(min-width: 992px) {
+        &:not([data-icon-overlay="open"]) {
+            .app-sidebar {
+                @apply w-20;
+                .main-sidebar-header {
+                    @apply w-20 justify-center;
+                    .header-logo {
+                        .toggle-logo {
+                            @apply block;
+                        }
+                        .desktop-dark,
+                        .desktop-logo,
+                        .toggle-dark {
+                            @apply hidden;
+                        }
+                    }
+                }
+                .category-name,
+                .side-menu__label,
+                .side-menu__angle {
+                    @apply hidden;
+                }
+                .slide.has-sub.open {
+                    .slide-menu {
+                        @apply hidden;
+                    }
+                }
+                .side-menu__icon {
+                    @apply me-0;
+                }
+                .main-menu{
+                    @apply px-2;
+                }
+               .slide {
+                    @apply py-0 px-0;
+                } 
+                .slide__category {
+                    @apply p-[1.65rem];
+                    &:before{
+                        @apply content-["\f3c2"] font-[remixicon] absolute text-[8px] start-7 end-0 top-4 bottom-[0] opacity-[1] text-menuprimecolor;
+                    }
+                }
+                .side-menu__item .badge {
+                   @apply hidden;
+                }
+            }
+            .side-menu__item {
+                @apply justify-center;
+            }
+            .sidebar-profile {
+                @apply hidden;
+            }
+        }
+        .app-header {
+            @apply ps-20;
+        }
+        .app-content {
+            @apply ms-20;
+        }
+
+        &[data-icon-overlay="open"] {
+            .app-sidebar {
+                @apply w-3xs;
+                .main-sidebar-header {
+                    @apply w-3xs;
+                    .header-logo {
+                        .desktop-logo {
+                            @apply block;
+                        }
+                        .desktop-dark,
+                        .toggle-logo,
+                        .toggle-dark {
+                            @apply hidden;
+                        }
+                    }
+                }
+                .side-menu__item {
+                    @apply justify-start;
+                }
+                .side-menu__icon {
+                    @apply me-[0.625rem];
+                }
+                .slide__category {
+                    @apply py-3 px-[1.2rem];
+                    &:before {
+                        @apply hidden;
+                    }
+                }
+            }
+        }
+        
+        &[data-theme-mode="dark"] {
+            .main-sidebar-header {
+                .header-logo {
+                    .toggle-dark {
+                        @apply block;
+                    }
+                    .desktop-dark,
+                    .desktop-logo,
+                    .toggle-logo {
+                        @apply hidden;
+                    }
+                }
+            }
+            &[data-icon-overlay="open"] {
+                .main-sidebar-header {
+                    .header-logo {
+                        .desktop-dark {
+                            @apply block;
+                        }
+                        .toggle-dark,
+                        .desktop-logo,
+                        .toggle-logo {
+                            @apply hidden;
+                        }
+                    }
+                }   
+                &[data-menu-styles="light"] {
+                    .main-sidebar-header {
+                        .header-logo {
+                            .desktop-logo {
+                                @apply block;
+                            }
+                            .toggle-dark,
+                            .desktop-dark,
+                            .toggle-logo {
+                                @apply hidden;
+                            }
+                        }
+                    }   
+                }
+            }
+        }
+    }
+}
+[data-menu-styles="color"][data-header-styles="light"][data-nav-layout="vertical"][data-vertical-style="overlay"][data-toggled="icon-overlay-close"] {
+    .animated-arrow span:before,.animated-arrow span:after {
+        @apply bg-headerprimecolor;
+    }
+} 

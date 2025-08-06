@@ -1,0 +1,923 @@
+@use "variables";
+/* Sales Dashbaord */
+.dashboard-banner-image {
+  svg {
+    @apply w-[200px] absolute h-[200px];
+        inset-inline-end: -50px;
+        inset-block-end: -50px;
+  }
+}
+
+#visitors-report {
+  .apexcharts-yaxis .apexcharts-text {
+    @apply fill-defaulttextcolor;
+  }
+}
+.recent-activity-list {
+  @apply relative mb-0;
+  &::before {
+    @apply content-[""] absolute w-[1px] h-full border-s border-s-defaultborder start-20 top-2.5;
+  }
+  li {  
+    @apply mb-[1.35rem] ps-[6.5rem] relative;
+    &:last-child {
+      @apply mb-0;
+    }
+    &::before {
+      @apply content-[""] absolute w-[7px] h-[7px] rounded-[50%] top-[9px] start-[4.8125rem];
+    }
+    &:nth-child(1)::before {
+      @apply bg-primary shadow-[0_0_0_4px_primary/20];
+    }
+    &:nth-child(2)::before {
+      @apply bg-warning shadow-[0_0_0_4px_warning/20];
+    }
+    &:nth-child(3)::before {
+      @apply bg-info shadow-[0_0_0_4px_info/20];
+    }
+    &:nth-child(4)::before {
+        @apply bg-success shadow-[0_0_0_4px_success/20];
+    }
+    &:nth-child(5)::before {
+        @apply bg-orangemain shadow-[0_0_0_4px_orangemain/20];
+    }
+    .recent-activity-time {
+      @apply absolute start-0 top-[3px] text-[13px];
+    }
+  }
+}
+.box.dashboard-main-card{
+  .avatar {
+    &.bg-primary-transparent {
+      @apply bg-primary/10;
+      svg {
+        // filter: drop-shadow(0 6px 6px rgba(var(--primary-rgb), 0.4));  ***
+        @apply drop-shadow-[0_6px_6px_primary/40];
+      }
+    }
+    &.bg-warning-transparent {
+      @apply bg-warning/10;
+      svg {
+        @apply drop-shadow-[0_6px_6px_warning/40];
+      }
+    }
+    &.bg-secondary-transparent {
+      @apply bg-secondary/10;
+      svg {
+        @apply drop-shadow-[0_6px_6px_secondary/40]; 
+      }
+    }
+    &.bg-success-transparent {
+      @apply bg-success/10;
+      svg {
+        @apply drop-shadow-[0_6px_6px_success/40];
+      }
+    }
+    &.bg-info-transparent {
+      @apply bg-info/10;
+      svg {
+        @apply drop-shadow-[0_6px_6px_infomain/40];
+      }
+    }
+    &.bg-danger-transparent {
+      @apply bg-danger/10;
+      svg { 
+        @apply drop-shadow-[0_6px_6px_danger/40];
+      }
+    }
+    &.bg-pink-transparent {
+      @apply bg-pinkmain/10;
+      svg {
+        @apply drop-shadow-[0_6px_6px_pinkmain/40];
+      }
+    }
+    &.bg-purple-transparent {
+      @apply bg-purplemain/10;
+      svg {
+        @apply drop-shadow-[0_6px_6px_purplemain/40];
+      }
+    }
+  }
+  &::before {
+    @apply content-[""] w-[3px] h-full absolute start-0 top-0 rounded-se-[10px] rounded-ee-none rounded-es-none rounded-ss-[10px];
+  }
+  &.primary {
+    @apply before:bg-primary;
+  }
+  &.warning {
+    @apply before:bg-warning;
+  }
+  &.secondary {
+    @apply before:bg-secondary;
+  }
+  &.success {
+    @apply before:bg-success;
+  }
+  &.info {
+    @apply before:bg-info;
+  }
+  &.danger {
+    @apply before:bg-danger;
+  }
+  &.pink {
+    @apply before:bg-pinkmain;
+  }
+  &.purple {
+    @apply before:bg-purplemain;
+  }
+  &.dark {
+    @apply before:bg-dark;
+  }
+}
+.top-selling-products-list {
+  @apply mb-0;
+  li {
+    @apply mb-[0.78rem] p-2 border border-defaultborder rounded-[0.5rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+} 
+ul.recent-transactions-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.62rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+ul.top-customers-list {
+  @apply mb-0;
+  li {
+    @apply mb-[0.65rem];
+    &:last-child {
+      @apply mb-0;
+    }
+    >div {
+      @apply p-[0.65rem] rounded-[10px] border border-defaultborder;
+    }
+  }
+}
+ul.top-user-channels-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.36rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+// ul.top-selling-categories-list {
+//   .avatar {
+//     &.bg-primary-transparent {
+//       @apply bg-primary/50;
+//       svg {
+//         @apply drop-shadow-[0_6px_6px_primary/40];
+//       }
+//     }
+//     &.bg-secondary-transparent {
+//       @apply bg-secondary/50;
+//       svg {
+//          @apply drop-shadow-[0_6px_6px_secondary/40];
+//       }
+//     }
+//     &.bg-warning-transparent {
+//       @apply bg-warning/50;
+//       svg {
+//         @apply drop-shadow-[0_6px_6px_warning/40];
+//       }
+//     }
+//     &.bg-info-transparent {
+//       @apply bg-info/50;
+//       svg {
+//         @apply drop-shadow-[0_6px_6px_info/40];
+//       }
+//     }
+//     &.bg-success-transparent {
+//       @apply bg-success/50;
+//       svg {
+//         @apply drop-shadow-[0_6px_6px_success/40];
+//       }
+//     }
+//   }
+// }
+#visitors-report .apexcharts-legend-text {
+    @apply ps-[18px];
+}
+/* Sales Dashbaord */
+
+/* Analytics Dashboard */
+ul.browser-insights-list {
+ @apply mb-0;
+  li {
+    @apply mb-4;
+    &:last-child {
+     @apply mb-0;
+    }
+  }
+}
+.top-referral-pages li {
+  @apply relative mb-4 ms-4;
+
+  &:last-child {
+   @apply mb-0;
+  }
+
+  & {
+    @apply before:content-[""] before:absolute before:w-2 before:h-2 before:top-[7px] before:-start-4 before:rounded-[50%];
+  }
+
+  &.primary {
+    & {
+       @apply before:bg-primary;
+    }
+  }
+
+  &.info {
+    & {
+      @apply before:bg-info;
+    }
+  }
+
+  &.warning {
+    & {
+      @apply before:bg-warning;
+    }
+  }
+
+  &.success {
+    & {
+      @apply before:bg-success;
+    }
+  }
+}
+.sales-stats {
+  @apply ps-[50px];
+}
+#users-by-time .apexcharts-text.apexcharts-yaxis-label tspan, .apexcharts-text.apexcharts-xaxis-label tspan {
+  @apply text-[12px];
+  font-size: 12px !important;
+}
+/* Analytics Dashboard */
+
+
+/* Ecommerce Dashboard */
+ul.ecommerce-recent-orders-list {
+  @apply mb-0;
+  li {
+    @apply mb-5;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+#top-categories {
+  .apexcharts-pie circle {
+    @apply stroke-transparent;
+  }
+}
+ul.top-categories-list {
+  @apply mb-0;
+  li {
+    @apply mb-4 ps-6 relative;
+    & {
+      @apply before:content-[""] before:absolute before:w-2 before:h-2 before:start-0 before:top-[7px] before:rounded-sm; 
+    }
+    &:nth-child(1) {
+      @apply before:bg-primary;
+    }
+    &:nth-child(2) {
+      @apply before:bg-secondary;
+    }
+    &:nth-child(3) {
+      @apply before:bg-success;
+    }
+    &:nth-child(4) {
+      @apply before:bg-warning;
+    }
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+// .top-country-name {
+//   @apply w-[4.5rem];
+// } 
+ul.top-country-sales-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.1rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+ul.transaction-history-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.22rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+/* Ecommerce Dashboard */
+
+/* Crypto Dashboard */
+ul.crypto-transaction-history-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.76rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+ul.recent-activity-crypto-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.76rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+/* Crypto Dashboard */
+
+/* Crm Dashboard */
+ul.leads-source-list {
+  li {
+    @apply relative ps-8;
+    padding-inline-start: 2rem !important;
+    & {
+      @apply before:content-[""] before:absolute before:w-2 before:h-2 before:rounded-sm before:start-3.5 before:top-[23px];
+    }
+    &::before {
+      inset-inline-start: 14px !important;
+    }
+    &:nth-child(1) {
+      @apply before:bg-primary;
+    }
+    &:nth-child(2) {
+      @apply before:bg-secondary;
+    }
+    &:nth-child(3) {
+      @apply before:bg-success;
+    }
+    &:nth-child(4) {
+      @apply before:bg-orangemain;
+    }
+    &:nth-child(5) {
+      @apply before:bg-info;
+    }
+    &:nth-child(6) {
+      @apply before:bg-warning;
+    }
+  }
+}
+ul.task-list-tab {
+  @apply mb-0;
+  li {
+    @apply mb-6;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+// .crm-task-name {
+//   @apply max-w-[200px] overflow-ellipsis line-clamp-[1] ;
+// }
+ul.crm-top-deals-list {
+  @apply mb-0;
+  li {
+    @apply mb-5;
+    &:last-child {
+      @apply mb-0;
+    }
+  }  
+}
+.crm-top-deals {
+  @apply mb-0;
+  li {
+    @apply mb-[0.93rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+#deals-statistics .apexcharts-text.apexcharts-yaxis-label tspan {
+  @apply text-[11px];
+}
+/* Crm Dashboard */
+
+/* Projects Dashboard */
+ul.projects-recent-activity-list {
+  li {
+    @apply mb-[0.875rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+ul.projects-recent-transactions-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.25rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+/* Projects Dashboard */
+
+/* HRM Dashboard */
+#attendance-overview {
+  .apexcharts-pie circle {
+    @apply stroke-transparent;
+  }
+}
+.hrm-attendance-overview-list {
+  @apply mb-0;
+  li {
+    @apply mb-4;
+    &:last-child {
+      @apply mb-0;
+    }
+    .attendance-type {
+      @apply ms-[1.05rem] relative;
+      & {
+        @apply before:content-[""] before:absolute before:w-2 before:h-2 before:-start-4 before:top-[7px] before:rounded-[50%];
+      }
+      &.present:before {
+      @apply bg-primary;
+      }
+      &.late:before {
+      @apply bg-success;
+      }
+      &.permission:before {
+      @apply bg-warning;
+      }
+      &.absent:before {
+      @apply bg-danger;
+      }
+    }
+  }
+}
+.employee-status-marker {
+  @apply relative ps-4;
+  & {
+    @apply before:content-[""] before:absolute before:w-2 before:h-2 before:start-0 before:top-1.5 before:rounded-[50%];
+  }
+  &.remote:before {
+      @apply bg-primary;
+  }
+  &.probation:before {
+      @apply bg-success;
+  }
+  &.contract:before {
+      @apply bg-warning;
+  }
+  &.work-home:before {
+      @apply bg-danger;
+  }
+}
+ul.hrm-employee-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.55rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+#employee-department .apexcharts-text.apexcharts-yaxis-label tspan {
+  @apply text-[11px];
+}
+/* HRM Dashboard */
+
+/* Courses Dashboard */
+ul.top-course-categories-list {
+    @apply mb-0;
+    li {
+      @apply mb-[1.6rem];
+      &:last-child {
+        @apply mb-0;
+      }
+    }
+} 
+ul.ongoing-courses-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.5rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+ul.top-instructors-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.35rem];
+    &:last-child {
+       @apply mb-0;
+     }
+  }
+}
+ul.upcoming-schedules-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.75rem] ps-4 relative;
+    & {
+      @apply before:content-[""] before:absolute before:w-1 before:h-full before:start-0 before:top-0 before:rounded-[10px];
+    }
+    &:nth-child(1):before {
+      @apply bg-primary;
+    }
+    &:nth-child(2):before {
+      @apply bg-secondary;
+    }
+    &:nth-child(3):before {
+      
+      @apply bg-warning;
+    }
+    &:nth-child(4):before {
+      
+      @apply bg-info;
+    }
+    &:nth-child(5):before {
+      
+      @apply bg-success;
+    }
+    &:nth-child(6):before {
+      
+      @apply bg-danger;
+    }
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+/* Courses Dashboard */
+
+/* Stocks Dashboard */
+ul.stocks-watchlist {
+  @apply mb-0;
+  li {
+    @apply mb-[1.42rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+ul.stocks-recent-activities-list {
+  @apply mb-0;
+  li {
+     @apply mb-[1.7rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+#portfolio-analysis .apexcharts-text.apexcharts-yaxis-label tspan, .apexcharts-text.apexcharts-xaxis-label tspan {
+  @apply text-[12px];
+}
+/* Stocks Dashboard */
+
+/* NFT Dashboard */
+.nft-auction-time { 
+  @apply absolute top-10 end-4 py-1 px-2 bg-light rounded-[0.3rem] text-[12px];
+}
+.nft-like-badge {
+  @apply bg-light;
+}
+.nft-like-section {
+  @apply absolute top-4;
+}
+ul.nft-top-collectors-list {
+ @apply mb-0;
+  li {
+   @apply mb-[1.2rem];
+    &:last-child {
+     @apply mb-0;
+    }
+  }
+}
+ul.nft-top-drops-list {
+ @apply mb-0;
+  li {
+    @apply mb-[1.65rem];
+    &:last-child {
+     @apply mb-0;
+    }
+  }
+}
+@media (max-width: 768px) {
+.nft-main-banner-card{
+  .box-body:after {
+  @apply bg-none bg-primary;
+  }
+}
+}
+/* NFT Dashboard */
+
+/* Jobs Dashboard */
+ul.jobs-recent-activity-list {
+  @apply mb-0;
+  li {
+     @apply mb-5;
+    &:last-child {
+      @apply mb-0;
+    }
+    .description {
+       @apply line-clamp-[1] overflow-ellipsis;
+    }
+  }
+}
+ul.acquisitions-list {
+  li {
+    @apply ps-8 relative;
+    padding-inline-start: 2rem !important;
+    & {
+      @apply before:content-[""] before:absolute before:w-2 before:h-2 before:start-4 before:top-[1.4rem] before:rounded-[50%];
+    }
+    &:nth-child(1):before {
+      @apply bg-primary;
+    }
+    &:nth-child(2):before {
+      
+      @apply bg-secondary;
+    }
+    &:nth-child(3):before {
+      
+      @apply bg-success;
+    }
+    &:nth-child(4):before {
+      
+      @apply bg-warning;
+    }
+    &:nth-child(5):before {
+      
+      @apply bg-danger;
+    }
+  }
+}
+#recent-jobs {
+  @apply max-h-[356px];
+}
+/* Jobs Dashboard */
+
+/* Podcast Dashboard */
+.box.podcast-banner-card {
+  @apply relative bg-[rgba(152,_95,_253,0.1)] z-[1];
+  .box-body {
+    @apply p-8;
+  }
+  .podcast-banner-card-background {
+    @apply absolute w-full h-full start-0 top-0 -z-[1] opacity-[0.2];
+    img {
+      @apply w-full h-full -z-[1];
+    }
+  }
+  .podcast-banner-img {
+    @apply absolute end-4 top-0;
+  }
+}
+ul.top-podcasters-list {
+  @apply mb-0;
+  li {
+    @apply mb-5;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+.avatar.podcast-playing-now-avatar {
+  @apply w-[9.5rem] h-[9.5rem];
+}
+.podcast-playing-progress {
+  @apply w-full bg-[rgba(255,_255,_255,_0.3)];
+}
+.podcast-playing-progress.progress-custom .progress-bar {
+  // box-shadow: 0 0.313rem 0.313rem rgba(var(--success-rgb), 0.2); ***
+  @apply after:content-[""] after:w-3 after:h-3 after:rounded-[50%] after:shadow-[0_0.313rem_0.313rem_rgba(255,_73,_205,0.02)] after:bg-white after:absolute after:-end-[0.375rem] after:-top-1 after:border-[0.25rem] after:border-success;
+}
+.nft-tag .nft-tag-text.podcast-category-text {
+  @apply pt-0 pe-5 pb-0 ps-2;
+  padding: 0px 1.25rem 0px 0.5rem !important;
+}
+ul.podcast-top-charts-list {
+  @apply mb-0;
+  li {
+    @apply mb-5;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+[data-width="boxed"]{
+.podcast-banner-img{
+  @apply hidden;
+}
+}
+/* Podcast Dashboard */
+
+/* POS System */
+.pos-orders-swiper {
+  .swiper-button-next, .swiper-button-prev {
+    @apply bg-[rgba(0,_0,_0,_0.1)];
+    &:after {
+    //   @apply after:text-[12px] font-extrabold;
+      font-size: 12px !important;
+      font-weight: 800 !important;
+    }
+  }
+}
+.nft-tag.nft-tag-primary:hover, .nft-tag.nft-tag-primary.active {
+  @apply border border-dashed border-primary/50;
+  a{
+    @apply text-primary;
+  }
+} 
+.nft-tag.nft-tag-secondary:hover, .nft-tag.nft-tag-secondary.active {
+  @apply border border-dashed border-secondary/50;
+  a{
+    @apply text-secondary;
+  }
+} 
+.nft-tag.nft-tag-warning:hover, .nft-tag.nft-tag-warning.active {
+  @apply border border-dashed border-warning/50;
+  a{
+    @apply text-warning;
+  }
+} 
+.nft-tag.nft-tag-info:hover, .nft-tag.nft-tag-info.active {
+  @apply border border-dashed border-info/50;
+  a{
+    @apply text-info;
+  }
+} 
+.nft-tag.nft-tag-success:hover, .nft-tag.nft-tag-success.active {
+  @apply border border-dashed border-success/50;
+  a{
+    @apply text-success;
+  }
+} 
+.nft-tag.nft-tag-danger:hover, .nft-tag.nft-tag-danger.active {
+  @apply border border-dashed border-danger/50;
+  a{
+    @apply text-danger;
+  }
+} 
+.nft-tag.nft-tag-purple:hover, .nft-tag.nft-tag-purple.active {
+  @apply border border-dashed border-purplemain/50;
+  a{
+    @apply text-purplemain;
+    color: purple !important;
+  }
+} 
+ul.pos-system-orders-list {
+  @apply mb-0;
+  li {
+    @apply mb-7;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+/* POS System */
+
+/* Social Media Dashboard */
+ul.social-recent-activity-list {
+  @apply mb-0;
+  li {
+    @apply mb-5;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+.social-activity {
+  @apply line-clamp-[1] overflow-ellipsis;
+}
+ul.social-suggestions-list {
+  @apply mb-0;
+  li {
+     @apply mb-5;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+#social-engagement .apexcharts-text.apexcharts-yaxis-label tspan, 
+.apexcharts-text.apexcharts-xaxis-label tspan {
+  @apply text-[11px];
+}
+.apexcharts-text.apexcharts-yaxis-label tspan, 
+.apexcharts-text.apexcharts-xaxis-label tspan {
+  // @apply text-[12px];
+  font-size: 12px !important;
+}
+/* Social Media Dashboard */
+
+/* School Dashboard */
+ul.school-events-list {
+  @apply mb-0;
+  li {
+    @apply mb-[1.15rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+ul.students-activity-list {
+  @apply mb-0;
+  li {
+    @apply relative mb-[0.98rem];
+    &:last-child {
+      @apply mb-0;
+      & {
+        @apply before:hidden;
+      }
+    }
+    & {
+      @apply before:bg-defaultborder before:content-[""] before:absolute before:w-[1px] before:h-full before:start-5 before:top-8;
+    }
+  }
+}
+
+ul.upcoming-assignments-list {
+  @apply mb-0;
+  li {
+    @apply mb-5;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+/* School Dashboard */
+
+/* Medical Dashboard */
+
+ul.availabe-doctors-list {
+  @apply mb-0;
+  li {
+    @apply mb-6 relative ps-4;
+    & {
+      @apply before:content-[""] before:absolute before:w-1 before:h-full before:start-0 before:top-0 before:rounded-[20px];
+    }
+    &:nth-child(1):before {
+      @apply bg-primary;
+    }
+    &:nth-child(2):before {
+      
+      @apply bg-secondary;
+    }
+    &:nth-child(3):before {
+      
+      @apply bg-warning;
+    }
+    &:nth-child(4):before {
+      
+      @apply bg-success;
+    }
+    &:nth-child(5):before {
+      
+      @apply bg-info;
+    }
+    &:nth-child(6):before {
+      
+      @apply bg-danger;
+    }
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+#available-doctors {
+  @apply h-[240px];
+}
+.box.available-treatments-card {
+  .ti-btn.ti-btn-icon {
+    @apply w-24 h-24 p-8;
+    i {
+      @apply text-3xl;
+    }
+  }
+}
+ul.patients-reports-list {
+  @apply mb-0;
+  li {
+    @apply border border-defaultborder border-dashed mb-[0.53rem] p-2 rounded-[0.3rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+#top-departments .apexcharts-text.apexcharts-yaxis-label tspan, .apexcharts-text.apexcharts-xaxis-label tspan {
+  @apply text-[11px];
+}
+/* Medical Dashboard */

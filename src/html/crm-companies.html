@@ -1,0 +1,911 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Companies</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Apps</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">CRM</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Companies</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Companies
+                                </div>
+                                <div class="flex flex-wrap gap-2">
+                                    <button class="ti-btn ti-btn-primary ti-btn-wave"  data-hs-overlay="#create-contact"><i class="ri-add-line me-1 font-medium align-middle"></i>Add Company</button>
+                                    <button class="ti-btn ti-btn-success ti-btn-wave">Export As CSV</button>
+                                    <div class="ti-dropdown hs-dropdown">
+                                        <a href="javascript:void(0);" class="ti-btn ti-btn-light ti-btn-wave" data-bs-toggle="dropdown" aria-expanded="false">
+                                            Sort By<i class="ri-arrow-down-s-line align-middle ms-1 inline-block"></i>
+                                        </a>
+                                        <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu">
+                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Newest</a></li>
+                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Date Added</a></li>
+                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">A - Z</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box-body !p-0">
+                                <div class="table-responsive">
+                                    <table class="table text-nowrap ti-custom-table ti-custom-table-head">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel" value="" aria-label="...">
+                                                </th>
+                                                <th scope="col">Company Name</th>
+                                                <th scope="col">Email</th>
+                                                <th scope="col">Phone</th>
+                                                <th scope="col">Company Size</th>
+                                                <th scope="col">Industry</th>
+                                                <th scope="col">Key Contact</th>
+                                                <th scope="col">Total Deals</th>
+                                                <th scope="col">Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel1" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/1.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">Tech Innovations</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>contact@techinnovations.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(123) 456-7890</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-primary-transparent">200+ employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Technology
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/14.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">John Doe</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    150
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel2" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/3.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">Creative Solutions</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>info@creativesolutions.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(987) 654-3210</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-danger-transparent">50-100 employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Marketing
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/2.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Jane Smith</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    75
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel33" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/4.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">Future Enterprises</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>sales@futureenterprises.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(555) 123-4567</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-success-transparent">(555) 123-4567</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    E-Commerce
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/4.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Emily Johnson</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    120
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel3" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/5.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">Innovate Global</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>hello@innovateglobal.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(333) 777-8888</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-light !text-defaulttextcolor">500+ employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Manufacturing
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Michael Brown</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    200
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel4" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/6.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">DesignWorks</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>contact@designworks.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(222) 333-4444</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-pink-transparent">20-50 employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Design
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/8.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Sara White</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    35
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel5" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/7.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">GreenTech</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>support@greentech.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(444) 666-8888</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-danger-transparent">50-100 employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Renewable Energy
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/13.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">David Lee</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    80
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel6" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/8.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">Tech Pros</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>info@techpros.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(888) 999-0000</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-primary-transparent">100-500 employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    IT Services
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/5.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Olivia Green</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    65
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel7" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/9.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">Innovators Inc</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>contact@innovatorsinc.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(777) 888-9999</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-warning-transparent">200+ employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Consulting
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/9.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Liam Turner</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    110
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel8" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/10.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">Future Vision</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>info@futurevision.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(555) 111-2222</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-success-transparent">10-20 employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Media
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Mia Martinez</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    50
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr class="crm-contact">
+                                                <td>
+                                                    <input class="form-check-input" type="checkbox" id="checkboxNoLabel9" value="" aria-label="...">
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-md bg-light avatar-rounded">
+                                                                <img src="../assets/images/company-logos/2.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <a data-hs-overlay="#offcanvasExample" aria-expanded="false">Green Future</a>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block mb-1"><i class="ri-mail-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>support@greenfuture.com</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div>
+                                                        <span class="block"><i class="ri-phone-line me-2 align-middle text-[14px] text-textmuted inline-block"></i>(444) 222-3333</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center flex-wrap gap-1">
+                                                        <span class="badge bg-light !text-defaulttextcolor">100-500 employees</span>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    Sustainable Tech
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-rounded avatar-sm">
+                                                                <img src="../assets/images/faces/10.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block font-medium">Noah Harris</span>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    130
+                                                </td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <a data-bs-toggle="offcanvas" href="#offcanvasExample"
+                                                        role="button" aria-controls="offcanvasExample" class="ti-btn ti-btn-sm ti-btn-warning-light ti-btn-icon"><i class="ri-eye-line"></i></a>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-info-light ti-btn-icon"><i class="ri-pencil-line"></i></button>
+                                                        <button class="ti-btn ti-btn-sm ti-btn-danger-light ti-btn-icon contact-delete"><i class="ri-delete-bin-line"></i></button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="box-footer border-t-0">
+                                <div class="flex items-center">
+                                    <div>
+                                        Showing 10 Entries <i class="bi bi-arrow-right ms-2 font-medium"></i>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <nav aria-label="Page navigation" class="pagination-style-2">
+                                            <ul class="ti-pagination mb-0">
+                                                <li class="page-item disabled">
+                                                    <a class="page-link" href="javascript:void(0);">
+                                                        Prev
+                                                    </a>
+                                                </li>
+                                                <li class="page-item active"><a class="page-link bg-primary !text-white" href="javascript:void(0);">1</a></li>
+                                                <li class="page-item"><a class="page-link" href="javascript:void(0);">2</a></li>
+                                                <li class="page-item">
+                                                    <a class="page-link text-primary" href="javascript:void(0);">
+                                                        next
+                                                    </a>
+                                                </li>
+                                            </ul>
+                                        </nav>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+                <!-- Start:: Company Details Offcanvas -->
+                <div class="hs-overlay ti-offcanvas ti-offcanvas-right" tabindex="-1" id="offcanvasExample"
+                aria-labelledby="ti-offcanvasExample">
+                    <div class="ti-offcanvas-body !p-0">
+                        <div class="sm:flex items-top p-4 border-b border-defaultborder border-dashed main-profile-cover">
+                            <div>
+                                <span class="avatar avatar-xxl avatar-rounded me-3 bg-light p-2">
+                                    <img src="../assets/images/company-logos/1.png" alt="">
+                                </span>
+                            </div>
+                            <div class="flex-grow-1 main-profile-info">
+                                <div class="flex items-center justify-between">
+                                    <h6 class="font-medium mb-1">Spruko Technologies</h6>
+                                    <button type="button" class="btn-close invert-1" data-hs-overlay="#offcanvasExample"></button>
+                                </div>
+                                <p class="mb-1 text-textmuted opacity-[7]">Telecommunications</p>
+                                <p class="text-[12px] mb-4 opacity-[5]">  
+                                    <span class="me-3"><i class="ri-building-line me-1 align-middle"></i>Georgia</span> 
+                                    <span class="inline-flex items-center"><i class="ri-map-pin-line me-1 align-middle"></i>Washington D.C</span> 
+                                </p>
+                                <div class="flex mb-0">
+                                    <div class="me-4">
+                                        <p class="font-medium text-[20px] text-shadow mb-0">113</p>
+                                        <p class="mb-0 text-[11px] opacity-[5]">Deals</p>
+                                    </div>
+                                    <div class="me-4">
+                                        <p class="font-medium text-[20px] text-shadow mb-0">$12.2k</p>
+                                        <p class="mb-0 text-[11px] opacity-[5]">Contributions</p>
+                                    </div>
+                                    <div class="me-4">
+                                        <p class="font-medium text-[20px] text-shadow mb-0">$10.67k</p>
+                                        <p class="mb-0 text-[11px] opacity-[5]">Comitted</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>  
+                        <div class="p-4 border-b border-defaultborder borde-dashed">
+                            <div class="mb-0">
+                                <p class="text-[15px] mb-2 font-medium">Professional Bio :</p>
+                                <p class="text-textmuted opacity-[8] mb-0">
+                                    <b class="!text-defaulttextcolor">Spruko</b> Technologies is a leading technology company specializing in innovative software solutions for businesses worldwide. With a strong focus on cutting-edge technologies and a team of skilled professionals.
+                                </p>
+                            </div>   
+                        </div>  
+                        <div class="p-4 border-b border-defaultborder borde-dashed">
+                            <p class="text-[14px] mb-2 me-4 font-medium">Contact Information :</p>
+                            <div class="">
+                                <div class="flex items-center mb-2">
+                                    <div class="me-2">
+                                        <span class="avatar avatar-sm avatar-rounded bg-light !text-textmuted">
+                                            <i class="ri-mail-line align-middle text-[14px]"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        spruko2981@gmail.com
+                                    </div>
+                                </div>
+                                <div class="flex items-center mb-2">
+                                    <div class="me-2">
+                                        <span class="avatar avatar-sm avatar-rounded bg-light !text-textmuted">
+                                            <i class="ri-phone-line align-middle text-[14px]"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        1678-28993-223
+                                    </div>
+                                </div>
+                                <div class="flex items-center mb-0">
+                                    <div class="me-2">
+                                        <span class="avatar avatar-sm avatar-rounded bg-light !text-textmuted">
+                                            <i class="ri-map-pin-line align-middle text-[14px]"></i>
+                                        </span>
+                                    </div>
+                                    <div>
+                                        MIG-1-11, Monroe Street, Georgetown, Washington D.C, USA,20071
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-4 border-b border-defaultborder borde-dashed flex items-center flex-wrap gap-4">
+                            <p class="text-[14px] mb-0 font-medium">Social Networks :</p>
+                            <div class="ti-btn-list mb-0">
+                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-primary-light ti-btn-wave waves-effect waves-light mb-0">
+                                    <i class="ri-facebook-line font-medium"></i>
+                                </button>
+                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-secondary-light ti-btn-wave waves-effect waves-light mb-0">
+                                    <i class="ri-twitter-x-line font-medium"></i>
+                                </button>
+                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-warning-light ti-btn-wave waves-effect waves-light mb-0">
+                                    <i class="ri-instagram-line font-medium"></i>
+                                </button>
+                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-success-light ti-btn-wave waves-effect waves-light mb-0">
+                                    <i class="ri-github-line font-medium"></i>
+                                </button>
+                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger-light ti-btn-wave waves-effect waves-light mb-0">
+                                    <i class="ri-youtube-line font-medium"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="p-4 border-b border-defaultborder borde-dashed flex items-center gap-3">
+                            <div class="text-[14px] font-medium">Company Size:</div>
+                            <div>
+                                <span class="badge bg-primary-transparent m-1">Corporate</span> - 1001+ Employees
+                            </div>
+                        </div>
+                        <div class="p-4 flex items-center gap-3">
+                            <div class="text-[14px] font-medium">
+                                Key Contact :
+                            </div>
+                            <div class="flex items-center gap-2">
+                                <div class="leading-none">
+                                    <span class="avatar avatar-rounded avatar-sm">
+                                        <img src="../assets/images/faces/2.jpg" alt="img">
+                                    </span>
+                                </div>    
+                                <div class="font-medium">Lisa Convay</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: Company Details Offcanvas -->
+
+                <!-- Start:: Add Company -->
+                <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500" id="create-contact" tabindex="-1" aria-hidden="true">
+                    <div class="hs-overlay-open:mt-7 ti-modal-box max-w-[var(--bs-modal-width)] mx-auto mt-0 ease-out flex items-center min-h-[calc(100%_-_1.75rem_*_2)] lg:!max-w-4xl lg:w-full m-3 lg:mx-auto">
+                        <div class="ti-modal-content">
+                            <div class="ti-modal-header">
+                                <h6 class="ti-modal-title">Add Company</h6>
+                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                    aria-label="Close"></button>
+                            </div>
+                            <div class="ti-modal-body px-4">
+                                <div class="grid grid-cols-12 gap-x-6 gap-y-3">
+                                    <div class="xl:col-span-12">
+                                        <div class="mb-0 text-center">
+                                            <span class="avatar avatar-xxl avatar-rounded p-2 bg-light">
+                                                <img src="../assets/images/company-logos/11.png" alt="" id="profile-img">
+                                                <span class="badge rounded-pill bg-primary avatar-badge">
+                                                    <input type="file" name="photo" class="absolute w-full h-full opacity-0" id="profile-change">
+                                                    <i class="fe fe-camera"></i>
+                                                </span>
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="xl:col-span-6">
+                                        <label for="company-name" class="form-label">Company Name</label>
+                                        <input type="text" class="form-control" id="company-name" placeholder="Contact Name">
+                                    </div>
+                                    <div class="xl:col-span-6">
+                                        <label for="company-lead-score" class="form-label">Total Deals</label>
+                                        <input type="number" class="form-control" id="company-lead-score" placeholder="Total Deals">
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label for="company-mail" class="form-label">Email</label>
+                                        <input type="email" class="form-control" id="company-mail" placeholder="Enter Email">
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label for="company-phone" class="form-label">Phone No</label>
+                                        <input type="tel" class="form-control" id="company-phone" placeholder="Enter Phone Number">
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label for="key-contact" class="form-label">Key Contact</label>
+                                        <input type="text" class="form-control" id="key-contact" placeholder="Contact Name">
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label class="form-label">Industry</label>
+                                        <select class="form-control" data-trigger id="choices-single-default1"  name="choices-multiple-remove-button2">
+                                            <option value="">Select Insustry</option>
+                                            <option value="Choice 1">Information Technology</option>
+                                            <option value="Choice 2">Telecommunications</option>
+                                            <option value="Choice 3">Logistics</option>
+                                            <option value="Choice 4">Professional Services</option>
+                                            <option value="Choice 5">Education</option>
+                                            <option value="Choice 6">Education</option>
+                                            <option value="Choice 7">Manufacturing</option>
+                                            <option value="Choice 8">Healthcare</option>
+                                        </select>
+                                    </div>
+                                    <div class="xl:col-span-12">
+                                        <label class="form-label">Company Size</label>
+                                        <select class="form-control" data-trigger id="choices-single-default2"  name="choices-multiple-remove-button3">
+                                            <option value="">Company Size</option>
+                                            <option value="Choice 1">Corporate</option>
+                                            <option value="Choice 2">Small Business</option>
+                                            <option value="Choice 3">Micro Business</option>
+                                            <option value="Choice 4">Startup</option>
+                                            <option value="Choice 5">Large Enterprise</option>
+                                            <option value="Choice 6">Medium Size</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="ti-modal-footer">
+                                <button type="button" class="ti-btn ti-btn-light hs-dropdown-toggle" data-hs-overlay="create-contact">Cancel</button>
+                                <button type="button" class="ti-btn ti-btn-primary">Create Contact</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: Add Company -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- CRM Contacts JS -->
+    <script src="../assets/js/crm-companies.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

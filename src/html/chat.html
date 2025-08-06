@@ -1,0 +1,1242 @@
+@SPK@include("partials/mainhead.html")
+
+<!-- GLightbox CSS -->
+<link rel="stylesheet" href="../assets/libs/glightbox/css/glightbox.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Chat</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item">
+                                <a href="javascript:void(0);">
+                                    Pages
+                                </a>
+                            </li>
+                            <li class="breadcrumb-item active" aria-current="page">Chat</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+                
+                <div class="main-chart-wrapper lg:gap-2 gap-0 mb-3 lg:flex">
+                    <div class="chat-info border border-defaultborder">
+                        <div class="flex items-center justify-between w-full p-3 border-b border-defaultborder"> 
+                            <div> 
+                                <h5 class="font-semibold mb-0">Messages</h5> 
+                            </div> 
+                            <div class="ti-dropdown hs-dropdown ms-2">
+                                <button aria-label="button" class="ti-btn ti-btn-icon ti-btn-light ti-btn-wave waves-light ti-btn-sm" type="button"
+                                    data-bs-toggle="dropdown custom-invoice" aria-expanded="false">
+                                    <i class="ti ti-dots-vertical"></i>
+                                </button>
+                                <ul class="ti-dropdown-menu hs-dropdown-menu hidden">
+                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">New Chat</a></li>
+                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Create Group</a></li>
+                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Invite a Friend</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <nav class="flex space-x-2 rtl:space-x-reverse !sm:flex-nowrap p-2 border-b border-defaultborder" aria-label="Tabs" role="tablist">
+                            <button type="button" class="hs-tab-active:text-white justify-center hs-tab-active:bg-primary p-[0.5rem] inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full active" data-hs-tab="#users-tab-pane">
+                                Recents<span class="badge bg-secondary ms-1 rounded-pill">04</span>
+                            </button>
+                            <button type="button" class="hs-tab-active:bg-primary justify-center hs-tab-active:text-white p-[0.5rem] inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#groups-tab-pane">
+                                Groups
+                            </button>
+                            <button type="button" class="hs-tab-active:bg-primary justify-center hs-tab-active:text-white p-[0.5rem] inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#contacts-tab-pane">
+                                Upcoming
+                            </button>
+                        </nav>
+                        <div class="chat-search p-3 border-b border-dashed border-defaultborder"> 
+                            <div class="input-group"> 
+                                <input type="text" class="form-control" placeholder="Search Here" aria-describedby="button-addon2"> 
+                                <button aria-label="button" class="ti-btn ti-btn-primary" type="button" id="button-addon2"><i class="ri-search-line"></i></button> 
+                            </div> 
+                        </div>
+                        <div class="box-body todo-tab !p-0 chat-groups-tab overflow-y-scroll"> 
+                            <div class="">
+                                <div id="users-tab-pane" class="border-0" role="tabpanel">
+                                    <ul class="list-unstyled mb-0 mt-2 chat-users-tab" id="chat-msg-scroll">
+                                        <li class="!pb-0">
+                                            <p class="!text-textmuted text-[11px] font-medium mb-2 op-7">Recent Chats</p>
+                                        </li>
+                                        <li class="checkforactive">
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'John Doe','15','online')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md online me-2 avatar-rounded">
+                                                            <img  src="../assets/images/faces/15.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            John Doe <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">10:30 AM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">Got your email &#128578;, I’ll send over the details by EOD! &#128522;</span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-msg-unread active checkforactive">
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Alice Smith','2','online')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md online me-2 avatar-rounded">
+                                                            <img  src="../assets/images/faces/2.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Alice Smith <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">12:15 PM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0 chat-msg-typing ">
+                                                            <span class="chat-msg !truncate">Typing...</span>
+                                                            <span
+                                                                class="badge bg-warning rounded-pill float-end">1</span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="checkforactive">
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Bob Johnson','10','online')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md online me-2 avatar-rounded">
+                                                            <img  src="../assets/images/faces/10.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Bob Johnson <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">2:00 PM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">Let’s schedule a call to discuss the project timeline.</span>
+                                                            <span
+                                                                class="badge bg-primary rounded-pill float-end">3</span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="checkforactive">
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Emily Davis','8','online')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md online me-2 avatar-rounded">
+                                                            <img src="../assets/images/faces/8.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Emily Davis <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">4:30 PM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">The document is ready for final approval! &#128179;</span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="pb-0">
+                                            <p class="!text-textmuted text-[11px] font-medium mb-2 op-7">All Chats</p>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Michael Brown','11','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded" >
+                                                            <img  src="../assets/images/faces/11.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Michael Brown <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">7:00 PM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">I’ll finish the remaining tasks tomorrow.</span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Sarah Lee','3','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded">
+                                                            <img  src="../assets/images/faces/3.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Sarah Lee <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">10:45 AM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">Can you share the meeting notes from yesterday?</span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'David Williams','6','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded">
+                                                            <img  src="../assets/images/faces/16.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            David Williams <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">3:30 PM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">I think we should revise the design before the next meeting.</span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Olivia Wilson','4','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded">
+                                                            <img src="../assets/images/faces/4.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Olivia Wilson <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">3 days ago</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">Just wanted to confirm the new meeting time.</span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'William Clark','13','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded">
+                                                            <img src="../assets/images/faces/13.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            William Clark <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">9:00 AM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">I’ve added the new features to the app. Let me know your thoughts.</span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Sophia Lewis','5','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded">
+                                                            <img src="../assets/images/faces/5.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Sophia Lewis <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">5 days ago</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate">I’m looking forward to seeing the final version of the presentation. </span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div id="groups-tab-pane" class="hidden border-0" role="tabpanel">
+                                    <ul class="list-unstyled mb-0 mt-2 ">
+                                        <li class="pb-0">
+                                            <p class="!text-textmuted text-[11px] font-medium mb-1 op-7">Groups</p>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <p class="mb-0">1) Team Innovators</p>
+                                                    <p class="mb-0"><span class="badge bg-light !text-defaulttextcolor border border-defaultborder">4
+                                                            Online</span></p>
+                                                </div>
+                                                <div class="avatar-list-stacked my-auto">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/2.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/8.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/2.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/10.jpg" alt="img">
+                                                    </span>
+                                                    <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white"
+                                                        href="javascript:void(0);">
+                                                        +19
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <p class="mb-0">2) Creative Minds Chat </p>
+                                                    <p class="mb-0"><span class="badge bg-light !text-defaulttextcolor border border-defaultborder">32
+                                                            Online</span></p>
+                                                </div>
+                                                <div class="avatar-list-stacked my-auto">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/1.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/7.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/3.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/9.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/12.jpg" alt="img">
+                                                    </span>
+                                                    <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white"
+                                                        href="javascript:void(0);">
+                                                        +123
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <p class="mb-0">3) Social Media Managers</p>
+                                                    <p class="mb-0"><span class="badge bg-light !text-defaulttextcolor border border-defaultborder">3
+                                                            Online</span></p>
+                                                </div>
+                                                <div class="avatar-list-stacked my-auto">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/4.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/8.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/13.jpg" alt="img">
+                                                    </span>
+                                                    <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white"
+                                                        href="javascript:void(0);">
+                                                        +15
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <p class="mb-0">4) Startup Hustlers</p>
+                                                    <p class="mb-0"><span class="badge bg-light !text-defaulttextcolor border border-defaultborder">5
+                                                            Online</span></p>
+                                                </div>
+                                                <div class="avatar-list-stacked my-auto">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/1.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/7.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/14.jpg" alt="img">
+                                                    </span>
+                                                    <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white"
+                                                        href="javascript:void(0);">
+                                                        +28
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <div class="flex items-center justify-between">
+                                                <div>
+                                                    <p class="mb-0">5) Sales Team Network</p>
+                                                    <p class="mb-0"><span class="badge bg-light !text-defaulttextcolor border border-defaultborder">0 Online</span>
+                                                    </p>
+                                                </div>
+                                                <div class="avatar-list-stacked my-auto">
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/5.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/6.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/12.jpg" alt="img">
+                                                    </span>
+                                                    <span class="avatar avatar-sm avatar-rounded">
+                                                        <img src="../assets/images/faces/3.jpg" alt="img">
+                                                    </span>
+                                                    <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white"
+                                                        href="javascript:void(0);">
+                                                        +53
+                                                    </a>
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                    <ul class="list-unstyled mb-0 mt-2 ">
+                                        <li class="pb-0">
+                                            <p class="!text-textmuted text-[11px] font-medium mb-1 op-7">Group Chats</p>
+                                        </li>
+                                        <li class="checkforactive">
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Family Chat &#128525;','17','online')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md online me-2 avatar-rounded">
+                                                            <img src="../assets/images/faces/17.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium" >
+                                                            Family Chat &#128525; <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">10:45 AM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate"><span
+                                                                    class="group-indivudial">Lily Perez : </span>How are you doing today? &#128522;</span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-msg-unread checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Home Team','18','online')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md online me-2 avatar-rounded">
+                                                            <img src="../assets/images/faces/18.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium" >
+                                                            Home Team <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">4:54 PM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span class="chat-msg !truncate"><span
+                                                                    class="group-indivudial">Paul Carter : </span>Let me know if you need anything else.</span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Our Tribe &#128526;','19','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded">
+                                                            <img src="../assets/images/faces/19.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Our Tribe &#128526; <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">8:32 AM</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span
+                                                                class="chat-msg !truncate">Simon,Melissa,Amanda,Patrick,Siddique</span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'The Circle','20','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded">
+                                                            <img  src="../assets/images/faces/20.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            The Circle <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">Yesterday</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span
+                                                                class="chat-msg !truncate">Kamalan,Subha,Ambrose,Kiara,Jackson</span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li>
+                                        <li class="chat-inactive checkforactive" >
+                                            <a href="javascript:void(0);" onclick="changeTheInfo(this,'Family Bond','21','offline')">
+                                                <div class="flex items-top">
+                                                    <div class="me-1 leading-none">
+                                                        <span class="avatar avatar-md offline me-2 avatar-rounded">
+                                                            <img src="../assets/images/faces/21.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                    <div class="flex-grow-1">
+                                                        <p class="mb-0 font-medium">
+                                                            Family Bond <span
+                                                                class="float-end !text-textmuted font-normal text-[11px]">2 Days ago</span>
+                                                        </p>
+                                                        <p class="text-[13px] mb-0">
+                                                            <span
+                                                                class="chat-msg !truncate">Subman,Rajen,Kairo,Dibasha,Alexa</span>
+                                                            <span class="chat-read-icon float-end align-middle"><i
+                                                                    class="ri-check-double-fill"></i></span>
+                                                        </p>
+                                                    </div>
+                                                </div>
+                                            </a>
+                                        </li> 
+                                    </ul>
+                                </div>
+                                <div id="contacts-tab-pane" class="hidden border-0" role="tabpanel">
+                                    <ul class="list-unstyled mb-0 chat-contacts-tab">
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">A</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/5.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        Emma Johnson
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">B</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/12.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        James Miller
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">C</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/14.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        John Smith
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">D</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/9.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        Robert Johnson
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">E</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/7.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        Olivia Smith
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">J</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/15.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        Paul Carter
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">L</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm bg-light text-defaulttextcolor border border-defaultborder">
+                                                    AY
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        Andrew Young
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/2.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        Isabella Davis
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">N</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/10.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        Michael Brown
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                        <li>
+                                            <span class="text-defaulttextcolor font-semibold">W</span>
+                                        </li>   
+                                        <li>    
+                                            <div class="flex items-center gap-3">
+                                                <div class="leading-none">
+                                                    <span class="avatar avatar-rounded avatar-sm">
+                                                        <img src="../assets/images/faces/16.jpg" alt="">
+                                                    </span>
+                                                </div>
+                                                <div class="flex-grow-1">
+                                                    <span class="d-block font-semibold">
+                                                        Thomas King
+                                                    </span>
+                                                </div>
+                                                <div class="ti-dropdown hs-dropdown custom-invoice">
+                                                    <a aria-label="anchor" href="javascript:void(0);" data-bs-toggle="dropdown" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-outline-light"> 
+                                                        <i class="ri-more-2-fill"></i>
+                                                    </a> 
+                                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu"> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-message-2-line me-2"></i>Chat</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-phone-line me-2"></i>Audio Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-live-line me-2"></i>Video Call</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-spam-2-line me-2"></i>Block</a></li> 
+                                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-2"></i>Delete</a></li> 
+                                                    </ul> 
+                                                </div>
+                                            </div>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="main-chat-area border border-defaultborder">
+                        <div class="flex items-center border-b border-defaultborder main-chat-head flex-wrap">
+                            <div class="me-2 leading-none">
+                                <span class="avatar avatar-md online avatar-rounded chatstatusperson">
+                                    <img class="chatimageperson" src="../assets/images/faces/2.jpg" alt="img">
+                                </span>
+                            </div>
+                            <div class="flex-grow-1">
+                                <p class="mb-0 font-medium text-[14px] leading-none">
+                                    <a href="javascript:void(0);" data-bs-toggle="offcanvas" data-hs-overlay="#offcanvasRight" aria-controls="offcanvasRight" class="chatnameperson responsive-userinfo-open" aria-expanded="false">Aria Robinson</a>
+                                </p>
+                                <p class="!text-textmuted mb-0 chatpersonstatus">online</p>
+                            </div>
+                            <div class="flex items-center flex-wrap rightIcons">
+                                <button aria-label="button" type="button" class="ti-btn ti-btn-icon ti-btn-light ms-2 ti-btn-sm">
+                                    <i class="ti ti-phone"></i>
+                                </button>
+                                <button aria-label="button" type="button" class="ti-btn ti-btn-icon ti-btn-light ms-2 ti-btn-sm">
+                                    <i class="ti ti-video"></i>
+                                </button>
+                                <button aria-label="button" type="button" class="ti-btn ti-btn-icon ti-btn-light ms-2 responsive-userinfo-open ti-btn-sm">
+                                    <i class="ti ti-user-circle" id="responsive-chat-close"></i>
+                                </button>
+                                <div class="ti-dropdown hs-dropdown ms-2">
+                                    <button aria-label="button" class="ti-btn ti-btn-icon ti-btn-light ti-btn-wave waves-light ti-btn-sm" type="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        <i class="ti ti-dots-vertical"></i>
+                                    </button>
+                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden">
+                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-user-3-line me-1"></i>Profile</a></li>
+                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-format-clear me-1"></i>Clear Chat</a></li>
+                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-user-unfollow-line me-1"></i>Delete User</a></li>
+                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-user-forbid-line me-1"></i>Block User</a></li>
+                                        <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-error-warning-line me-1"></i>Report</a></li>
+                                    </ul>
+                                </div>
+                                <button aria-label="button" type="button" class="ti-btn ti-btn-icon ti-btn-light ms-2 responsive-chat-close ti-btn-sm">
+                                    <i class="ri-close-line"></i>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="chat-content" id="main-chat-content">
+                            <div class="chat-content-background">
+                                <img src="../assets/images/media/backgrounds/12.png" alt="">
+                            </div>
+                            <ul class="list-unstyled">
+                                <li class="chat-day-label">
+                                    <span>Today</span>
+                                </li>
+                                <li class="chat-item-start">
+                                    <div class="chat-list-inner">
+                                        <div class="chat-user-profile">
+                                            <span class="avatar avatar-md online avatar-rounded chatstatusperson">
+                                                <img class="chatimageperson" src="../assets/images/faces/2.jpg" alt="img">
+                                            </span>
+                                        </div>
+                                        <div class="ms-3">
+                                            <span class="chatting-user-info">
+                                                <span class="chatnameperson">Alice Smith</span> <span class="msg-sent-time">10:00 AM</span>
+                                            </span>
+                                            <div class="main-chat-msg">
+                                                <div>
+                                                    <p class="mb-0">Hey! How are you doing today? &#128522;</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="chat-item-end">
+                                    <div class="chat-list-inner">
+                                        <div class="me-3">
+                                            <span class="chatting-user-info">
+                                                <span class="msg-sent-time"><span class="chat-read-mark align-middle inline-flex"><i
+                                                            class="ri-check-double-line"></i></span>10:02 AM</span> You
+                                            </span>
+                                            <div class="main-chat-msg">
+                                                <div>
+                                                    <p class="mb-0">Hi! I'm doing great, thanks for asking. How about you?</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="chat-user-profile">
+                                            <span class="avatar avatar-md online avatar-rounded">
+                                                <img src="../assets/images/faces/15.jpg" alt="img">
+                                            </span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="chat-item-start">
+                                    <div class="chat-list-inner">
+                                        <div class="chat-user-profile">
+                                            <span class="avatar avatar-md online avatar-rounded chatstatusperson">
+                                                <img class="chatimageperson" src="../assets/images/faces/2.jpg" alt="img">
+                                            </span>
+                                        </div>
+                                        <div class="ms-3">
+                                            <span class="chatting-user-info">
+                                                <span class="chatnameperson">Alice Smith</span> <span class="msg-sent-time">10:05 AM</span>
+                                            </span>
+                                            <div class="main-chat-msg">
+                                                <div>
+                                                    <p class="mb-0">I'm good too.</p>
+                                                </div>
+                                                <div>
+                                                    <p class="mb-0">Have you completed the project report yet? &#128221;</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="chat-item-end">
+                                    <div class="chat-list-inner">
+                                        <div class="me-3">
+                                            <span class="chatting-user-info">
+                                                <span class="msg-sent-time"><span class="chat-read-mark align-middle inline-flex"><i
+                                                            class="ri-check-double-line"></i></span>10:06 AM</span> You
+                                            </span>
+                                            <div class="main-chat-msg">
+                                                <div>
+                                                    <p class="mb-0">Almost! Just need to finalize a few things. I should be done by the end of the day.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="chat-user-profile">
+                                            <span class="avatar avatar-md online avatar-rounded">
+                                                <img src="../assets/images/faces/15.jpg" alt="img">
+                                            </span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="chat-item-start">
+                                    <div class="chat-list-inner">
+                                        <div class="chat-user-profile">
+                                            <span class="avatar avatar-md online avatar-rounded chatstatusperson">
+                                                <img class="chatimageperson" src="../assets/images/faces/2.jpg" alt="img">
+                                            </span>
+                                        </div>
+                                        <div class="ms-3">
+                                            <span class="chatting-user-info">
+                                                <span class="chatnameperson">Alice Smith</span> <span class="msg-sent-time">10:10 AM</span>
+                                            </span>
+                                            <div class="main-chat-msg">
+                                                <div>
+                                                    <p class="mb-0">Awesome! Let me know if you need any help with it.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="chat-item-end">
+                                    <div class="chat-list-inner">
+                                        <div class="me-3">
+                                            <span class="chatting-user-info">
+                                                <span class="msg-sent-time"><span class="chat-read-mark align-middle inline-flex"><i
+                                                            class="ri-check-double-line"></i></span>10:11 AM</span> You
+                                            </span>
+                                            <div class="main-chat-msg">
+                                                <div class="">
+                                                    <p class="mb-0">Thanks! Actually, I was thinking of adding a new section to the report. What do you think about including a summary of our recent team discussions? &#128528;</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="chat-user-profile">
+                                            <span class="avatar avatar-md online avatar-rounded">
+                                                <img src="../assets/images/faces/15.jpg" alt="img">
+                                            </span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="chat-item-start">
+                                    <div class="chat-list-inner">
+                                        <div class="chat-user-profile">
+                                            <span class="avatar avatar-md online avatar-rounded">
+                                                <img class="chatimageperson" src="../assets/images/faces/2.jpg" alt="img">
+                                            </span>
+                                        </div>
+                                        <div class="ms-3">
+                                            <span class="chatting-user-info chatnameperson">
+                                                Alice Smith <span class="msg-sent-time">10:15 AM</span>
+                                            </span>
+                                            <div class="main-chat-msg">
+                                                <div>
+                                                    <p class="mb-0">That’s a great idea! It will definitely add more value. I can help with writing it if you’d like.</p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="chat-footer">
+                            <a aria-label="anchor" class="ti-btn ti-btn-icon me-2 ti-btn-light" href="javascript:void(0)">
+                                <i class="ri-attachment-line"></i>
+                            </a>
+                            <input class="form-control form-control-lg chat-message-space border-0 shadow-none text-truncate" placeholder="Type your message here..." type="text">
+                            <a aria-label="anchor" class="ti-btn ti-btn-icon ms-2 ti-btn-light emoji-picker" href="javascript:void(0)">
+                                <i class="ri-emotion-line"></i>
+                            </a>
+                            <a aria-label="anchor" class="ti-btn ti-btn-primary ms-2 ti-btn-icon ti-btn-send" href="javascript:void(0)">
+                                <i class="ri-send-plane-2-line"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        <!-- Start::chat user details offcanvas -->
+        <div class="hs-overlay ti-offcanvas ti-offcanvas-right" tabindex="-1" id="offcanvasRight">
+            <div class="ti-offcanvas-body">
+                <button type="button" class="btn-close ti-btn ti-btn-sm ti-btn-icon ti-btn-outline-light border border-defaultborder" data-bs-dismiss="offcanvas"
+                    aria-label="Close"></button>
+                <div class="chat-user-details" id="chat-user-details">
+                    <div class="text-center mb-5">
+                        <span class="avatar avatar-rounded online avatar-xxl me-2 mb-3 chatstatusperson">
+                            <img class="chatimageperson" src="../assets/images/faces/2.jpg" alt="img">
+                        </span>
+                        <p class="mb-1 text-[15px] font-medium text-dark leading-none chatnameperson">Alice Smith</p>
+                        <p class="text-[13px] !text-textmuted"><span class="chatnameperson">alicesmith</span>@gmail.com</p>
+                        <p class="text-center mb-0">
+                            <button type="button" aria-label="button" class="ti-btn ti-btn-icon rounded-pill ti-btn-primary-light ti-btn-wave"><i
+                                    class="ri-phone-line"></i></button>
+                            <button type="button" aria-label="button" class="ti-btn ti-btn-icon rounded-pill ti-btn-success-light ms-2 ti-btn-wave"><i
+                                    class="ri-chat-1-line"></i></button>
+                            <button type="button" aria-label="button" class="ti-btn ti-btn-icon rounded-pill ti-btn-warning-light ms-2 ti-btn-wave"><i
+                                    class="ri-video-add-line"></i></button>
+                        </p>
+                    </div>
+                    <div class="mb-5">
+                        <div class="font-medium mb-4">Shared Files
+                            <span class="float-end text-[11px]"><a href="javascript:void(0);" class="text-[13px] !text-textmuted"> View All<i class="ti ti-arrow-narrow-right ms-1"></i> </a></span>
+                        </div>
+                        <ul class="shared-files list-unstyled">
+                            <li>
+                                <div class="flex items-center">
+                                    <div class="leading-none">
+                                        <span class="avatar avatar-lg">
+                                            <img src="../assets/images/media/files/1.png" alt="">
+                                        </span>
+                                    </div>
+                                    <div class="flex-grow-1">
+                                        <p class="text-[13px] font-medium mb-0">Vacation_Photo_01.jpg</p>
+                                        <p class="mb-0 !text-textmuted text-[11px]">24,Oct 2025 - 14:24PM</p>
+                                    </div>
+                                    <div class="text-[13px] !text-textmuted">
+                                        3.4 MB
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="flex items-center">
+                                    <div class="leading-none">
+                                        <span class="avatar avatar-lg">
+                                            <img src="../assets/images/media/files/2.png" alt="">
+                                        </span>
+                                    </div>
+                                    <div class="flex-grow-1">
+                                        <p class="text-[13px] font-medium mb-0">Document_Report_2025.pdf</p>
+                                        <p class="mb-0 !text-textmuted text-[11px]">22,Oct 2025 - 10:19AM</p>
+                                    </div>
+                                    <div class="text-[13px] !text-textmuted">
+                                        1.2 MB
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="flex items-center">
+                                    <div class="leading-none">
+                                        <span class="avatar avatar-lg">
+                                            <img src="../assets/images/media/files/3.png" alt="">
+                                        </span>
+                                    </div>
+                                    <div class="flex-grow-1">
+                                        <p class="text-[13px] font-medium mb-0">Design_Assets_Logo.png</p>
+                                        <p class="mb-0 !text-textmuted text-[11px]">22,Oct 2025 - 10:18AM</p>
+                                    </div>
+                                    <div class="text-[13px] !text-textmuted">
+                                        1.5 MB
+                                    </div>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="flex items-center">
+                                    <div class="leading-none">
+                                        <span class="avatar avatar-lg">
+                                            <img src="../assets/images/media/files/4.png" alt="">
+                                        </span>
+                                    </div>
+                                    <div class="flex-grow-1">
+                                        <p class="text-[13px] font-medium mb-0">Project_Files_Backup.zip</p>
+                                        <p class="mb-0 !text-textmuted text-[11px]">22,Oct 2025 - 10:18AM</p>
+                                    </div>
+                                    <div class="text-[13px] !text-textmuted">
+                                        25.8 MB
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mb-0">
+                        <div class="font-medium mb-4">Photos & Media
+                            <span class="float-end text-[11px]"><a href="javascript:void(0);" class="text-[13px] !text-textmuted"> View All<i class="ti ti-arrow-narrow-right ms-1"></i> </a></span>
+                        </div>
+                        <div class="grid grid-cols-12 gap-2">
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-40.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-40.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-41.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-41.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-42.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-42.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-43.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-43.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-44.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-44.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-45.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-45.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-46.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-46.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-60.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-60.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                            <div class="lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                <a href="../assets/images/media/media-61.jpg" class="glightbox card mb-0" data-gallery="gallery1">
+                                    <img src="../assets/images/media/media-61.jpg" alt="image" class="rounded-[0.375rem]" >
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End::chat user details offcanvas -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Emojji Picker JS -->
+    <script src="../assets/libs/fg-emoji-picker/fgEmojiPicker.js"></script>
+    
+    <!-- Gallery JS -->
+    <script src="../assets/libs/glightbox/js/glightbox.min.js"></script>
+
+    <!-- Chat JS -->
+    <script src="../assets/js/chat.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

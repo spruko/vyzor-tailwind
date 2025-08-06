@@ -1,0 +1,598 @@
+@SPK@include("partials/mainhead.html")
+
+<!-- dragula css-->
+<link rel="stylesheet" href="../assets/libs/dragula/dragula.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Projects Overview</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Apps</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Projects</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Projects Overview</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-6 col-span-12">
+                        <div class="box">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Project Details
+                                </div> 
+                                <div class="ti-btn-list">
+                                    <a href="projects-create.html" class="ti-btn ti-btn-sm ti-btn-primary ti-btn-wave"><i class="ri-add-line align-middle me-1 font-medium"></i>Create Project</a>
+                                    <a href="javascript:void(0);" class="ti-btn ti-btn-sm ti-btn-secondary ti-btn-wave"><i class="ri-share-line align-middle font-medium me-1"></i>Share</a>
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div class="flex items-center mb-4 gap-2 flex-wrap">
+                                    <div class="leading-none">
+                                        <span class="avatar avatar-lg me-1 bg-primary"><i class="ri-stack-line text-[24px] leading-none"></i></span>
+                                    </div>
+                                    <div>
+                                        <h6 class="font-medium mb-2">
+                                            E-commerce Platform
+                                        </h6>
+                                        <span class="badge bg-success-transparent"> In progress</span>
+                                        <span class="text-textmuted text-[12px]"><i class="ri-circle-fill text-success mx-2 text-[9px]"></i>Last Updated 1 Day Ago</span>
+                                    </div>
+                                    <div class="ms-auto align-self-start">
+                                        <div class="ti-dropdown hs-dropdown">
+                                            <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-primary-light" data-bs-toggle="dropdown" aria-expanded="false">
+                                                <i class="fe fe-more-vertical"></i>
+                                            </button>
+                                            <ul class="ti-dropdown-menu hs-dropdown-menu ti-dropdown-menu-end hidden">
+                                                <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-eye-line align-middle me-1 inline-block"></i>View</a></li>
+                                                <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line align-middle me-1 inline-block"></i>Edit</a></li>
+                                                <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-line me-1 align-middle inline-block"></i>Delete</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-[15px] font-medium mb-2">Project Description :</div>
+                                <p class="text-textmuted mb-4">The Customer Feedback Dashboard Development project aims to create a comprehensive dashboard that aggregates and visualizes customer feedback data. This will enable our team to gain actionable insights and improve customer satisfaction.</p>
+                                <div class="flex gap-5 mb-4 flex-wrap">
+                                    <div class="flex items-center gap-2 me-3">
+                                        <span class="avatar avatar-md avatar-rounded me-1 bg-success"><i class="ri-calendar-event-line text-[18px] leading-none align-middle"></i></span>
+                                        <div>
+                                            <div class="font-medium mb-0">
+                                                Start Date
+                                            </div>
+                                            <span class="text-[12px] text-textmuted">March 1, 2025</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-2 me-3">
+                                        <span class="avatar avatar-md avatar-rounded me-1 bg-info"><i class="ri-time-line text-[18px] leading-none align-middle"></i></span>
+                                        <div>
+                                            <div class="font-medium mb-0">
+                                                End Date
+                                            </div>
+                                            <span class="text-[12px] text-textmuted">July 15, 2025</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center gap-2">
+                                        <span class="avatar avatar-md avatar-rounded me-1"><img src="../assets/images/faces/11.jpg" alt=""></span>
+                                        <div>
+                                            <span class="block text-[14px] font-medium">John Smith</span>
+                                            <span class="text-[12px] text-textmuted">Project Manager</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="!mb-4">
+                                    <div class="grid grid-cols-12 gap-x-6 gap-y-3">
+                                        <div class="xl:col-span-12">
+                                            <div class="text-[15px] font-medium mb-2">Key tasks :</div>
+                                            <ul class="task-details-key-tasks mb-0">
+                                                <li>Initial planning phase of the project including scoping and goal setting.</li>
+                                                <li>Designing the product layout, wireframes, and UI elements.</li>
+                                                <li>Coding and development of the website interface, functionality, and integration.</li>
+                                                <li>Testing the product and website for bugs and quality assurance checks.</li>
+                                                <li>Deploy the final product to the live server.</li>
+                                                <li>Perform usability testing and iterate based on feedback.</li>
+                                            </ul>
+                                        </div>
+                                        <div class="xl:col-span-12">
+                                            <div class="flex items-center justify-between mb-2">
+                                                <div class="text-[15px] font-medium">Sub Tasks :</div>
+                                                <a href="javascript:void(0);" class="ti-btn ti-btn-primary-light ti-btn-wave ti-btn-sm">See More</a>
+                                            </div>
+                                            <ul class="ti-list-group">
+                                                <li class="ti-list-group-item">
+                                                    <div class="flex items-center">
+                                                        <div class="me-2"><i class="ri-link text-[15px] leading-none p-1 bg-primary-transparent rounded-full"></i></div>
+                                                        <div class="font-medium">Create wireframes for homepage</div>
+                                                    </div>
+                                                </li>
+                                                <li class="ti-list-group-item">
+                                                    <div class="flex items-center">
+                                                        <div class="me-2"><i class="ri-link text-[15px] leading-none p-1 bg-primary-transparent rounded-full"></i></div>
+                                                        <div class="font-medium">Design product pages (UI)</div>
+                                                    </div>
+                                                </li>
+                                                <li class="ti-list-group-item">
+                                                    <div class="flex items-center">
+                                                        <div class="me-2"><i class="ri-link text-[15px] leading-none p-1 bg-primary-transparent rounded-full"></i></div>
+                                                        <div class="font-medium">Design product pages (UI)</div>
+                                                    </div>
+                                                </li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="text-[15px] font-medium mb-2">Skills :</div>
+                                <div class="flex gap-2 flex-wrap">
+                                    <span class="badge bg-primary-transparent">UI/UX Design</span>
+                                    <span class="badge bg-secondary-transparent">Front-End Development</span>
+                                    <span class="badge bg-warning-transparent">Back-End Development</span>
+                                    <span class="badge bg-info-transparent">Quality Assurance</span>
+                                    <span class="badge bg-success-transparent">Project Management</span>
+                                    <span class="badge bg-danger-transparent">SEO Optimization</span>
+                                </div>
+                            </div>
+                            <div class="box-footer">
+                                <div class="flex items-center justify-between gap-2 flex-wrap">
+                                    <div class="flex gap-3 items-center">
+                                        <span class="text-[12px]">Assigned To :</span>
+                                        <div class="avatar-list-stacked">
+                                            <span class="avatar avatar-sm avatar-rounded" data-bs-toggle="tooltip" data-bs-custom-class="tooltip-primary" data-bs-original-title="John">
+                                                <img src="../assets/images/faces/2.jpg" alt="img">
+                                            </span>
+                                            <span class="avatar avatar-sm avatar-rounded" data-bs-toggle="tooltip" data-bs-custom-class="tooltip-primary" data-bs-original-title="Emily">
+                                                <img src="../assets/images/faces/8.jpg" alt="img">
+                                            </span>
+                                            <span class="avatar avatar-sm avatar-rounded" data-bs-toggle="tooltip" data-bs-custom-class="tooltip-primary" data-bs-original-title="Liam">
+                                                <img src="../assets/images/faces/5.jpg" alt="img">
+                                            </span>
+                                            <span class="avatar avatar-sm avatar-rounded" data-bs-toggle="tooltip" data-bs-custom-class="tooltip-primary" data-bs-original-title="Sophia">
+                                                <img src="../assets/images/faces/10.jpg" alt="img">
+                                            </span>
+                                            <span class="avatar avatar-sm avatar-rounded" data-bs-toggle="tooltip" data-bs-custom-class="tooltip-primary" data-bs-original-title="Charlotte">
+                                                <img src="../assets/images/faces/15.jpg" alt="img">
+                                            </span>
+                                        </div>
+                                    </div>
+                                    <div class="flex gap-3 items-center">
+                                        <span class="text-[12px]">Status :</span>
+                                        <span class="block"><span class="badge bg-info">On going</span></span>
+                                    </div>
+                                    <div class="flex gap-3 items-center">
+                                        <span class="text-[12px]">Priority :</span>
+                                        <span class="block text-[14px] font-medium"><span class="badge bg-secondary">Medium</span></span>
+                                    </div>
+                                </div>
+                            </div>                            
+                        </div>  
+                        
+                        <div class="box overflow-hidden">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Project Documents
+                                </div>
+                                <div class="ti-dropdown hs-dropdown">
+                                    <div class="ti-btn ti-btn-light ti-btn-full ti-btn-sm" data-bs-toggle="dropdown">View All<i class="ti ti-chevron-down ms-1 inline-block"></i>
+                                    </div>
+                                    <ul class="ti-dropdown-menu hs-dropdown-menu hidden" role="menu">
+                                        <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);">Download</a>
+                                        </li>
+                                        <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);">Import</a></li>
+                                        <li><a class="ti-dropdown-item hs-dropdown-item inline-flex" href="javascript:void(0);">Export</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="box-body !p-0">
+                                <ul class="ti-list-group ti-list-group-flush">
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center flex-wrap gap-2">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md avatar-rounded p-2 bg-light leading-none">
+                                                    <img src="../assets/images/media/file-manager/1.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <a href="javascript:void(0);"><span class="block font-medium">Project_Proposal.pdf</span></a>
+                                                <span class="block text-textmuted text-[12px] font-normal">1.2MB</span>
+                                            </div>
+                                            <div class="ti-btn-list">
+                                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-info-light ti-btn-wave"><i class="ri-edit-line"></i></button>
+                                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger-light ti-btn-wave"><i class="ri-delete-bin-line"></i></button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center flex-wrap gap-2">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-rounded bg-light leading-none">
+                                                    <img src="../assets/images/media/file-manager/3.png" alt="">
+                                                </span>
+                                            </div>    
+                                            <div class="flex-grow-1">
+                                                <a href="javascript:void(0);"><span class="block font-medium">Design_Mockups.zip</span></a>
+                                                <span class="block text-textmuted text-[12px] font-normal">1.5MB</span>
+                                            </div>
+                                            <div class="ti-btn-list">
+                                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-info-light ti-btn-wave"><i class="ri-edit-line"></i></button>
+                                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger-light ti-btn-wave"><i class="ri-delete-bin-line"></i></button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center flex-wrap gap-2">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md avatar-rounded p-2 bg-light leading-none">
+                                                    <img src="../assets/images/media/file-manager/1.png" alt="">
+                                                </span>
+                                            </div>    
+                                            <div class="flex-grow-1">
+                                                <a href="javascript:void(0);"><span class="block font-medium">Project_Timeline.xlsx</span></a>
+                                                <span class="block text-textmuted text-[12px] font-normal">256KB</span>
+                                            </div>
+                                            <div class="ti-btn-list">
+                                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-info-light ti-btn-wave"><i class="ri-edit-line"></i></button>
+                                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger-light ti-btn-wave"><i class="ri-delete-bin-line"></i></button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center flex-wrap gap-2">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md avatar-rounded p-2 bg-light leading-none">
+                                                    <img src="../assets/images/media/file-manager/1.png" alt="">
+                                                </span>
+                                            </div>    
+                                            <div class="flex-grow-1">
+                                                <a href="javascript:void(0);"><span class="block font-medium">Contract_Agreement.pdf</span></a>
+                                                <span class="block text-textmuted text-[12px] font-normal">1.8MB</span>
+                                            </div>
+                                            <div class="ti-btn-list">
+                                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-info-light ti-btn-wave"><i class="ri-edit-line"></i></button>
+                                                <button class="ti-btn ti-btn-sm ti-btn-icon ti-btn-danger-light ti-btn-wave"><i class="ri-delete-bin-line"></i></button>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-6 col-span-12">
+                        <div class="box justify-between">
+                            <div class="box-header">
+                                <div class="box-title">Project Discussions</div>
+                            </div>
+                            <div class="box-body">
+                                <ul class="list-unstyled project-timeline">
+                                    <li>
+                                        <div>
+                                            <span class="avatar avatar-sm avatar-rounded project-timeline-avatar">
+                                                <img src="../assets/images/faces/13.jpg" alt="">
+                                            </span>
+                                            <div class="mb-2 flex items-start gap-2 flex-wrap">
+                                                <div>
+                                                    <span class="font-medium">John (Project Manager)</span>
+                                                </div>
+                                                <span class="ms-auto bg-light !text-defaulttextcolor badge">March 25, 2025 - 09:15 AM</span>
+                                            </div>
+                                            <p class="text-textmuted mb-0">
+                                                Hey team, I think we’re all set to begin with the initial setup for this project. We need to start by finalizing the tech stack and setting up the development environment. Does everyone have the required tools and access?
+                                            </p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <span class="avatar avatar-sm avatar-rounded project-timeline-avatar">
+                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                            </span>
+                                            <div class="mb-2 flex items-start gap-2 flex-wrap">
+                                                <div>
+                                                    <span class="font-medium">Sara (Frontend Developer)</span>
+                                                </div>
+                                                <span class="ms-auto bg-light !text-defaulttextcolor badge">March 25, 2025 - 09:30 AM</span>
+                                            </div>
+                                            <p class="text-textmuted mb-0">
+                                                Yes, I’ve installed the latest version of Node.js and set up my local environment. I’m ready to start with the frontend. Is React the final choice for the frontend framework?
+                                            </p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <span class="avatar avatar-sm avatar-rounded project-timeline-avatar">
+                                                <img src="../assets/images/faces/13.jpg" alt="">
+                                            </span>
+                                            <div class="mb-2 flex items-start gap-2 flex-wrap">
+                                                <div>
+                                                    <span class="font-medium">John (Project Manager)</span>
+                                                </div>
+                                                <span class="ms-auto bg-light !text-defaulttextcolor badge">March 25, 2025 - 09:45 AM</span>
+                                            </div>
+                                            <p class="text-textmuted mb-2">
+                                                Yes, React it is! We’ll be using it for the UI components. Make sure to check the latest design files in the shared folder before starting the layout work.
+                                            </p>
+                                            <p class="project-activity-media mb-0">
+                                                <a href="javascript:void(0);">
+                                                    <img src="../assets/images/media/file-manager/3.png" alt="" class="img-fluid bg-light">
+                                                </a>  
+                                                <span class="text-[11px] text-textmuted">728.62KB</span>
+                                            </p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <span class="avatar avatar-sm avatar-rounded project-timeline-avatar">
+                                                <img src="../assets/images/faces/14.jpg" alt="">
+                                            </span>
+                                            <div class="mb-2 flex items-start gap-2 flex-wrap">
+                                                <div>
+                                                    <span class="font-medium">Mark (Backend Developer)</span>
+                                                </div>
+                                                <span class="ms-auto bg-light !text-defaulttextcolor badge">March 25, 2025 - 10:00 AM</span>
+                                            </div>
+                                            <p class="text-textmuted mb-0">
+                                                I’ve got everything set up on my end. I’m ready to integrate with the backend APIs. Can you confirm if we are using Node.js for the backend or are we sticking to Laravel?
+                                            </p>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div>
+                                            <span class="avatar avatar-sm avatar-rounded project-timeline-avatar">
+                                                <img src="../assets/images/faces/13.jpg" alt="">
+                                            </span>
+                                            <div class="mb-2 flex items-start gap-2 flex-wrap">
+                                                <div>
+                                                    <span class="font-medium">Mark (Backend Developer)</span>
+                                                </div>
+                                                <span class="ms-auto bg-light !text-defaulttextcolor badge">March 25, 2025 - 10:10 AM</span>
+                                            </div>
+                                            <p class="text-textmuted mb-0">
+                                                We’re going with Laravel for the backend, so you can go ahead and start with the API structure. I’ll make sure to share the database schema by the end of the day.
+                                            </p>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="box-footer">
+                                <div class="sm:flex items-center leading-none">
+                                    <div class="sm:me-2 mb-2 sm:mb-0 p-1 rounded-full bg-primary-transparent inline-block">
+                                        <img src="../assets/images/faces/5.jpg" alt="" class="avatar avatar-sm avatar-rounded">
+                                    </div>
+                                    <div class="flex-grow-1">
+                                        <div class="input-group flex-nowrap">
+                                            <input type="text" class="form-control sm:w-50 border border-defaultborder shadow-none" placeholder="Share your thoughts" aria-label="Recipient's username with two button addons">
+                                            <button class="ti-btn ti-btn-primary-light ti-btn-sm ti-btn-wave" type="button"><i class="bi bi-emoji-smile"></i></button>
+                                            <button class="ti-btn ti-btn-primary-light ti-btn-sm ti-btn-wave" type="button"><i class="bi bi-paperclip"></i></button>
+                                            <button class="ti-btn ti-btn-primary-light ti-btn-sm ti-btn-wave" type="button"><i class="bi bi-camera"></i></button>
+                                            <button class="ti-btn ti-btn-primary ti-btn-wave text-nowrap" type="button">Post</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box overflow-hidden">
+                            <div class="box-header justify-between">
+                                <div class="box-title">To Do Tasks</div>
+                                <div class="ti-btn ti-btn-sm ti-btn-primary-light ti-btn-wave"><i class="ri-add-line align-middle me-1 font-medium"></i>Add Task</div>
+                            </div>
+                            <div class="box-body !p-0 relative" id="todo-content">
+                                <div>
+                                    <div class="table-responsive">
+                                        <table class="table text-nowrap ti-custom-table ti-custom-table-head">
+                                            <thead>
+                                                <tr>
+                                                    <th>
+                                                        <input class="form-check-input check-all" type="checkbox" id="all-tasks" value="" aria-label="...">
+                                                    </th>
+                                                    <th class="todolist-handle-drag">
+
+                                                    </th>
+                                                    <th scope="col">Task Title</th>
+                                                    <th scope="col">Status</th>
+                                                    <th scope="col">End Date</th>
+                                                    <th scope="col">Action</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="todo-drag">
+                                                <tr class="todo-box">
+                                                    <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..." checked=""></td>
+                                                    <td>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                    </td>
+                                                    <td>
+                                                        <div class="font-medium todo-task-title">Follow up with client about design revisions</div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-info-transparent"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Not Started</span>
+                                                    </td>
+                                                    <td>
+                                                        17,May
+                                                    </td>
+                                                    <td class="text-end">
+                                                        <div class="flex gap-2">
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-info-light ti-btn-wave">
+                                                                <i class="ri-edit-line"></i>
+                                                            </a>
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-danger-light ti-btn-wave">
+                                                                <i class="ri-delete-bin-line"></i>
+                                                            </a>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr class="todo-box">
+                                                    <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                    <td>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                    </td>
+                                                    <td>
+                                                        <div class="font-medium todo-task-title">Finalize website content</div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-success-transparent"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Completed</span>
+                                                    </td>
+                                                    <td>
+                                                        17,May
+                                                    </td>
+                                                    <td class="text-end">
+                                                        <div class="flex gap-2">
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-info-light ti-btn-wave">
+                                                                <i class="ri-edit-line"></i>
+                                                            </a>
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-danger-light ti-btn-wave">
+                                                                <i class="ri-delete-bin-line"></i>
+                                                            </a>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr class="todo-box">
+                                                    <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                    <td>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                    </td>
+                                                    <td>
+                                                        <div class="font-medium todo-task-title">Test website for mobile responsiveness</div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-info-transparent"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Not Started</span>
+                                                    </td>
+                                                    <td>
+                                                    18,May
+                                                    </td>
+                                                    <td class="text-end">
+                                                        <div class="flex gap-2">
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-info-light ti-btn-wave">
+                                                                <i class="ri-edit-line"></i>
+                                                            </a>
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-danger-light ti-btn-wave">
+                                                                <i class="ri-delete-bin-line"></i>
+                                                            </a>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr class="todo-box">
+                                                    <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..." checked=""></td>
+                                                    <td>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                    </td>
+                                                    <td>
+                                                        <div class="font-medium todo-task-title">Set up database connection</div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-warning-transparent"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Pending</span>
+                                                    </td>
+                                                    <td>
+                                                        19,May
+                                                    </td>
+                                                    <td class="text-end">
+                                                        <div class="flex gap-2">
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-info-light ti-btn-wave">
+                                                                <i class="ri-edit-line"></i>
+                                                            </a>
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-danger-light ti-btn-wave">
+                                                                <i class="ri-delete-bin-line"></i>
+                                                            </a>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr class="todo-box">
+                                                    <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..." checked=""></td>
+                                                    <td>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                    </td>
+                                                    <td>
+                                                        <div class="font-medium todo-task-title">Complete user authentication system</div>
+                                                    </td>
+                                                    <td>
+                                                        <span class="badge bg-info-transparent"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Not Started</span>
+                                                    </td>
+                                                    <td>
+                                                        21,May
+                                                    </td>
+                                                    <td class="text-end">
+                                                        <div class="flex gap-2">
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-info-light ti-btn-wave">
+                                                                <i class="ri-edit-line"></i>
+                                                            </a>
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-danger-light ti-btn-wave">
+                                                                <i class="ri-delete-bin-line"></i>
+                                                            </a>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                                <tr class="todo-box">
+                                                    <td class="task-checkbox border-b-0"><input class="form-check-input" type="checkbox" value="" aria-label="..." checked=""></td>
+                                                    <td class="border-b-0">
+                                                        <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                    </td>
+                                                    <td class="border-b-0">
+                                                        <div class="font-medium todo-task-title">Prepare final demo for client approval</div>
+                                                    </td>
+                                                    <td class="border-b-0">
+                                                        <span class="badge bg-info-transparent"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Not Started</span>
+                                                    </td>
+                                                    <td class="border-b-0">
+                                                        27,May
+                                                    </td>
+                                                    <td class="text-end border-b-0">
+                                                        <div class="flex gap-2">
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-info-light ti-btn-wave">
+                                                                <i class="ri-edit-line"></i>
+                                                            </a>
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-danger-light ti-btn-wave">
+                                                                <i class="ri-delete-bin-line"></i>
+                                                            </a>
+                                                        </div>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Dragula JS -->
+    <script src="../assets/libs/dragula/dragula.min.js"></script>
+
+    <!-- Internal Project Overview Dashboard -->
+    <script src="../assets/js/project-overview.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,368 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Cart</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item">
+                                <a href="javascript:void(0);">
+                                    Dashboards
+                                </a>
+                            </li>
+                            <li class="breadcrumb-item">
+                                <a href="javascript:void(0);">
+                                    Ecommerce
+                                </a>
+                            </li>
+                            <li class="breadcrumb-item active" aria-current="page">Cart</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-9 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-body !p-0">
+                                <div class="table-responsive">
+                                    <table class="table text-nowrap ti-custom-table">
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <div class="flex items-center gap-3">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-xxl">
+                                                                <img src="../assets/images/ecommerce/jpg/1.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block text-textmuted mb-1">Adidas</span>
+                                                            <h6 class="font-semibold">Adidas UltraBoost 2023</h6>
+                                                            <div class="flex items-center gap-2 text-[13px]">
+                                                                <div>Color : <span class="font-medium text-textmuted">Green</span></div>
+                                                                <div class="vr"></div>
+                                                                <div class="">Size : <span class="font-medium text-textmuted">10 US</span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-success-transparent text-[13px]">In Stock</span>
+                                                </td>
+                                                <td>
+                                                    <div class="font-medium">$159.99</div>
+                                                </td>
+                                                <td>
+                                                    <div class="inline-flex rounded items-center flex-nowrap order-qnt gap-2 p-1 bg-light"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-minus">
+                                                            <i class="ri-subtract-line !text-textmuted"></i> 
+                                                        </a> 
+                                                        <input type="text" class="form-control form-control-cart border-0 text-center w-full shadow-none" aria-label="quantity" id="product-qty1" value="1"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-plus">
+                                                            <i class="ri-add-line !text-textmuted"></i> 
+                                                        </a> 
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="font-medium">$159.99</div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 leading-none">
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-trash me-1"></i>Delete</a></div>
+                                                        <div class="vr"></div>
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-heart me-1"></i>Save For Later</a></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="flex items-center gap-3">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-xxl">
+                                                                <img src="../assets/images/ecommerce/jpg/2.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block text-textmuted mb-1">Puma</span>
+                                                            <h6 class="font-semibold">Puma RS-X Sneakers</h6>
+                                                            <div class="flex items-center gap-2 text-[13px]">
+                                                                <div>Color : <span class="font-medium text-textmuted">Gray</span></div>
+                                                                <div class="vr"></div>
+                                                                <div class="">Size : <span class="font-medium text-textmuted">8 US</span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-danger-transparent text-[13px]">Limited Stock</span>
+                                                </td>
+                                                <td>
+                                                    <div class="font-medium">$119.99</div>
+                                                </td>
+                                                <td>
+                                                    <div class="inline-flex rounded items-center flex-nowrap order-qnt gap-2 p-1 bg-light"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-minus">
+                                                            <i class="ri-subtract-line !text-textmuted"></i> 
+                                                        </a> 
+                                                        <input type="text" class="form-control form-control-cart border-0 text-center w-full shadow-none" aria-label="quantity" id="product-qty1" value="2"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-plus">
+                                                            <i class="ri-add-line !text-textmuted"></i> 
+                                                        </a> 
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="font-medium">$239.99</div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 leading-none">
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-trash me-1"></i>Delete</a></div>
+                                                        <div class="vr"></div>
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-heart me-1"></i>Save For Later</a></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="flex items-center gap-3">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-xxl">
+                                                                <img src="../assets/images/ecommerce/jpg/3.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block text-textmuted mb-1">Reebok</span>
+                                                            <h6 class="font-semibold">Reebok Classic Leather</h6>
+                                                            <div class="flex items-center gap-2 text-[13px]">
+                                                                <div>Color : <span class="font-medium text-textmuted">Blue</span></div>
+                                                                <div class="vr"></div>
+                                                                <div class="">Size : <span class="font-medium text-textmuted">11 US</span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-success-transparent text-[13px]">In Stock</span>
+                                                </td>
+                                                <td>
+                                                    <div class="font-medium">$89.99</div>
+                                                </td>
+                                                <td>
+                                                    <div class="inline-flex rounded items-center flex-nowrap order-qnt gap-2 p-1 bg-light"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-minus">
+                                                            <i class="ri-subtract-line !text-textmuted"></i> 
+                                                        </a> 
+                                                        <input type="text" class="form-control form-control-cart border-0 text-center w-full shadow-none" aria-label="quantity" id="product-qty1" value="1"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-plus">
+                                                            <i class="ri-add-line !text-textmuted"></i> 
+                                                        </a> 
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="font-medium">$89.99</div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 leading-none">
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-trash me-1"></i>Delete</a></div>
+                                                        <div class="vr"></div>
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-heart me-1"></i>Save For Later</a></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="flex items-center gap-3">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-xxl">
+                                                                <img src="../assets/images/ecommerce/jpg/4.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block text-textmuted mb-1">Nike</span>
+                                                            <h6 class="font-semibold">Nike Air Max 2025 Sneakers</h6>
+                                                            <div class="flex items-center gap-2 text-[13px]">
+                                                                <div>Color : <span class="font-medium text-textmuted">Teal</span></div>
+                                                                <div class="vr"></div>
+                                                                <div class="">Size : <span class="font-medium text-textmuted">10 US</span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <span class="badge bg-success-transparent text-[13px]">In Stock</span>
+                                                </td>
+                                                <td>
+                                                    <div class="font-medium">$129.99</div>
+                                                </td>
+                                                <td>
+                                                    <div class="inline-flex rounded items-center flex-nowrap order-qnt gap-2 p-1 bg-light"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-minus">
+                                                            <i class="ri-subtract-line !text-textmuted"></i> 
+                                                        </a> 
+                                                        <input type="text" class="form-control form-control-cart border-0 text-center w-full shadow-none" aria-label="quantity" id="product-qty1" value="1"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-plus">
+                                                            <i class="ri-add-line !text-textmuted"></i> 
+                                                        </a> 
+                                                    </div>
+                                                </td>
+                                                <td>
+                                                    <div class="font-medium">$129.99</div>
+                                                </td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 leading-none">
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-trash me-1"></i>Delete</a></div>
+                                                        <div class="vr"></div>
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-heart me-1"></i>Save For Later</a></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="border-b-0">
+                                                    <div class="flex items-center gap-3">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-xxl">
+                                                                <img src="../assets/images/ecommerce/jpg/5.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            <span class="block text-textmuted mb-1">Under Armour</span>
+                                                            <h6 class="font-semibold">Under Armour HOVR Phantom</h6>
+                                                            <div class="flex items-center gap-2 text-[13px]">
+                                                                <div>Color : <span class="font-medium text-textmuted">Neon Green</span></div>
+                                                                <div class="vr"></div>
+                                                                <div class="">Size : <span class="font-medium text-textmuted">10 US</span></div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td class="border-b-0">
+                                                    <span class="badge bg-success-transparent text-[13px]">In Stock</span>
+                                                </td>
+                                                <td class="border-b-0">
+                                                    <div class="font-medium">$139.99</div>
+                                                </td>
+                                                <td class="border-b-0">
+                                                    <div class="inline-flex rounded items-center flex-nowrap order-qnt gap-2 p-1 bg-light"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-minus">
+                                                            <i class="ri-subtract-line !text-textmuted"></i> 
+                                                        </a> 
+                                                        <input type="text" class="form-control form-control-cart border-0 text-center w-full shadow-none" aria-label="quantity" id="product-qty1" value="2"> 
+                                                        <a href="javascript:void(0);" class="badge bg-white p-2 border border-defaultborder text-textmuted text-[13px] product-quantity-plus">
+                                                            <i class="ri-add-line !text-textmuted"></i> 
+                                                        </a> 
+                                                    </div>
+                                                </td>
+                                                <td class="border-b-0">
+                                                    <div class="font-medium">$279.99</div>
+                                                </td>
+                                                <td class="border-b-0">
+                                                    <div class="flex items-center gap-2 leading-none">
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-trash me-1"></i>Delete</a></div>
+                                                        <div class="vr"></div>
+                                                        <div><a href="javascript:void(0);" class="text-textmuted inline-flex items-center justify-center"><i class="ti ti-heart me-1"></i>Save For Later</a></div>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="xl:col-span-3 col-span-12">
+                        <div class="box">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Order Summary
+                                </div>
+                                <div class="text-end">
+                                    <span class="text-textmuted text-[13px]">Estimated Delivery</span>
+                                    <span class="block font-medium">13,Apr 2025</span>
+                                </div>
+                            </div>
+                            <div class="box-header">
+                                <span class="block text-[14px] font-medium mb-1">Have a coupon?</span>
+                                <div class="input-group mb-1"> 
+                                    <input type="text" class="form-control form-control-sm !border-e-0" placeholder="Coupon Code" aria-label="coupon-code" aria-describedby="coupons"> 
+                                    <button class="ti-btn ti-btn-primary input-group-text" id="coupons">Apply</button> 
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <ul class="list-unstyled cart-order-summary-list">
+                                    <li>
+                                        <div class="flex items-center justify-between">
+                                            <div>Sub Total</div>
+                                            <div class="font-medium">$929.79</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between">
+                                            <div>Discount (10%)</div>
+                                            <div class="font-medium">- $92.97</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between">
+                                            <div>Tax</div>
+                                            <div class="font-medium">$0.00</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between">
+                                            <div>Shipping</div>
+                                            <div class="font-medium text-success">Free</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between">
+                                            <div>Total</div>
+                                            <div class="font-medium">$837.79</div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="box-footer grid">
+                                <a href="checkout.html" class="ti-btn ti-btn-primary inline-flex items-center justify-center">Proceed to checkout<i class="ti ti-arrow-narrow-right ms-1"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

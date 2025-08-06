@@ -1,0 +1,391 @@
+@use "variables";
+.main-chart-wrapper {
+  @apply relative overflow-hidden;
+
+  .chat-info,
+  .main-chat-area,
+  .chat-user-details {
+    @apply bg-customwhite rounded-defaultradius h-[calc(100vh_-_12.7rem)];
+  }
+
+  .chat-users-tab,
+  .chat-groups-tab,
+  .chat-contacts-tab {
+    @apply max-h-[calc(100vh_-_24rem)];
+  }
+  @media (min-width: 320px) and (max-width: 360px) {
+    .chat-content {
+      @apply max-h-[calc(100vh_-_24.75rem)];
+    }
+  }
+  .chat-content {
+    @apply max-h-[calc(100vh_-_22.5rem)];
+
+    .simplebar-content-wrapper .simplebar-content {
+      @apply mt-auto;
+    }
+
+    ul li {
+      @apply mb-4;
+
+      &:last-child {
+        @apply mb-0;
+      }
+    }
+  }
+
+  .responsive-chat-close,
+  button.responsive-userinfo-open {
+    @apply hidden;
+  }
+
+  .chat-info {
+   @apply relative;
+
+    .tab-style-6 {
+      @apply p-4 rounded-none;
+    }
+
+    .tab-pane {
+      @apply p-0;
+    }
+
+    .chat-groups-tab {
+      li {
+        @apply py-[0.625rem] px-[1.25rem];
+      }
+
+      .group-indivudial {
+        @apply text-defaulttextcolor font-medium;
+      }
+    }
+
+    .chat-contacts-tab {
+      >li {
+        @apply py-[0.625rem] px-[1.25rem];
+      }
+
+      .incoming-call-success,
+      .outgoing-call-success {
+        i {
+          font-size: 0.875rem;
+          @apply text-success;
+        }
+      }
+
+      .incoming-call-failed,
+      .outgoing-call-failed {
+        i {
+          font-size: 0.875rem;
+          @apply text-danger;
+        }
+      }
+    }
+
+    .chat-users-tab,
+    .chat-groups-tab {
+      li {
+        @apply py-[0.625rem] px-[1.25rem] border-s-[2px] border-transparent;
+        .chat-msg {
+          @apply text-textmuted max-w-[15.25rem] inline-block;
+        }
+
+        .chat-msg-typing {
+          .chat-msg {
+            @apply text-success;
+          }
+
+          .chat-read-icon {
+            @apply hidden;
+          }
+        }
+
+        .chat-read-icon {
+          @apply leading-[1];
+
+          i {
+            @apply text-success text-[1rem];
+          }
+        }
+        &.active {
+          @apply text-defaulttextcolor border-s-[2px] border-primary bg-primary/5;
+        }
+        &.chat-msg-unread {
+          &.active {
+            @apply bg-primary/5;
+          }
+
+          .chat-msg {
+            @apply text-defaulttextcolor;
+          }
+
+          .chat-read-icon {
+            i {
+              @apply text-textmuted;
+            }
+          }
+        }
+
+        &.chat-inactive {
+          .chat-read-icon {
+            @apply hidden;
+          }
+        }
+      }
+    }
+  }
+
+  .main-chat-area {
+    position: relative;
+    .main-chat-head {
+      @apply py-[0.58rem] px-[0.75rem];
+    }
+    .chatnameperson,.chatting-user-info {
+      @apply font-semibold;
+    }
+    .chat-content {
+      @apply relative z-[1] p-10;
+      .chat-content-background {
+        @apply absolute w-full h-full start-0 top-0 -z-[1] opacity-[0.03]; /* opacity-0.03 */
+        img {
+          @apply w-full h-full object-cover;
+        }
+      }
+
+      .chatting-user-info {
+        @apply text-defaulttextcolor text-[0.813rem];
+
+        .msg-sent-time {
+          @apply text-textmuted text-[0.75rem] font-medium;
+
+          .chat-read-mark {
+            i {
+              @apply text-success me-[0.3rem];
+            }
+          }
+        }
+      }
+
+      .main-chat-msg div {
+        width: fit-content;
+        @apply mt-[0.4rem] p-4;
+
+        p {
+          @apply text-[0.85rem];
+        }
+
+        .chat-media-image {
+          @apply rounded-defaultradius w-[6.25rem] h-[6.25rem];
+        }
+      }
+
+      .chat-item-start {
+        .main-chat-msg div {
+          @apply text-defaulttextcolor bg-primary/10 rounded-ss-none rounded-se-[20px] rounded-ee-[20px] rounded-es-none font-medium relative;
+          &:first-child {
+            @apply rounded-ss-[20px] rounded-se-[20px] rounded-ee-[20px] rounded-es-none;
+          }
+          &:last-child {
+            @apply rounded-ss-none rounded-se-[20px] rounded-ee-[20px] rounded-es-[20px];
+          }
+          &:before {
+            @apply bg-customwhite content-[""] absolute w-full h-full start-0 top-0 end-0 bottom-0 -z-[1];
+          }
+        }
+        
+        .msg-sent-time {
+          @apply ms-1;
+        }
+      }
+      
+      .chat-item-end {
+        @apply justify-end text-end;
+        
+        .main-chat-msg div {
+          @apply bg-primary text-white rounded-ss-[20px] rounded-se-none rounded-ee-none rounded-es-[20px] font-medium;
+          &:first-child {
+            @apply rounded-ss-[20px] rounded-se-[20px] rounded-ee-none rounded-es-[20px];
+          }
+          &:last-child {
+            @apply rounded-ss-[20px] rounded-se-none rounded-ee-[20px] rounded-es-[20px];
+          }
+        }
+
+        .msg-sent-time {
+          @apply ms-1;
+        }
+      }
+
+      .chat-item-start,
+      .chat-item-end {
+        @apply flex;
+
+        .chat-list-inner {
+          @apply flex max-w-[75%] align-top;
+        }
+      }
+    }
+
+    .chat-footer {
+      @apply w-full shadow-[0_0.25rem_1rem_rgba(0,0,0,0.01)]
+    }
+
+    .chat-footer {
+      @apply border-t border-defaultborder bg-customwhite flex-shrink-0 flex items-center h-[4.75rem] py-0 px-6 absolute start-auto end-auto bottom-0 z-[1];
+    }
+
+    .chat-day-label {
+      @apply text-textmuted text-center mb-8 opacity-[1] relative;
+
+      span {
+        @apply bg-light border border-dashed border-defaultborder text-defaulttextcolor py-[0.188rem] px-[0.5rem] text-[0.7rem] rounded-[0.3rem];
+      }
+    }
+  }
+
+  @media (min-width: 992px) {
+    .chat-info {
+      @apply min-w-[25rem] max-w-[25rem];
+    }
+  }
+
+  .main-chat-area {
+    @apply w-full max-w-full overflow-hidden;
+  }
+
+  @media (max-width: 1275.98px) and (min-width: 992px) {
+    .chat-info {
+      @apply min-w-[25rem] max-w-[25rem];
+    }
+
+    .main-chat-area {
+      @apply w-full max-w-full overflow-hidden;
+    }
+  }
+
+  @media (max-width: 991.98px) {
+    .chat-info {
+      @apply w-full;
+    }
+
+    .main-chat-area {
+      @apply hidden min-w-full max-w-full;
+    }
+
+    .responsive-chat-close {
+      @apply block;
+    }
+  }
+}
+
+.chat-user-details {
+  @apply p-4;
+
+  .shared-files {
+    li {
+      @apply mb-4;
+
+      &:last-child {
+        @apply mb-0;
+      }
+    }
+
+    .shared-file-icon i {
+      @apply w-4 h-4 rounded-[0.3rem] flex items-center p-[1.125rem] justify-center text-[11.125rem]; /* loading-1  line-height: 1rem*/
+    }
+  }
+
+  .chat-media {
+    img {
+      @apply rounded-defaultradius w-full mb-[1.25rem];
+    }
+  }
+}
+
+@media (max-width:1400px) {
+  .chat-user-details {
+
+    &.open {
+      @apply block border-s border-defaultborder shadow-boxshadow end-0 top-2;
+    }
+  }
+
+  button.responsive-userinfo-open {
+    @apply block;
+  }
+}
+
+@media (max-width:991.98px) {
+  .main-chart-wrapper {
+    &.responsive-chat-open {
+      .chat-info {
+        @apply hidden;
+      }
+
+      .main-chat-area {
+        @apply block;
+      }
+    }
+  }
+}
+
+@media (max-width: 767.98px) {
+  .main-chart-wrapper .main-chat-area .chat-content .main-chat-msg div .chat-media-image {
+    @apply w-10 h-10;
+  }
+}
+
+@media (max-width: 354px) {
+
+  .main-chart-wrapper .chat-contacts-tab,
+  .main-chart-wrapper .chat-groups-tab,
+  .main-chart-wrapper .chat-users-tab {
+    @apply max-h-[calc(100vh_-_25.4rem)];
+  }
+}
+.chat-contacts-tab li {
+  @apply border-b-defaultborder border-b border-solid;
+  &:last-child {
+    @apply border-b-0;
+  }
+}
+[data-page-style="modern"] {
+  .main-chat-area {
+    .rightIcons .btn-outline-light {
+      @apply border-defaultborder;
+    }
+  }
+}
+
+[dir="rtl"] {
+  .chat-footer .btn-send {
+    @apply rotate-180;
+  }
+}
+
+[data-theme-mode="dark"] {
+  .main-chat-area {
+    .chat-content {
+      &:before {
+        filter: invert(1);
+      }
+    }
+  }
+}
+
+@media (max-width: 456px) {
+  .main-chart-wrapper .chat-users-tab, .main-chart-wrapper .chat-groups-tab, .main-chart-wrapper .chat-contacts-tab {
+   @apply max-h-[calc(100vh_-_27.5rem)];
+  }
+}
+@media (max-width: 360px) {
+  .main-chart-wrapper .chat-users-tab, .main-chart-wrapper .chat-groups-tab, .main-chart-wrapper .chat-contacts-tab {
+    @apply max-h-[calc(100vh_-_20.5rem)];
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1282px) {
+  .total-mails .mail-messages {
+    @apply max-h-[calc(100vh_-_21.4rem)];
+  }
+}

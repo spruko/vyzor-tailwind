@@ -1,0 +1,1183 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] !mb-0">CRM</h1>
+                        <ol class="breadcrumb !mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Dashboards</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">CRM</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start:: row-1 -->
+                <div class="grid sm:grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-5 col-span-12">
+                        <div class="grid grid-cols-12 gap-x-6">
+                            <div class="lg:col-span-6 col-span-12">
+                                <div class="box">
+                                    <div class="box-body">
+                                        <div class="flex items-center gap-3 flex-wrap">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md bg-primary avatar-rounded">
+                                                    <i class="ti ti-users  text-[20px]"></i>
+                                                </span> 
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span>
+                                                    Total Customers
+                                                </span>
+                                                <h5 class="block font-semibold !mb-0">32,152</h5>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="font-semibold text-success"><i class="ti ti-arrow-narrow-up me-1"></i>4.21%</div>
+                                                <div class="!text-textmuted text-[12px]">This Year</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="lg:col-span-6 col-span-12">
+                                <div class="box">
+                                    <div class="box-body">
+                                        <div class="flex items-center gap-3 flex-wrap">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md bg-secondary avatar-rounded">
+                                                    <i class="ti ti-briefcase  text-[20px]"></i>
+                                                </span> 
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span>
+                                                    Total Deals
+                                                </span>
+                                                <h5 class="block font-semibold !mb-0">5,543</h5>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="font-semibold text-success"><i class="ti ti-arrow-narrow-up me-1"></i>2.35%</div>
+                                                <div class="!text-textmuted text-[12px]">This Year</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="lg:col-span-6 col-span-12">
+                                <div class="box">
+                                    <div class="box-body">
+                                        <div class="flex items-center gap-3 flex-wrap">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md bg-success avatar-rounded">
+                                                    <i class="ti ti-wave-square  text-[20px]"></i>
+                                                </span> 
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span>
+                                                    Conversion Ratio
+                                                </span>
+                                                <h5 class="block font-semibold !mb-0">12.34%</h5>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="font-semibold text-danger"><i class="ti ti-arrow-narrow-down me-1"></i>4.75%</div>
+                                                <div class="!text-textmuted text-[12px]">This Year</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="lg:col-span-6 col-span-12">
+                                <div class="box">
+                                    <div class="box-body">
+                                        <div class="flex items-center gap-3 flex-wrap">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-md bg-warning avatar-rounded">
+                                                    <i class="ti ti-wallet  text-[20px]"></i>
+                                                </span> 
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span>
+                                                    Total Revenue
+                                                </span>
+                                                <h5 class="block font-semibold !mb-0">$53,276</h5>
+                                            </div>
+                                            <div class="text-end">
+                                                <div class="font-semibold text-success"><i class="ti ti-arrow-narrow-up me-1"></i>0.59%</div>
+                                                <div class="!text-textmuted text-[12px]">This Year</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-12 col-span-12">
+                                <div class="box">
+                                    <div class="box-header">
+                                        <div class="box-title">
+                                            Revenue Analytics
+                                        </div>
+                                    </div>
+                                    <div class="box-body !pb-0">
+                                        <div id="crm-revenue-analytics"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-4 col-span-12">
+                        <div class="grid grid-cols-12 gap-x-6">
+                            <div class="xl:col-span-12 col-span-12">
+                                <div class="box overflow-hidden">
+                                   <div class="box-header justify-between">
+                                        <div class="box-title">
+                                            Tasks List
+                                        </div>
+                                        <nav class="flex space-x-2 rtl:space-x-reverse !sm:flex-nowrap" aria-label="Tabs" role="tablist">
+                                            <button type="button" class="hs-tab-active:bg-primary/10 justify-center hs-tab-active:text-primary p-[0.5rem] inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#today">
+                                                Today
+                                            </button>
+                                            <button type="button" class="hs-tab-active:bg-primary/10 justify-center hs-tab-active:text-primary p-[0.5rem] inline-flex items-center gap-2 bg-transparent text-sm font-medium text-center text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white active w-full" data-hs-tab="#Upcoming">
+                                                Upcoming
+                                            </button>
+                                        </nav>
+                                    </div>
+                                    <div class="box-body todo-tab"> 
+                                        <div class="">
+                                            <div id="today" class="hidden border-0" role="tabpanel">
+                                                <ul class="list-unstyled task-list-tab">
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input" checked>
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Follow up with Acme Corp</a>
+                                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                                        <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > in-progress </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 101</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>John Doe</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-danger-transparent">High</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">11:00 AM</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Time</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input">
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Send proposal to Beta Industries</a>
+                                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                                <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > in-progress </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 102</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Sarah Lee</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-warning-transparent">Medium</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">2:00 PM</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Time</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input" checked>
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Call Gamma LLC for contract renewal</a>
+                                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                                <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > in-progress </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 103</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Mark Smith</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-danger-transparent">High</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">10:30 AM</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Time</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input">
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Schedule meeting with Delta Ltd.</a>
+                                                                    <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0" data-bs-toggle="tooltip" title="In Progress" data-bs-original-title="In Progress">
+                                                                        <i class="ti ti-info-circle text-[11px]"></i>
+                                                                    </span>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 104</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Emma Johnson</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-success-transparent">Low</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">4:00 PM</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Time</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input">
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]"> Review Epsilon Inc. payment terms</a>
+                                                                    <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0" data-bs-toggle="tooltip" title="In Progress" data-bs-original-title="In Progress">
+                                                                        <i class="ti ti-info-circle text-[11px]"></i>
+                                                                    </span>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 105</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Chris Brown</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-danger-transparent">High</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">5:30 PM</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Time</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input" checked>
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Update lead status in CRM</a>
+                                                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                                                        <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > in-progress </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 106</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Anna Wilson</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-warning-transparent">Medium</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">1:00 PM</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Time</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                            <div id="Upcoming" class="border-0" role="tabpanel">
+                                                <ul class="list-unstyled task-list-tab">
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input" checked>
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Prepare pitch for new client</a>
+                                                                    
+                                                                   <div class="hs-tooltip ti-main-tooltip"> 
+                                                                        <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Not Started </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 107</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>John Doe</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-danger-transparent">High</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">2025-02-16</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Date</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input">
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Team meeting for Q1 strategy</a>
+                                                                   <div class="hs-tooltip ti-main-tooltip"> 
+                                                                        <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Not Started </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 108</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Sarah Lee</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-warning-transparent">Medium</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">2025-02-18</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Date</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input" checked>
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Update CRM data for leads</a>
+                                                                   <div class="hs-tooltip ti-main-tooltip"> 
+                                                                        <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Not Started </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 109</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Mark Smith</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-success-transparent">Low</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">2025-02-20</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Date</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input">
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Conduct market research</a>
+                                                                   <div class="hs-tooltip ti-main-tooltip"> 
+                                                                        <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Not Started </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 110</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Emma Johnson</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-warning-transparent">Medium</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">2025-02-22</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Date</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input">
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Review contract terms for new partnership</a>
+                                                                   <div class="hs-tooltip ti-main-tooltip"> 
+                                                                        <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Not Started </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 111</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Chris Brown</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-danger-transparent">High</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">2025-02-25</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Date</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                    <li>
+                                                        <div class="flex items-start gap-2 flex-wrap">
+                                                            <div class="mb-3 form-check">
+                                                                <input type="checkbox" class="form-check-input" checked>
+                                                            </div>
+                                                            <div class="flex-grow-1">
+                                                                <div class="flex items-center gap-2 mb-1">
+                                                                    <a href="javascript:void(0);" class="max-w-[200px] overflow-ellipsis line-clamp-[1]">Follow up with investors</a>
+                                                                   <div class="hs-tooltip ti-main-tooltip"> 
+                                                                        <span class="avatar avatar-xs avatar-rounded bg-light border border-defaultborder !text-textmuted font-semibold flex-shrink-0 hs-tooltip-toggle ti-btn ti-btn-light ti-btn-icon ti-btn-sm mt-0"> 
+                                                                            <i class="ti ti-info-circle text-[11px]"></i>
+                                                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Not Started </span> 
+                                                                        </span> 
+                                                                    </div>
+                                                                </div>
+                                                                <div class="flex items-center gap-2 leading-none">
+                                                                    <a href="javascript:void(0);" class="text-[12px]">#SPK - 111</a>
+                                                                    <div class="vr"></div>
+                                                                    <span class="!text-textmuted !mb-0 text-[12px]"><i class="ti ti-user me-1 font-medium"></i>Anna Wilson</span>
+                                                                    <div class="vr"></div>
+                                                                    <span class="badge bg-danger-transparent">High</span>
+                                                                </div>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="block font-medium">2025-02-28</span>
+                                                                <span class="block text-[12px] !text-textmuted">Due Date</span>
+                                                            </div>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-12 col-span-12">
+                                <div class="box">
+                                    <div class="box-body">
+                                        <div class="flex items-center justify-between flex-wrap">
+                                            <div class="lead-title total relative ps-6 before:absolute before:start-0 before:top-2 before:rounded-[2px] before:!w-[12px] before:!h-[6px] before:bg-primary">Total Leads</div>
+                                            <div class="lead-title target relative ps-6 before:absolute before:start-0 before:top-2 before:rounded-[2px] before:!w-[12px] before:!h-[6px] before:bg-success">Leads Target</div>
+                                        </div>
+                                        <div class="progress-stacked progress-animate progress-sm my-3 flex"> 
+                                            <div class="progress-bar bg-primary" role="progressbar" style="width: 68%" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100"></div> 
+                                            <div class="progress-bar bg-success" role="progressbar" style="width: 32%" aria-valuenow="32" aria-valuemin="0" aria-valuemax="100"></div> 
+                                        </div>
+                                        <div class="flex items-center gap-3 justify-between flex-wrap">
+                                            <div><span class="text-success font-medium me-2"><i class="ti ti-arrow-up me-1"></i>3.25%</span> Compared to last week</div>
+                                            <div><a href="javascript:void(0);" class="link-primary text-decoration-underline">Leads Report <i class="ti ti-arrow-narrow-right"></i></a></div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-3 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Leads By Source
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="leads-source"></div>                                
+                            </div>
+                            <div class="box-footer !p-0">
+                                <ul class="ti-list-group ti-list-group-flush leads-source-list">
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center justify-between">
+                                            <div class="font-semibold">Organic Search</div>
+                                            <div class="leading-none text-end">
+                                                <span class="block font-semibold !mb-0"><span class="text-success inline-flex items-center font-medium me-2 text-[12px]"><i class="ti ti-arrow-up me-1"></i>0.64%</span>1,754</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center justify-between">
+                                            <div class="font-semibold">Paid Search</div>
+                                            <div class="leading-none text-end">
+                                                <span class="block font-semibold !mb-0"><span class="text-danger inline-flex items-center font-medium me-2 text-[12px]"><i class="ti ti-arrow-down me-1"></i>2.75%</span>1,234</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center justify-between">
+                                            <div class="font-semibold">Direct Traffic</div>
+                                            <div class="leading-none text-end">
+                                                <span class="block font-semibold !mb-0"><span class="text-success inline-flex items-center font-medium me-2 text-[12px]"><i class="ti ti-arrow-up me-1"></i>1.54%</span>878</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center justify-between">
+                                            <div class="font-semibold">Social Media</div>
+                                            <div class="leading-none text-end">
+                                                <span class="block font-semibold !mb-0"><span class="text-success inline-flex items-center font-medium me-2 text-[12px]"><i class="ti ti-arrow-up me-1"></i>1.54%</span>270</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center justify-between">
+                                            <div class="font-semibold">Referrals</div>
+                                            <div class="leading-none text-end">
+                                                <span class="block font-semibold !mb-0"><span class="text-success inline-flex items-center font-medium me-2 text-[12px]"><i class="ti ti-arrow-up me-1"></i>1.54%</span>878</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="flex items-center justify-between">
+                                            <div class="font-semibold">Others</div>
+                                            <div class="leading-none text-end">
+                                                <span class="block font-semibold !mb-0"><span class="text-success inline-flex items-center font-medium me-2 text-[12px]"><i class="ti ti-arrow-up me-1"></i>1.54%</span>270</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-1 -->
+
+                <!-- Start:: row-2 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-3 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Top Deals
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <ul class="list-unstyled crm-top-deals">
+                                    <li>
+                                        <div class="flex items-top flex-wrap">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-sm avatar-rounded">
+                                                    <img src="../assets/images/faces/10.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <p class="font-semibold !mb-0">John Doe</p>
+                                                <span class="!text-textmuted text-[12px]">jhondoe@example.com</span>
+                                            </div>
+                                            <div class="font-semibold text-[15px]">$2,893</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-top flex-wrap">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-sm avatar-rounded font-semibold">
+                                                    <img src="../assets/images/faces/1.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <p class="font-semibold !mb-0">Sarah Lee</p>
+                                                <span class="!text-textmuted text-[12px]">sarah.lee@gmail.com</span>
+                                            </div>
+                                            <div class="font-semibold text-[15px]">$4,289</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-top flex-wrap">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-sm avatar-rounded">
+                                                    <img src="../assets/images/faces/12.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <p class="font-semibold !mb-0">Mark Smith</p>
+                                                <span class="!text-textmuted text-[12px]">mark.smith23@gmail.com</span>
+                                            </div>
+                                            <div class="font-semibold text-[15px]">$6,347</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-top flex-wrap">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-sm avatar-rounded font-semibold">
+                                                    <img src="../assets/images/faces/6.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <p class="font-semibold !mb-0">Emma Johnson</p>
+                                                <span class="!text-textmuted text-[12px]">emmajhonson@gmail.com</span>
+                                            </div>
+                                            <div class="font-semibold text-[15px]">$3,894</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-top flex-wrap">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-sm avatar-rounded bg-primary-transparent font-semibold">
+                                                    CB
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <p class="font-semibold !mb-0">Chris Brown</p>
+                                                <span class="!text-textmuted text-[12px]">chrisbrown214@gmail.com</span>
+                                            </div>
+                                            <div class="font-semibold text-[15px]">$2,679</div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-top flex-wrap">
+                                            <div class="me-2">
+                                                <span class="avatar avatar-sm avatar-rounded bg-primary-transparent font-semibold">
+                                                   <img src="../assets/images/faces/3.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <p class="font-semibold !mb-0">Anna Wilson</p>
+                                                <span class="!text-textmuted text-[12px]">annawilson238@gmail.com</span>
+                                            </div>
+                                            <div class="font-semibold text-[15px]">$2,679</div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-3 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Deals Statistics
+                                </div>
+                            </div>
+                            <div class="box-body !py-0">
+                                <div id="deals-statistics"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-6 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Leads Overview
+                                </div>
+                            </div>
+                            <div class="box-body !p-0">
+                                <div class="table-responsive">
+                                    <table class="table text-nowrap ti-custom-table ti-custom-table-head">
+                                        <thead>
+                                            <tr>
+                                                <th scope="col">Lead Name</th>
+                                                <th scope="col">Company</th>
+                                                <th scope="col">Status</th>
+                                                <th scope="col">Source</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>John Carter</div>
+                                                    </div>
+                                                </td>
+                                                <td>Acme Corp</td>
+                                                <td>
+                                                    <span class="badge bg-primary">New</span>
+                                                </td>
+                                                <td>
+                                                    Website Form
+                                                </td>
+                                                <!-- <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Sarah Lee</div>
+                                                    </div>
+                                                </td> -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Lisa Brown</div>
+                                                    </div>
+                                                </td>
+                                                <td>Beta Ltd</td>
+                                                <td>
+                                                    <span class="badge bg-info">Contacted</span>
+                                                </td>
+                                                <td>
+                                                    Referral
+                                                </td>
+                                                <!-- <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Mark Smith</div>
+                                                    </div>
+                                                </td> -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Michael Green</div>
+                                                    </div>
+                                                </td>
+                                                <td>Gamma LLC</td>
+                                                <td>
+                                                    <span class="badge bg-warning">Proposal Sent</span>
+                                                </td>
+                                                <td>
+                                                    LinkedIn
+                                                </td>
+                                                <!-- <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Emma Johnson</div>
+                                                    </div>
+                                                </td> -->
+                                            </tr>
+                                            <tr>
+                                                <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Sophia Wilson</div>
+                                                    </div>
+                                                </td>
+                                                <td>Delta Enterprises</td>
+                                                <td>
+                                                    <span class="badge bg-secondary">Negotiation</span>
+                                                </td>
+                                                <td>
+                                                    Cold Call
+                                                </td>
+                                                <!-- <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>Chris Brown</div>
+                                                    </div>
+                                                </td> -->
+                                            </tr>
+                                            <tr>
+                                                <td class="border-b-0">
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/11.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>David Miller</div>
+                                                    </div>
+                                                </td>
+                                                <td class="border-b-0">Epsilon Inc.</td>
+                                                <td class="border-b-0">
+                                                    <span class="badge bg-success">Won</span>
+                                                </td>
+                                                <td class="border-b-0">
+                                                    Email Campaign
+                                                </td>
+                                                <!-- <td>
+                                                    <div class="flex items-center gap-2">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/faces/1.jpg" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>John Doe</div>
+                                                    </div>
+                                                </td> -->
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-2 -->
+
+                <!-- Start:: row-3 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Top Deals
+                                </div>
+                            </div>
+                            <div class="box-body !p-0">
+                                <div class="table-responsive">
+                                    <table class="table text-nowrap ti-custom-table ti-custom-table-head">
+                                        <thead>
+                                            <tr>
+                                                <th>
+                                                    Deal ID
+                                                </th>
+                                                <th>
+                                                    Deal Name
+                                                </th>
+                                                <th>
+                                                    Client Name
+                                                </th>
+                                                <th>Deal Amount</th>
+                                                <th>
+                                                    Status
+                                                </th>
+                                                <th>
+                                                    Closing Date
+                                                </th>
+                                                <th>
+                                                    Sales Rep
+                                                </th>
+                                                <th>
+                                                    Priority
+                                                </th>
+                                                <th>
+                                                    Actions
+                                                </th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><a href="javascript:void(0);">#SPK-1001</a></td>
+                                                <td>Enterprise Package</td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 relative">
+                                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/1.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Acme Corp
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>$50,000</td>
+                                                <td><span class="badge bg-primary-transparent">In Progress</span></td>
+                                                <td>2025-02-25</td>
+                                                <td>John Doe</td>
+                                                <td>High</td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm">
+                                                            <i class="ti ti-edit"></i>
+                                                        </button>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm">
+                                                            <i class="ti ti-trash"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td><a href="javascript:void(0);">#SPK-1002</a></td>
+                                                <td>Annual Contract</td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 relative">
+                                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/2.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Beta Ltd
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>$75,000</td>
+                                                <td><span class="badge bg-success-transparent">Closed Won</span></td>
+                                                <td>2025-02-15</td>
+                                                <td>Sarah Lee</td>
+                                                <td>High</td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm">
+                                                            <i class="ti ti-edit"></i>
+                                                        </button>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm">
+                                                            <i class="ti ti-trash"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td><a href="javascript:void(0);">#SPK-1003</a></td>
+                                                <td>Software Upgrade</td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 relative">
+                                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/3.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Gamma LLC
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>$30,000</td>
+                                                <td><span class="badge bg-danger-transparent">Closed Lost</span></td>
+                                                <td>2025-01-30</td>
+                                                <td>Mark Smith</td>
+                                                <td>Medium</td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm">
+                                                            <i class="ti ti-edit"></i>
+                                                        </button>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm">
+                                                            <i class="ti ti-trash"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td><a href="javascript:void(0);">#SPK-1004</a></td>
+                                                <td>Premium Services</td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 relative">
+                                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/4.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Delta Ltd
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>$60,000</td>
+                                                <td><span class="badge bg-primary-transparent">In Progress</span></td>
+                                                <td>2025-03-05</td>
+                                                <td>Emma Johnson</td>
+                                                <td>High</td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm">
+                                                            <i class="ti ti-edit"></i>
+                                                        </button>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm">
+                                                            <i class="ti ti-trash"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td><a href="javascript:void(0);">#SPK-1005</a></td>
+                                                <td>Subscription Plan</td>
+                                                <td>
+                                                    <div class="flex items-center gap-2 relative">
+                                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/5.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Epsilon Inc
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>$40,000</td>
+                                                <td><span class="badge bg-success-transparent">Closed Won</span></td>
+                                                <td>2025-02-10</td>
+                                                <td>Chris Brown</td>
+                                                <td>Medium</td>
+                                                <td>
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm">
+                                                            <i class="ti ti-edit"></i>
+                                                        </button>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm">
+                                                            <i class="ti ti-trash"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="border-b-0"><a href="javascript:void(0);">#SPK-1006</a></td>
+                                                <td class="border-b-0">Custom Integration</td>
+                                                <td class="border-b-0">
+                                                    <div class="flex items-center gap-2 relative">
+                                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/6.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Zeta Solutions
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td class="border-b-0">$55,000</td>
+                                                <td class="border-b-0"><span class="badge bg-warning-transparent">Proposal Sent</span></td>
+                                                <td class="border-b-0">2025-02-20</td>
+                                                <td class="border-b-0">Anna Wilson</td>
+                                                <td class="border-b-0">High</td>
+                                                <td class="border-b-0">
+                                                    <div class="ti-btn-list">
+                                                        <button class="ti-btn ti-btn-icon ti-btn-primary-light ti-btn-sm">
+                                                            <i class="ti ti-edit"></i>
+                                                        </button>
+                                                        <button class="ti-btn ti-btn-icon ti-btn-danger-light ti-btn-sm">
+                                                            <i class="ti ti-trash"></i>
+                                                        </button>
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div class="box-footer">
+                                    <div class="flex items-center flex-wrap"> 
+                                        <div> Showing 6 Entries <i class="bi bi-arrow-right ms-2 font-semibold"></i> </div> 
+                                        <div class="ms-auto"> 
+                                            <nav aria-label="Page navigation" class="pagination-style-2">
+                                                <ul class="ti-pagination !mb-0 flex-wrap">
+                                                    <li class="page-item disabled">
+                                                        <a class="page-link" href="javascript:void(0);">
+                                                            Prev
+                                                        </a>
+                                                    </li>
+                                                    <li class="page-item"><a class="page-link" href="javascript:void(0);">1</a></li>
+                                                    <li class="page-item active"><a class="page-link" href="javascript:void(0);">2</a></li>
+                                                    <li class="page-item">
+                                                        <a class="page-link" href="javascript:void(0);">
+                                                            <i class="bi bi-three-dots"></i>
+                                                        </a>
+                                                    </li>
+                                                    <li class="page-item"><a class="page-link" href="javascript:void(0);">17</a></li>
+                                                    <li class="page-item">
+                                                        <a class="page-link text-primary" href="javascript:void(0);">
+                                                            next
+                                                        </a>
+                                                    </li>
+                                                </ul>
+                                            </nav>
+                                        </div> 
+                                    </div> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-3 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    <!-- Apex Charts JS -->
+    <script src="../assets/libs/apexcharts/apexcharts.min.js"></script>
+
+    <!-- CRM Dashboard --> 
+    <script src="../assets/js/crm-dashboard.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+ 
+    <!-- @SPK@include("partials/custom_switcherjs.html") -->
+    
+</body>
+
+</html> 

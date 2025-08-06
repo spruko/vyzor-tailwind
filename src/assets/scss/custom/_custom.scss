@@ -1,0 +1,3265 @@
+@use "variables";
+
+
+/* Start::body */
+body {
+    @apply text-sm font-defaultfont font-normal bg-bodybg text-defaulttextcolor leading-[1.5] text-start overflow-x-clip min-h-screen relative flex flex-col justify-start;
+
+  ::-webkit-scrollbar {
+    @apply w-0 h-1 transition-all duration-[0.05s] ease-[ease] bg-light rounded-[10px];
+  }
+
+  :hover::-webkit-scrollbar-thumb {
+    @apply bg-inputborder;
+  }
+}
+/* End::body */
+
+a,
+button {
+  @apply outline-none;
+}
+
+/* Start::basic */
+.page {
+  @apply flex flex-col justify-center min-h-screen
+}
+
+@media (min-width: 992px) {
+  .app-content {
+    @apply min-h-[calc(100vh_-_8rem)] mb-0 mt-[5.25rem] ms-[16rem] transition-all duration-[0.05s] ease-[ease] ;
+  }
+}
+
+@media (min-width: 991.98px) {
+  .main-content {
+    @apply py-0 px-4;
+  }
+} 
+
+@media (max-width: 991.98px) {
+  .main-content {
+    @apply pt-[3.75rem];
+  }
+}
+/* End::basic */
+
+[data-toggled=close] .app-sidebar {
+  transform: translateX(-16rem);
+}
+/* Start:: Main Content */
+.app-content .main-body-container {
+  @apply bg-customwhite p-4 rounded-[1rem] border border-defaultborder pb-0 dark:bg-customblack;
+}
+
+/* End:: Main Content */
+
+/* Start::App Content */
+
+.bd-example>.dropdown-menu {
+  @apply block static;
+}
+
+/* Start::width */
+.min-w-fit-content {
+  @apply min-w-fit;
+}
+
+/* End::width */
+
+/* Start::Scrollspy */
+.scrollspy-example {
+  @apply h-[12.5rem] mt-2 overflow-auto;
+}
+
+.scrollspy-example-2 {
+  @apply h-[21.875rem] overflow-auto;
+}
+
+.scrollspy-example-3 {
+  @apply h-[13.75rem] overflow-auto;
+}
+
+.simple-list-example-scrollspy .active {
+  @apply bg-primary text-white;
+}
+
+.scrollspy-example-4 {
+  @apply h-[12.5rem] mt-2 overflow-auto;
+}
+
+/* End::Scrollspy */
+
+/* Start::Carousel */
+.carousel-inner {
+  @apply rounded-[0.35rem];
+}
+
+.carousel-caption {
+  @apply text-white;
+}
+
+/* End::Carousel */
+
+/* Start::navbar */
+.fixed-top {
+  @apply static -mt-4 -me-4 mb-0 -ms-4;
+}
+
+.fixed-bottom {
+  @apply static -mt-4 -me-4 mb-0 -ms-4;
+}
+
+.sticky-top {
+  @apply static -mt-4 -me-4 mb-0 -ms-4;
+}
+
+/*End::navbar*/
+
+/* Start::Helpers */
+.bd-example-ratios .ratio {
+  @apply inline-block w-40 text-textmuted bg-primary/1 border border-defaultborder rounded-defaultradius ;
+}
+
+@media (min-width: 768px) {
+  .bd-example-ratios-breakpoint .ratio-4x3 {
+    --bs-aspect-ratio: 50%;
+  }
+}
+
+.bd-example-ratios-breakpoint .ratio-4x3 {
+  @apply w-[15rem];
+}
+
+/* End::Helpers */
+
+/* Start::Layouts */
+.bd-example-row [class^="col"],
+.bd-example-cssgrid .grid>* {
+  @apply border border-defaultborder pt-3 pb-3 bg-light/75;
+}
+
+.bd-example-cssgrid .grid>* {
+  @apply rounded;
+}
+
+.bd-example-row-flex-cols .row {
+  // @apply bg-light-rgb), 0.5); ***
+  @apply min-h-40 bg-light/5; 
+}
+
+// .grid {
+//   display: grid;
+//   grid-template-rows: repeat(var(--bs-rows, 1), 1fr);
+//   grid-template-columns: repeat(var(--bs-columns, 12), 1fr);
+//   gap: var(--bs-gap, 1.5rem);
+
+//   .g-start-2 {
+//     grid-column-start: 2 !important;
+//   }
+
+//   .g-col-2 {
+//     grid-column: auto/span 2;
+//   }
+
+//   .g-start-3 {
+//     grid-column-start: 3;
+//   }
+
+//   .g-col-3 {
+//     grid-column: auto/span 3;
+//   }
+
+//   .g-col-4,
+//   .g-col-md-4 {
+//     grid-column: auto/span 4;
+//   }
+
+//   .g-col-6 {
+//     grid-column: auto/span 6;
+//   }
+
+//   .g-start-6 {
+//     grid-column-start: 6;
+//   }
+// }
+
+/* End::Layouts */
+
+.callout {
+  @apply bg-light border-s-[0.25rem] border-s-defaultborder p-5 mt-5 mb-5;
+}
+
+.callout-info {
+  // @apply bg-info-rgb), 0.075); ***
+  // border-color: rgba(var(--info-rgb), 0.5); 
+  @apply bg-info/75 border-info/5;
+}
+
+.callout-warning {
+  @apply bg-warning/75 border-warning/5;
+}
+
+.callout-danger {
+  @apply bg-danger/75 border-danger/5;
+}
+
+.flex-container div {
+  @apply bg-transparent border-0;
+
+  >div {
+    @apply bg-light border border-customwhite;
+  }
+}
+
+.bd-example-position-utils {
+  @apply relative p-8;
+
+  .position-relative {
+    @apply h-[12.5rem] bg-defaultbackground;
+  }
+
+  .position-absolute {
+    @apply h-8 w-8 rounded-md bg-primary/1;
+  }
+}
+
+/* End::Utilities Page */
+
+/* Start:: Images & Figures */
+.bd-placeholder-img-lg {
+  @apply text-[3.5rem];
+}
+
+.figure-caption {
+  @apply text-textmuted;
+}
+
+/* End:: Images & Figures */
+
+/* End:App-Content */
+
+/*  Start::Footer*/
+@media (min-width: 992px) {
+  [data-nav-layout="vertical"] {
+    .footer {
+      @apply ps-62;
+    }
+  }
+}
+
+.footer {
+  @apply border-t-0;
+}
+
+/*  End::Footer*/
+
+/* Start::OffCanvas */
+.ti-offcanvas {
+  @apply bg-customwhite text-defaulttextcolor border-defaultborder;
+}
+
+.ti-offcanvas-body {
+  @apply py-4 px-4 overflow-y-auto grow-[1];
+}
+
+/* End::OffCanvas */
+
+/* Start::Switcher */
+
+#switcher-main-tab {
+  @apply border-b-0;
+}
+
+#switcher-canvas {
+  @apply w-[27.5rem];
+
+  .ti-offcanvas-body {
+    @apply pt-0 pe-0 pb-28 ps-0;
+  }
+
+  .canvas-footer {
+    @apply py-3 px-[1.563rem] absolute bottom-0 w-full shadow-[0_0.25rem_0.5rem_rgba(0,0,0,0.5)] bg-customwhite border-t border-t-defaultborder;
+  }
+
+  #switcher-main-tab button.nav-link {
+    @apply text-defaulttextcolor rounded-none font-normal;
+
+    &.active {
+      @apply text-danger bg-danger/20 border-transparent;
+    }
+
+    &:hover {
+      @apply border-transparent;
+    }
+  }
+}
+
+.switcher-style {
+  @apply py-[0.875rem] px-[1.563rem];
+
+  h6 {
+    @apply mb-[0.625rem];
+  }
+}
+
+.switcher-icon i {
+  // animation-name: spin; ***
+  // animation-duration: 3000ms;
+  // animation-iteration-count: infinite;
+  // animation-timing-function: linear;
+   @apply animate-spin transition-all duration-[3000ms] ease-linear;
+}
+
+.switch-select {
+  .form-check-label {
+    @apply text-[0.813rem] font-normal;
+  }
+
+  &.form-check {
+    @apply mb-0 min-h-auto;
+  }
+}
+
+.menu-image {
+  .menu-img-select {
+    @apply rounded-defaultradius w-[3.5rem] h-[5.625rem] relative;
+
+    .form-check-input {
+      @apply rounded-defaultradius absolute w-full h-full border-0 bg-transparent mt-0 shadow-none;
+
+      &:checked[type=radio] {
+        --bs-form-check-bg-image: transparent;
+      }
+
+      &:focus {
+        @apply shadow-[0_0_0_4px_primary/20];
+      }
+    }
+
+    .bg-img-container {
+      @apply absolute w-full h-full start-0 top-0 -z-[1];
+
+      img {
+        @apply w-full h-full object-cover rounded-defaultradius;
+      }
+    }
+
+    &.form-check-input:focus {
+      @apply border-transparent shadow-[0_0_0.25rem_rgba(0,_0,_0,_0.1)]
+    }
+  }
+}
+
+.theme-colors {
+  &.switcher-style {
+    @apply py-[0.938rem] px-[1.563rem];
+  }
+
+  .switch-select {
+    &.color-transparent {
+      @apply relative;
+
+      .color-input.form-check-input:checked {
+        @apply bg-transparent border-0 shadow-boxshadow;
+      }
+
+      .color-transparent-background {
+        @apply absolute w-full h-full start-0 top-0 rounded-[50%];
+
+        img {
+          @apply w-full h-full object-cover rounded-[50%];
+        }
+      }
+    }
+
+    .color-input {
+      @apply w-8 h-8 rounded-[50%];
+
+      &.form-check-input:checked {
+        @apply border border-inputborder relative shadow-boxshadow;
+
+        &:before {
+          @apply text-success absolute content-["\ea5e"] font-[tabler-icons] w-full h-full flex items-center justify-center text-[1.35rem] font-normal;
+        }
+      }
+
+      &.color-white {
+        @apply bg-white;
+      }
+
+      &.color-dark {
+        @apply bg-black;
+      }
+
+      &.color-primary {
+        @apply bg-primary;
+      }
+
+      &.color-primary-1 {
+        @apply bg-[#2a10a4];
+      }
+
+      &.color-primary-2 {
+        @apply bg-[#7d00bd];
+      }
+
+      &.color-primary-3 {
+        @apply bg-[#04768d];
+      }
+
+      &.color-primary-4 {
+        @apply bg-[#8a0020];
+      }
+
+      &.color-primary-5 {
+        @apply bg-[#097c67];
+      }
+
+      &.color-gradient {
+        // background-image: variables.$primary-gradient; ***
+      }
+
+      &.color-bg-1 {
+        @apply bg-[rgb(0,_8,_52)];
+      }
+
+      &.color-bg-2 {
+       @apply bg-[rgb(58,_0,_109)];
+      }
+
+      &.color-bg-3 {
+       @apply bg-[rgb(0,_59,_70)];
+      }
+
+      &.color-bg-4 {
+       @apply bg-[rgb(65,_0,_0)];
+      }
+
+      &.color-bg-5 {
+       @apply bg-[rgb(1,_77,_46)];
+      }
+    }
+
+    .form-check-input:checked[type="radio"] {
+      @apply bg-none;
+    }
+
+    .form-check-input:focus {
+      @apply shadow-boxshadow;
+    }
+
+    .form-check-input:active {
+      @apply brightness-[100%];
+    }
+  }
+}
+
+.switcher-style-head {
+  @apply bg-light text-defaulttextcolor text-[0.8rem] font-medium mb-0 py-[0.313rem] px-[0.625rem];
+
+  .switcher-style-description {
+    @apply float-right text-[0.625rem] bg-secondary/20 py-[0.125rem] px-[0.313rem] rounded-defaultradius text-secondary;
+  }
+}
+
+#switcher-home,
+#switcher-profile {
+ @apply p-0;
+}
+
+.theme-container-primary,
+.theme-container-background {
+  button {
+    @apply hidden;
+  }
+}
+
+.pickr-container-primary,
+.pickr-container-background {
+  .pickr .pcr-button {
+    @apply w-8 h-8 overflow-hidden rounded-[50%] border-inputborder;
+
+    &:focus {
+      @apply shadow-boxshadow;
+    }
+
+    &::after {
+      @apply content-["\EFC5"] font-[remixicon] text-white/70 leading-[1.5] text-xl;
+    }
+  }
+}
+
+/* End::Switcher */
+
+/* Start::Bootstrap Styles */
+.box {
+  // border: 1px solid variables.$bootstrap-card-border; ***
+  @apply bg-customwhite border border-defaultborder;
+}
+
+.img-thumbnail {
+  @apply bg-customwhite border border-defaultborder;
+}
+
+/* End::Bootstrap Styles */
+
+/* Start::Dashboard Apex Charts  */
+#btcCoin,
+#ethCoin,
+#dshCoin,
+#glmCoin {
+
+  .apexcharts-grid,
+  .apexcharts-xaxis {
+    line {
+      @apply stroke-transparent;
+    }
+  }
+}
+
+.apexcharts-title-text {
+  @apply fill-textmuted;
+}
+
+/* Start::Dashboard Apex Charts  */
+
+/* Start::Switcher */
+@media (max-width: 991.98px) {
+  .navigation-menu-styles {
+    @apply hidden;
+  }
+}
+
+/* Start::Switcher */
+
+/* Start:Responsive Dropdowns */
+@media (max-width: 575.98px) {
+
+  .cart-dropdown,
+  .timelines-dropdown,
+  .notifications-dropdown,
+  .header-shortcuts-dropdown,
+  .header-fullscreen {
+    @apply hidden;
+  }
+}
+
+/* End:Responsive Dropdowns */
+
+/* Start::Close Button */
+.btn-close:focus {
+  @apply shadow-boxshadow;
+}
+
+/* End::Close Button */
+
+/* Start::Icons Page */
+.icons-list {
+  @apply list-none mt-0 -me-[1px] -mb-[1px] ms-0 p-0 flex flex-wrap;
+
+  .icons-list-item {
+    @apply border border-defaultborder shadow-boxshadow text-center h-12 w-12 flex items-center justify-center m-1 rounded-[50%];
+
+    i {
+      @apply text-[1.05rem] text-defaulttextcolor;
+    }
+  }
+}
+
+.fe {
+  font-size: inherit !important;
+}
+
+/* End::Icons Page */
+
+.bd-placeholder-img {
+  @apply m-[0.125rem];
+}
+
+/* Start::Shadows */
+.shadow-primary { 
+  @apply shadow-[0_4px_12px_primary/30]
+}
+
+.shadow-secondary {
+  @apply shadow-[0_4px_12px_seconadry/30]
+}
+
+.shadow-success {
+  @apply shadow-[0_4px_12px_success/30]
+}
+
+.shadow-info {
+  @apply shadow-[0_4px_12px_info/30]
+}
+
+.shadow-warning {
+  @apply shadow-[0_4px_12px_warning/30]
+}
+
+.shadow-danger {
+  @apply shadow-[0_4px_12px_danger/30]
+}
+
+.shadow-orange {
+  @apply shadow-[0_4px_12px_orangemain/30]
+}
+
+.shadow-purple {
+  @apply shadow-[0_4px_12px_purplemain/30]
+}
+
+/* End::Shadows */
+
+/* Start::placeholders */
+.placeholder-xl {
+  @apply min-h-[1.5rem];
+}
+
+.placeholder {
+  // @apply bg-gray-7; ***
+  @apply bg-gray-7;
+}
+
+/* End:::placeholders */
+
+[data-vertical-style=detached] .app-content {
+    @apply mt-[4.5rem];
+}
+
+
+/* Start:: Progress Top Bar */
+.progress-top-bar {
+  @apply fixed top-0 start-0 z-[999] h-[3px] bg-primary min-w-0 transition-all duration-[0.1s] ease-linear;
+  //  transition: all linear 0.1s !important;
+}
+/* End:: Progress Top Bar */
+
+/* Start:: Back to Top */
+.scrollToTop {
+  // transition: background-color 0.1s linear; ***
+  @apply bg-primary text-white border border-primary fixed bottom-5 end-5 flex items-center text-center hidden z-[10000] h-10 w-10 backdrop-blur-[30px] bg-no-repeat bg-center shadow-none rounded-sm transition-all duration-[0.1s] ease-linear;
+}
+
+/* End:: Back to Top */
+
+
+
+/* Start:: Create NFT*/
+.create-nft-item {
+  .filepond--root[data-style-panel-layout~="circle"] {
+    @apply rounded-defaultradius w-full;
+  }
+
+  .filepond--drop-label.filepond--drop-label label {
+    @apply p-8;
+  }
+
+  .filepond--drop-label {
+    @apply text-textmuted;
+  }
+
+  .filepond--panel-root {
+    @apply rounded-[0.125rem] border-inputborder;
+  }
+
+  .filepond--root[data-style-panel-layout~="circle"] .filepond--image-preview-wrapper {
+    @apply rounded-[0.3rem];
+  }
+}
+
+.create-nft-item {
+  .filepond--root[data-style-panel-layout~="circle"] {
+     @apply h-[15.75rem] w-[15.75rem];
+  }
+
+  .filepond--drop-label label {
+    @apply text-[0.75rem];
+  }
+
+  .filepond--root[data-style-panel-layout~="circle"] .filepond--image-preview-wrapper,
+  .filepond--file {
+    @apply h-[15.75rem] w-[15.75rem];
+  }
+}
+
+@media (max-width: 364px) {
+  .create-nft-item {
+    .filepond--root[data-style-panel-layout~="circle"] {
+       @apply h-[10.75rem] w-[10.75rem];
+    }
+
+    .filepond--root[data-style-panel-layout~="circle"] .filepond--image-preview-wrapper,
+    .filepond--file {
+      @apply h-[10.75rem] w-[10.75rem];
+    }
+  }
+}
+
+/* End:: Create NFT*/
+
+/* Start:: NFT Details */
+.nft-assurance {
+  @apply rounded-defaultradius border border-dashed border-primary/30 text-center py-4 px-6;
+
+  svg {
+    @apply w-12 h-12;
+  }
+}
+
+.nft-details-auction-time {
+  @apply text-white absolute w-[400px] h-[1.875rem] bg-primary flex items-center justify-center top-[3.125rem] font-medium -end-[8.4375rem] rotate-45 z-[10];
+}
+
+[dir="rtl"] {
+  .nft-details-auction-time {
+    @apply rotate-315;
+  }
+}
+
+.swiper.product-details-page {
+  &.swiper-preview-details {
+
+    .swiper-button-prev,
+    .swiper-button-next {
+      @apply text-white;
+    }
+  }
+}
+
+/* End:: NFT Details */
+
+/* Start:: NFT Wallet */
+.nft-wallet {
+  @apply border border-defaultborder relative text-center shadow-none rounded-[0.5rem];
+
+  &:hover {
+    @apply bg-light;
+  }
+
+  &.active {
+    @apply border-primary;
+  }
+}
+
+.nft-list {
+  li {
+    &:hover {
+      @apply bg-defaultbackground text-primary;
+    }
+  }
+}
+
+/* End:: NFT Wallet */
+
+/* Start:: NFT Live Auction */
+.nft-tag.nft-tag-primary {
+
+  &:hover,
+  &.active {
+    @apply text-primary;
+
+    .nft-tag-icon {
+      @apply bg-primary/10;
+    }
+  }
+
+  .nft-tag-icon {
+    @apply text-primary;
+  }
+}
+
+.nft-tag.nft-tag-secondary {
+
+  &:hover,
+  &.active {
+     @apply text-secondary;
+
+    .nft-tag-icon {
+      @apply bg-[rgba(255,_73,_205,0.1)];
+    }
+  }
+
+  .nft-tag-icon {
+     @apply text-secondary;
+  }
+}
+
+.nft-tag.nft-tag-warning {
+
+  &:hover,
+  &.active {
+     @apply text-warning;
+
+    .nft-tag-icon {
+      @apply bg-[rgba(253,_175,_34,0.1)];
+    }
+  }
+
+  .nft-tag-icon {
+     @apply text-warning;
+  }
+}
+
+.nft-tag.nft-tag-info {
+
+  &:hover,
+  &.active {
+     @apply text-info;
+
+    .nft-tag-icon {
+      @apply bg-[rgba(0,_201,_255,0.1)];
+    }
+  }
+
+  .nft-tag-icon {
+     @apply text-info;
+  }
+}
+
+.nft-tag.nft-tag-success {
+
+  &:hover,
+  &.active {
+     @apply text-success;
+
+    .nft-tag-icon {
+      @apply bg-[rgba(50,_212,_132,0.1)];
+    }
+  }
+
+  .nft-tag-icon {
+     @apply text-success;
+  }
+}
+
+.nft-tag.nft-tag-danger {
+
+  &:hover,
+  &.active {
+     @apply text-danger;
+
+    .nft-tag-icon {
+      @apply bg-[rgba(255,_103,_87,0.1)];
+    }
+  }
+
+  .nft-tag-icon {
+     @apply text-danger;
+  }
+}
+
+.nft-tag.nft-tag-dark {
+
+  &:hover,
+  &.active {
+     @apply text-dark;
+
+    .nft-tag-icon {
+      @apply bg-[rgba(10,_10,_10,0.1)];
+    }
+  }
+
+  .nft-tag-icon {
+     @apply text-dark;
+  }
+}
+
+.nft-tag .nft-tag-text {
+  @apply font-normal inline-block pt-0 pe-5 pb-0 ps-5;
+}
+
+.nft-tag .nft-tag-icon {
+  @apply bg-light inline-block p-[0.4rem] leading-[1] rounded-[50px];
+}
+
+.nft-tag {
+  @apply border border-defaultborder bg-customwhite text-defaulttextcolor relative inline-flex items-center p-[5px] rounded-[50rem];
+}
+
+.nft-timer-container {
+  @apply text-white absolute start-0 top-[5%] inline-flex items-center py-[0.2rem] px-[0.7rem] rounded-ss-none rounded-se-[50rem] rounded-ee-[50rem] rounded-es-none font-medium bg-[rgba(255,_255,_255,_0.1)];
+}
+
+.nft-btn {
+  @apply text-white absolute end-[5%] bottom-[5%] w-8 p-[5px] rounded-[50%] bg-[rgba(255,_255,-255,_0.1)] text-[1rem] inline-flex items-center justify-center z-[1] transition-all duration-[0.03s] ease-[ease];
+
+  &:hover {
+    @apply bg-customwhite text-primary;
+  }
+}
+
+.nft-img {
+  @apply rounded-[0.5rem] max-h-2.5 w-full;
+}
+
+/* End:: NFT Live Auction */
+
+/* Start:: Crypto Wallet */
+[data-theme-mode="dark"] {
+  .qr-image {
+    @apply invert-[1];
+  }
+}
+
+/* End:: Crypto Wallet */
+
+/* Start:: Crypto Currency Exchange */
+#btc-currency-chart,
+#eth-currency-chart,
+#ltc-currency-chart,
+#dash-currency-chart,
+#xrs-currency-chart,
+#glm-currency-chart,
+#monero-currency-chart,
+#eos-currency-chart {
+  @apply absolute bottom-0;
+}
+
+/* End:: Crypto Currency Exchange */
+
+/* Start:: Crypto Buy & Sell */
+#buy_sell-statistics {
+  .apexcharts-bar-series.apexcharts-plot-series .apexcharts-series .apexcharts-bar-area {
+    @apply stroke-transparent;
+  }
+}
+
+/* End:: Crypto Buy & Sell */
+
+/* Start:: Crypto Marketcap */
+#bitcoin-chart,
+#etherium-chart,
+#dashcoin-chart,
+#btc-chart,
+#eth-chart,
+#glm-chart,
+#dash-chart,
+#lite-chart,
+#ripple-chart,
+#eos-chart,
+#bytecoin-chart,
+#iota-chart,
+#monero-chart {
+  .apexcharts-grid line {
+    @apply not-first:stroke-transparent;
+  }
+}
+
+/* End:: Crypto Marketcap */
+
+/* Start:: CRM Contacts */
+.crm-contact-close-btn.btn-close {
+  @apply absolute -end-[0.625rem] -top-[0.625rem];
+}
+
+/* End:: CRM Contacts */
+
+/* Start:: CRM Companies */
+#offcanvasExample {
+  @apply border-transparent;
+}
+
+/* End:: CRM Companies */
+
+/* Start:: CRM Deals */
+.lead-discovered,
+.lead-qualified,
+.contact-initiated,
+.need-identified,
+.negotiation,
+.deal-finalized {
+  @apply relative ms-4;
+
+  & {
+    @apply before:absolute before:content-[""] before:w-2 before:h-2 before:rounded-[50%] before:-start-[0.875rem] before:top-[0.4375rem];
+  }
+}
+
+.lead-discovered:before {
+  @apply bg-primary;
+}
+
+.lead-qualified:before {
+  @apply bg-warning;
+}
+
+.contact-initiated:before {
+  @apply bg-success;
+}
+
+.need-identified:before {
+  @apply bg-info;
+}
+
+.negotiation:before {
+  @apply bg-danger;
+}
+
+.deal-finalized:before {
+  @apply bg-secondary;
+}
+
+#leads-discovered .box {
+  @apply border border-dashed border-primary/20 bg-primary/5;
+
+  .company-name {
+    @apply text-primary;
+  }
+
+  .avatar {
+    @apply bg-primary;
+  }
+}
+
+#leads-qualified .box {
+  @apply border border-dashed border-warning/20 bg-warning/5;
+
+  .company-name {
+    @apply text-warning;
+  }
+
+  .avatar {
+    @apply bg-warning;
+  }
+}
+
+#contact-initiated .box {
+  @apply border border-dashed border-success/20 bg-success/5;
+
+  .company-name {
+    @apply text-success;
+  }
+
+  .avatar {
+    @apply bg-success;
+  }
+}
+
+#needs-identified .box {
+  @apply border border-dashed border-info/20 bg-info/5;
+
+  .company-name {
+    @apply text-info;
+  }
+
+  .avatar {
+    @apply bg-info;
+  }
+}
+
+#negotiation .box {
+  @apply border border-dashed border-danger/20 bg-danger/5;
+
+  .company-name {
+    @apply text-danger;
+  }
+
+  .avatar {
+    @apply bg-danger;
+  }
+}
+
+#deal-finalized .box {
+  @apply border border-dashed border-secondary/20 bg-secondary/5;
+
+  .company-name {
+    @apply text-secondary;
+  }
+
+  .avatar {
+    @apply bg-secondary;
+  }
+}
+
+#leads-discovered,
+#leads-qualified,
+#contact-initiated,
+#needs-identified,
+#negotiation,
+#deal-finalized {
+  .box {
+    @apply mb-2 touch-none;
+
+    &:last-child {
+      @apply mb-6;
+    }
+
+    .box-body {
+      @apply p-4;
+
+      .deal-description {
+        @apply ms-9;
+      }
+    }
+  }
+}
+
+/* End:: CRM Deals */
+
+/* Start:: Projects List */
+.project-list-title {
+  @apply max-w-[13.375rem]
+}
+
+#project-descriptioin-editor {
+  @apply h-[200px] overflow-auto border-t-0;
+}
+
+.project-list-main {
+  .choices__inner {
+    @apply w-[150px];
+  }
+}
+
+.project-list-description {
+  white-space: wrap !important;
+  @apply max-w-[350px] min-h-[350px];
+}
+
+/* End:: Projects List */
+
+/* Start:: Projects Overview */
+.project-timeline {
+  @apply mb-0;
+}
+
+.project-timeline li {
+  @apply ps-12 relative mb-[1.85rem];
+}
+
+.project-timeline li .project-timeline-avatar {
+  @apply absolute start-[0.125rem] top-0;
+}
+
+.project-timeline li:last-child {
+  @apply mb-0;
+}
+
+.project-timeline li:last-child::before {
+  @apply hidden;
+}
+
+.project-timeline li {
+  @apply before:content-[""] before:bg-transparent before:border before:border-dashed before:border-dark/10 before:h-full before:absolute before:start-[0.813rem] before:top-[1.813rem];
+}
+
+.project-timeline .project-activity-media img {
+  @apply h-16;
+}
+
+.todo-task-title {
+  @apply max-w-[200px] overflow-ellipsis overflow-hidden;
+}
+
+/* End:: Projects Overview */
+.form-control:focus-visible {
+  @apply outline-none;
+}
+.form-control:focus {
+  @apply shadow-[0px_2px_6px_0px_primary/30];
+}
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  @apply text-xs font-extrabold;
+}
+
+
+/* Start:: Job Details */
+.swiper-related-jobs {
+
+  .swiper-button-next,
+  .swiper-button-prev {
+    @apply bg-light text-defaulttextcolor;
+  }
+}
+
+ul.job-highlights-list {
+  @apply mb-0;
+
+  li {
+    @apply mb-4;
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+/* End:: Job Details */
+
+/* Start:: Companies Search */
+@media screen and (min-width: 623px) {
+  .input-group.companies-search-input {
+    .choices {
+      @apply mb-0 border border-inputborder;
+    }
+
+    .choices__inner {
+      @apply border-0 rounded-none min-h-full;
+    }
+
+    .choices__list--dropdown .choices__item--selectable {
+      @apply pe-4;
+    }
+  }
+
+  [dir="rtl"] {
+    .input-group.companies-search-input {
+      .choices__inner {
+        @apply rounded-none;
+      }
+    }
+  }
+}
+
+@media screen and (max-width: 700px) {
+  .input-group.companies-search-input {
+    @apply block;
+
+    .form-control {
+      @apply w-full rounded-defaultradius mb-2;
+    }
+
+    .choices {
+      @apply rounded-defaultradius mb-2;
+
+      .choices__inner {
+        @apply rounded-r-defaultradius;
+      }
+    }
+
+    .btn {
+      @apply w-full rounded-defaultradius;
+    }
+  }
+}
+
+/* End:: Companies Search */
+
+/* Start:: Jobs Candidate Search */
+.companies-search-input {
+  .choices__list.choices__list--single {
+    @apply leading-[2.25]
+  }
+}
+
+.skills-container {
+  @apply max-w-[200px];
+}
+
+/* End:: Jobs Candidate Search */
+
+/* Start:: Jobs Candidate Details */
+.list-bullets li {
+  @apply relative -mb-[1px] border border-defaultborder py-3 px-5 list-[circle] list-inside;
+}
+
+ul.job-candidate-skills-list {
+  @apply  mb-0;
+
+  li {
+    @apply mb-5;
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+ul.candidate-personal-info-list {
+  @apply mb-0;
+
+  li {
+    @apply mb-5;
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+ul.job-preferences-list {
+  @apply mb-0;
+
+  li {
+    @apply mb-5;
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+/* End:: Jobs Candidate Details */
+
+/* Start:: CRM Contacts */
+.crm-contact-close-btn.btn-close {
+  @apply absolute -end-[0.625rem] -top-[0.625rem];
+}
+
+/* End:: CRM Contacts */
+
+/* Start:: CRM Companies */
+#offcanvasExample {
+  @apply border-transparent;
+}
+
+/* End:: CRM Companies */
+
+/* Start:: CRM Deals */
+.lead-discovered,
+.lead-qualified,
+.contact-initiated,
+.need-identified,
+.negotiation,
+.deal-finalized {
+  @apply relative ms-4;
+
+  &:before {
+    @apply absolute content-[""] w-[0.5rem] h-[0.5rem] rounded-[50%] -start-[0.875rem] top-[0.4375rem];
+  }
+}
+
+.lead-discovered:before {
+  @apply bg-primary;
+}
+
+.lead-qualified:before {
+  @apply bg-warning;
+}
+
+.contact-initiated:before {
+  @apply bg-success;
+}
+
+.need-identified:before {
+  @apply bg-info;
+}
+
+.negotiation:before {
+  @apply bg-danger;
+}
+
+.deal-finalized:before {
+  @apply bg-secondary;
+}
+
+#leads-discovered .boxd {
+  @apply border border-primary/20 bg-primary/50 border-dashed;
+
+  .company-name {
+    @apply text-primary;
+  }
+
+  .avatar {
+    @apply bg-primary;
+  }
+}
+
+#leads-qualified .box {
+  @apply border border-warning/20 bg-warning/50 border-dashed;
+
+  .company-name {
+    @apply text-warning;
+  }
+
+  .avatar {
+    @apply bg-warning;
+  }
+}
+
+#contact-initiated .box {
+   @apply border border-success/20 bg-success/50 border-dashed;
+
+  .company-name {
+    @apply text-success;
+  }
+
+  .avatar {
+    @apply bg-success;
+  }
+}
+
+#needs-identified .box {
+   @apply border border-info/20 bg-info/50 border-dashed;
+
+  .company-name {
+    @apply text-info;
+  }
+
+  .avatar {
+    @apply bg-info;
+  }
+}
+
+#negotiation .box {
+  @apply border border-danger/20 bg-danger/50 border-dashed;
+
+  .company-name {
+    @apply text-danger;
+  }
+
+  .avatar {
+    @apply bg-danger;
+  }
+}
+
+#deal-finalized .box {
+  @apply border border-secondary/20 bg-secondary/50 border-dashed;
+
+  .company-name {
+    @apply text-secondary;
+  }
+
+  .avatar {
+    @apply bg-secondary;
+  }
+}
+
+#leads-discovered,
+#leads-qualified,
+#contact-initiated,
+#needs-identified,
+#negotiation,
+#deal-finalized {
+  .box {
+    @apply mb-2 touch-none;
+
+    &:last-child {
+      @apply mb-6;
+    }
+
+    .box-body {
+      @apply p-4;
+
+      .deal-description {
+        @apply ms-9;
+      }
+    }
+  }
+}
+
+/* End:: CRM Deals */
+
+/* Start:: Create NFT*/
+.create-nft-item {
+  .filepond--root[data-style-panel-layout~="circle"] {
+    @apply rounded-defaultradius w-full;
+  }
+
+  .filepond--drop-label.filepond--drop-label label {
+    @apply p-8;
+  }
+
+  .filepond--drop-label {
+    @apply text-textmuted;
+  }
+
+  .filepond--panel-root {
+     @apply border-inputborder border-[0.125rem] border-dashed;
+  }
+
+  .filepond--root[data-style-panel-layout~="circle"] .filepond--image-preview-wrapper {
+    @apply rounded-[0.3rem];
+  }
+}
+
+.create-nft-item {
+  .filepond--root[data-style-panel-layout~="circle"] {
+    @apply h-[15.75rem] w-[15.25rem];
+  }
+
+  .filepond--drop-label label {
+    @apply text-[0.75rem];
+  }
+
+  .filepond--root[data-style-panel-layout~="circle"] .filepond--image-preview-wrapper,
+  .filepond--file {
+    @apply h-[15.75rem] w-[15.25rem];
+  }
+}
+
+@media (max-width: 364px) {
+  .create-nft-item {
+    .filepond--root[data-style-panel-layout~="circle"] {
+      @apply h-[10.75rem] w-[10.25rem];
+    }
+
+    .filepond--root[data-style-panel-layout~="circle"] .filepond--image-preview-wrapper,
+    .filepond--file {
+      @apply h-[10.75rem] w-[10.25rem];
+    }
+  }
+}
+
+/* End:: Create NFT*/
+
+/* Start:: NFT Details */
+.nft-assurance {
+  @apply border border-primary/30 rounded-defaultradius text-center px-6 py-4 border-dashed;
+
+  svg {
+    @apply w-12 h-12;
+  }
+}
+
+.nft-details-auction-time {
+  @apply absolute w-[400px] h-[1.875rem] bg-primary flex items-center justify-center text-white font-medium rotate-45 z-10 top-[3.125rem] -end-[8.4375rem];
+}
+
+[dir="rtl"] {
+  .nft-details-auction-time {
+    @apply rotate-315;
+  }
+}
+
+.swiper.product-details-page {
+  &.swiper-preview-details {
+
+    .swiper-button-prev,
+    .swiper-button-next {
+      @apply text-white;
+    }
+  }
+}
+
+/* End:: NFT Details */
+
+/* Start:: NFT Wallet */
+.nft-wallet {
+  @apply relative text-center shadow-none border border-defaultborder rounded-lg border-solid;
+
+  &:hover {
+    @apply bg-light;
+  }
+
+  &.active {
+    @apply border-primary;
+  }
+}
+
+.nft-list {
+  li {
+    &:hover {
+      @apply bg-defaultbackground text-primary;
+    }
+  }
+}
+
+/* End:: NFT Wallet */
+
+/* Start:: NFT Live Auction */
+.nft-tag.nft-tag-primary {
+
+  &:hover,
+  &.active {
+    @apply text-primary;
+
+    .nft-tag-icon {
+      @apply bg-primary/10;
+    }
+  }
+
+  .nft-tag-icon {
+    @apply text-primary;
+  }
+}
+
+.nft-tag.nft-tag-secondary {
+
+  &:hover,
+  &.active {
+    @apply text-secondary;
+
+    .nft-tag-icon {
+      @apply bg-secondary/10;
+    }
+  }
+
+  .nft-tag-icon {
+    @apply text-secondary;
+  }
+}
+
+.nft-tag.nft-tag-warning {
+
+  &:hover,
+  &.active {
+    @apply text-warning;
+
+    .nft-tag-icon {
+      @apply bg-warning/10;
+    }
+  }
+
+  .nft-tag-icon {
+    @apply text-warning;
+  }
+}
+
+.nft-tag.nft-tag-info {
+
+  &:hover,
+  &.active {
+    @apply text-info;
+
+    .nft-tag-icon {
+      @apply bg-info/10;
+    }
+  }
+
+  .nft-tag-icon {
+    @apply text-info;
+  }
+}
+
+.nft-tag.nft-tag-success {
+
+  &:hover,
+  &.active {
+    @apply text-success;
+
+    .nft-tag-icon {
+      @apply bg-success/10;
+    }
+  }
+
+  .nft-tag-icon {
+    @apply text-success;
+  }
+}
+
+.nft-tag.nft-tag-danger {
+
+  &:hover,
+  &.active {
+    @apply text-danger;
+
+    .nft-tag-icon {
+      @apply bg-danger/10;
+    }
+  }
+
+  .nft-tag-icon {
+    @apply text-danger;
+  }
+}
+
+.nft-tag.nft-tag-dark {
+
+  &:hover,
+  &.active {
+    @apply text-dark;
+
+    .nft-tag-icon {
+      @apply bg-dark/10;
+    }
+  }
+
+  .nft-tag-icon {
+    @apply text-dark;
+  }
+}
+
+.nft-tag .nft-tag-text {
+  @apply font-normal inline-block px-5 py-0;
+}
+
+.nft-tag .nft-tag-icon {
+  @apply bg-light inline-block leading-none p-[0.4rem] rounded-[50px];
+}
+
+.nft-tag {
+  @apply bg-customwhite text-defaulttextcolor relative inline-flex items-center border border-defaultborder p-[5px] rounded-[50rem] border-solid;
+}
+
+.nft-timer-container {
+   @apply bg-[rgba(255,_255,_255,_0.1)] absolute inline-flex items-center px-[0.7rem] py-[0.2rem] top-[5%] text-white font-medium start-0 rounded-ss-none rounded-se-[50rem] rounded-ee-[50rem] rounded-none;
+}
+
+.nft-btn {
+   @apply absolute h-8 w-8 bg-[rgba(255,_255,_255,_0.1)] text-base inline-flex items-center justify-center transition-all duration-[ease] delay-[0.3s] z-[1] p-[5px] rounded-[50%] bottom-[5%] end-[5%] text-white;
+
+  &:hover {
+    @apply bg-customwhite text-primary;
+  }
+}
+
+.nft-img {
+  @apply max-h-40 w-full rounded-lg;
+}
+
+/* End:: NFT Live Auction */
+
+/* Start:: Crypto Wallet */
+[data-theme-mode="dark"] {
+  .qr-image {
+    @apply invert-[1];
+  }
+}
+
+/* End:: Crypto Wallet */
+
+/* Start:: Crypto Currency Exchange */
+#btc-currency-chart,
+#eth-currency-chart,
+#ltc-currency-chart,
+#dash-currency-chart,
+#xrs-currency-chart,
+#glm-currency-chart,
+#monero-currency-chart,
+#eos-currency-chart {
+  @apply absolute bottom-0;
+}
+
+.currency-exchange-card {
+  @apply bg-primary/10 relative shadow-none min-h-[21.875rem] z-[10];
+
+  .currency-exchange-area {
+    @apply bg-primary relative z-[1];
+  }
+
+  .crypto-currency-exchange-background {
+    @apply absolute w-full h-full z-[-1] opacity-20 start-0 top-0;
+
+    img {
+      @apply w-full h-full object-cover;
+    }
+  }
+}
+
+/* End:: Crypto Currency Exchange */
+
+/* Start:: Crypto Buy & Sell */
+#buy_sell-statistics {
+  .apexcharts-bar-series.apexcharts-plot-series .apexcharts-series .apexcharts-bar-area {
+    @apply stroke-transparent;
+  }
+}
+
+/* End:: Crypto Buy & Sell */
+
+/* Start:: Crypto Marketcap */
+#bitcoin-chart,
+#etherium-chart,
+#dashcoin-chart,
+#btc-chart,
+#eth-chart,
+#glm-chart,
+#dash-chart,
+#lite-chart,
+#ripple-chart,
+#eos-chart,
+#bytecoin-chart,
+#iota-chart,
+#monero-chart {
+  .apexcharts-grid line {
+    @apply stroke-transparent;
+  }
+}
+
+/* End:: Crypto Marketcap */
+
+/* Start:: Full Calendar */
+[dir="rtl"] {
+  .fullcalendar-events-activity {
+    li {
+      @apply pl-4 pr-8 py-1;
+    
+    }
+  }
+}
+
+.fullcalendar-events-activity {
+  li {
+    @apply mb-3 ms-0 me-6 text-[0.8125rem] start-6 end-4 rounded-[0.35rem] p-4 relative;
+
+    &:nth-child(1) {
+      @apply bg-primary/5 border border-primary/10;
+
+      &:before {
+        @apply bg-primary;
+      }
+
+      &:after {
+        @apply border-e border-e-primary/10;
+      }
+    }
+
+    &:nth-child(2) {
+      @apply bg-secondary/5 border border-secondary/10;
+
+      &:before {
+        @apply bg-secondary;
+      }
+
+      &:after {
+        @apply border-e border-solid border-secondary/10;
+      }
+    }
+
+    &:nth-child(3) {
+      @apply bg-warning/5 border border-solid border-warning/10;
+
+      &:before {
+        @apply bg-warning;
+      }
+
+      &:after {
+        @apply border-e border-solid border-warning/10;
+      }
+    }
+
+    &:nth-child(4) {
+      @apply bg-info/5 border border-solid border-info/10;
+
+      &:before {
+        @apply bg-info;
+      }
+
+      &:after {
+        @apply border-e border-solid border-info/10;
+      }
+    }
+
+    &:nth-child(5) {
+      @apply bg-success/5 border border-solid border-success/10;
+
+      &:before {
+        @apply bg-success;
+      }
+
+      &:after {
+        @apply border border-solid border-success/10;
+      }
+    }
+
+    &:nth-child(6) {
+      @apply bg-danger/5 border border-solid border-danger/10;
+
+      &:before {
+        @apply bg-danger;
+      }
+
+      &:after {
+        @apply border-e border-danger/10;
+      }
+    }
+
+    &:nth-child(7) {
+      @apply bg-tealmain/5 border border-tealmain/10;
+
+      &:before {
+        @apply bg-tealmain;
+      }
+
+      &:after {
+        @apply border-e border-tealmain/10;
+      }
+    }
+
+    &::before {
+      @apply bg-customwhite absolute content-[""] w-2 h-2 rounded-[3.125rem] -start-[1.625rem] top-[0.563rem];
+
+    }
+
+    &::after {
+      @apply absolute content-[""] h-full bg-transparent -start-[1.4375rem] top-[1.25rem];
+    }
+
+    &:last-child {
+      @apply mb-0;
+
+      &::after {
+        // border-inline-end: 0px dashed variables.$default-border;
+        @apply border-e-0;
+      }
+    }
+  }
+}
+
+#full-calendar-activity {
+  @apply max-h-[30rem];
+}
+
+/* End:: Full Calendar */
+
+/* Start:: Loader */
+// #loader {
+//   @apply bg-customwhite fixed top-0 start-0 w-full h-full flex justify-center items-center z-[9999];
+
+// }
+
+/* End:: Loader */
+
+/* Start:: Offcanvas body padding*/
+@media (min-width: 992px) {
+  body {
+    @apply pe-0 overflow-auto;
+  }
+}
+
+/* end:: Offcanvas body padding*/
+
+/* start:: kanban*/
+.kanban-board {
+  @apply w-[370px];
+}
+
+[class^="ri-"],
+[class*=" ri-"] {
+  @apply inline-flex;
+}
+/* end:: kanban*/
+
+
+/* Start:: To Do Task */
+.task-navigation ul.task-main-nav li {
+  @apply p-2 border-defaultborder rounded-[0.3rem] font-normal mb-1;
+
+  &:hover a {
+    @apply text-primary;
+  }
+
+  &.active {
+    @apply bg-primary/10;
+
+    div {
+      @apply text-primary;
+
+      svg {
+        @apply fill-primary;
+      }
+    }
+  }
+
+  div {
+    @apply text-textmuted;
+
+    svg {
+      @apply fill-textmuted;
+    }
+  }
+}
+
+.todo-menu-icon {
+  svg {
+    @apply w-5 h-5;
+  }
+}
+
+.task-pending-card {
+  @apply border border-solid border-secondary/40;
+}
+
+.task-inprogress-card {
+  @apply border border-solid border-primary/40;
+}
+
+.task-completed-card {
+  @apply border border-solid border-success/40;
+}
+
+.task-pending-card,
+.task-inprogress-card,
+.task-completed-card {
+  .box-body {
+    @apply relative;
+
+    .badge {
+      @apply absolute bottom-5 end-5;
+    }
+  }
+
+  &:hover {
+    // box-shadow: 0 0.25rem 1rem variables.$black-1;
+     @apply shadow-[0_0.25rem_1rem_black/10];
+  }
+}
+
+.task-tabs-container {
+  .tab-pane {
+    @apply min-h-[calc(100vh_-_22rem)] border-0;
+  }
+}
+
+th.todolist-progress {
+  @apply w-[150px];
+}
+
+.todolist-handle-drag {
+  @apply w-[50px];
+}
+
+.todo-box {
+   @apply touch-none;
+}
+
+button.btn.todo-handle {
+  @apply cursor-move;
+}
+
+/* End:: To Do Task */
+
+
+
+/* Start:: Blog */
+.box.blog-card {
+  @apply overflow-hidden;
+
+  .card-img {
+    @apply transition-[0.5s];
+  }
+
+  &:hover {
+    .card-img {
+      @apply scale-110;
+    }
+  }
+
+  .blog-category {
+    @apply uppercase text-xs font-medium;
+  }
+
+  .blog-title {
+    @apply overflow-hidden text-ellipsis;
+  }
+}
+
+.blog-image {
+ @apply overflow-hidden rounded-[0.3rem];
+}
+
+.popular-blogs-title {
+@apply overflow-hidden text-ellipsis;
+  // display: -webkit-box;
+  // -webkit-line-clamp: 2;
+  // -webkit-box-orient: vertical;
+}
+
+.top-stories-title {
+  // display: -webkit-box;
+  // -webkit-line-clamp: 1;
+  // -webkit-box-orient: vertical;
+  @apply overflow-hidden text-ellipsis;
+}
+
+ul.blog-top-stories-list {
+  @apply mb-0;
+
+  li {
+    @apply  relative mb-[1.54rem];
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+ul.popular-blogs-list {
+ @apply mb-0;
+
+  li {
+    @apply relative mb-6;
+
+    &:last-child {
+     @apply mb-0;
+    }
+  }
+}
+
+/* End:: Blog */
+
+/* Start:: Blog Details */
+.blog-details-area {
+  p {
+    @apply mb-6;
+  }
+
+  h5 {
+    @apply mb-2;
+  }
+}
+
+#blog-details-comment-list {
+  @apply h-[22rem];
+}
+
+.avatar.blogger-details-avatar {
+  @apply w-32 h-32;
+}
+
+ul.top-blog-categories-list {
+ @apply mb-0;
+
+  li {
+    @apply mb-4;
+
+    &:last-child {
+     @apply mb-0;
+    }
+  }
+}
+
+ul.blog-archive {
+ @apply mb-0;
+
+  li {
+    @apply relative mb-4 ps-4;
+
+    &:last-child {
+     @apply mb-0;
+    }
+
+    &::before {
+      @apply content-[""] absolute w-1.5 h-1.5 bg-textmuted rounded-[50%] top-2 start-0;
+    }
+  }
+}
+
+/* End:: Blog Details */
+
+/* Start:: Create Blog */
+.blog-images-container {
+  .filepond--root {
+    @apply w-full;
+  }
+
+  .filepond--panel-root {
+    @apply border-inputborder rounded-defaultradius;
+  }
+
+  .filepond--root .filepond--drop-label {
+    label {
+      @apply text-textmuted;
+    }
+  }
+}
+
+#blog-content {
+  @apply h-auto;
+}
+
+@media screen and (max-width: 400px) {
+  .choices__inner .choices__list--multiple .choices__item {
+    @apply mb-1;
+  }
+}
+
+@media screen and (max-width: 991px) {
+  .ql-toolbar.ql-snow .ql-formats {
+        @apply mb-1;
+  }
+}
+
+/* End:: Create Blog */
+
+/* Start:: Faq's */
+#accordionFAQ {
+  @apply max-h-[31.25rem];
+}
+
+.faq-accordion {
+  &.hs-accordion.accordion-primary .hs-accordion-button.collapsed {
+    @apply text-defaulttextcolor;
+  }
+
+  .hs-accordion-body {
+    // font-size: variables.$default-font-size;
+    @apply bg-customwhite pl-[3.25rem] pt-0;
+  }
+
+  .hs-accordion-button {
+    @apply font-semibold;
+
+    &:after {
+      @apply font-medium;
+    }
+  }
+
+  .hs-accordion-item {
+    @apply border-0;
+  }
+}
+
+.hs-accordion.faq-accordion {
+  .hs-accordion-button {
+   @apply text-base;
+
+    &:not(.collapsed) {
+      @apply bg-customwhite; /* pb-0 */
+      // padding-bottom: 0;
+    }
+  }
+}
+
+.box.faq-banner-card {
+  @apply relative z-[1] overflow-hidden border-0;
+
+  .box-body {
+     @apply p-20;
+  }
+
+  &:before {
+     @apply content-[""] absolute w-full h-full z-[-1] bg-primary/10 start-0 top-0;
+  }
+
+  .faq-banner-background {
+     @apply absolute w-full h-full z-[-1] opacity-20 start-0 top-0;
+
+    img {
+      @apply w-full h-full object-cover;
+    }
+  }
+}
+
+.nav-tabs-header.faq-nav .nav-item .nav-link.active {
+  @apply bg-primary text-white;
+}
+
+/* End:: Faq's */
+
+
+
+/* Start::invoice */
+.dropzone.company-logo-upload {
+  @apply min-h-[75px];
+
+  .dz-message {
+    @apply m-0;
+  }
+}
+
+.invoice-amount-input {
+  @apply w-[9.375rem];
+}
+
+.choices-control {
+  .choices__inner {
+    @apply bg-light border-0;
+  }
+}
+
+.svg-icon-background {
+  @apply w-10 h-10 rounded-b-defaultradius flex items-center justify-center p-2.5;
+
+  svg {
+    @apply w-5 h-5;
+  }
+}
+
+.invoice-quantity-container {
+  @apply w-[8.75rem];
+}
+
+.invoice-card {
+  .desktop-logo {
+    @apply block;
+  }
+
+  .desktop-dark {
+    @apply hidden;
+  }
+}
+
+[data-theme-mode="dark"] {
+  .invoice-card {
+    .desktop-logo {
+      @apply hidden;
+    }
+
+    .desktop-dark {
+      @apply block;
+    }
+  }
+}
+
+/* End::invoice */
+
+
+/* Start::pricing */
+ul.pricing-features-list {
+  @apply mb-0;
+
+  li {
+    @apply mb-[0.85rem] ps-6 relative;
+
+    &:before {
+       @apply content-["\F270"] absolute text-success start-0 top-0;
+        font-family: bootstrap-icons !important;
+    }
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+.pricing-recommended-badge {
+ @apply absolute text-xs w-32 -top-2.5 start-[35%];
+}
+
+.box.dashboard-main-card.pricing-card {
+  &:before {
+    @apply content-[""] w-full h-[30%] start-0 top-0 rounded-es-[50%];
+  }
+
+  &.pricing-primary:before {
+    // background-image: linear-gradient(to right top, transparent, transparent, rgba(var(--primary-rgb), 0.1), rgba(var(--primary-rgb), 0.1));
+    @apply bg-[linear-gradient(to_right_top,transparent,transparent,primary/10,primary/10)];
+    // @apply bg-[linear-gradient(to_right_top,transparent,transparent,rgba(primary,0.1),rgba(primary,0.1))];
+  }
+
+  &.pricing-success:before {
+    @apply bg-[linear-gradient(to_right_top,transparent,transparent,success/10,success/10)];
+  }
+
+  &.pricing-warning:before {
+    @apply bg-[linear-gradient(to_right_top,transparent,transparent,warning/10,warning/10)];
+  }
+}
+
+ul.pricing-features-list-1 {
+  @apply mb-0;
+
+  li {
+    @apply mb-[0.85rem] ps-6 relative;
+
+    &:before {
+      @apply content-["\eb7a"] absolute text-success text-lg leading-none font-semibold -start-[3px] top-[3px] font-[remixicon];
+    }
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+/* End::pricing */
+
+/* Start:: Profile */
+ul.post-comments-list {
+  @apply mb-0;
+
+  li {
+    @apply mb-4;
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+
+.profile-card {
+  .avatar.avatar-xxl {
+    @apply absolute -top-10;
+
+    img {
+      @apply border-[4px] border-solid border-customwhite;
+    }
+  }
+}
+
+.ti-dropdown.profile-friends-actions {
+  @apply absolute end-4 top-4;
+}
+
+/* End:: Profile */
+
+
+/* Start:: reviews */
+.swiper.testimonial-style1 {
+  .swiper-wrapper .swiper-slide {
+    .box {
+      &:before {
+         @apply content-["\ec52"] absolute text-4xl leading-none text-textmuted opacity-25 start-4 top-4 font-[remixicon];
+      }
+    }
+  }
+}
+
+.box.testimonial-style-2-card {
+  @apply relative overflow-hidden z-[1];
+
+  &:before {
+   @apply content-[""] absolute w-full h-full z-[-1] start-0 top-0;
+  }
+
+  &.primary:before {
+    @apply bg-primary/10;
+  }
+
+  &.success:before {
+    @apply bg-success/10;
+  }
+
+  &.warning:before {
+    @apply bg-warning/10;
+  }
+
+  &.info:before {
+    @apply bg-info/10;
+  }
+
+  &.danger:before {
+    @apply bg-danger/10;
+  }
+
+  &.tealmain:before {
+    @apply bg-tealmain/10;
+  }
+}
+
+.swiper.testimonials-swiper-2 {
+  .swiper-pagination-bullet {
+    @apply bg-defaulttextcolor;
+  }
+
+  .swiper-pagination-bullet-active-main {
+    @apply bg-primary;
+  }
+}
+
+.testimonaial-3-quote {@apply absolute text-2xl leading-[0] bg-primary/10 p-2.5 rounded-[50%] end-[0.8rem] top-4 text-primary;
+}
+
+.testimonial-style4 {
+  .box {
+    @apply relative;
+
+    &:before {
+      @apply content-[""] absolute w-[6.5rem] h-full start-0 top-0;
+    }
+
+    .avatar {
+      @apply absolute start-16 top-[34%];
+    }
+
+    .main-content {
+      @apply ps-28;
+    }
+
+    &.primary {
+      @apply border border-primary/20 border-dashed;
+
+      &:before {
+        @apply bg-primary/10;
+      }
+    }
+
+    &.success {
+      @apply border border-success/20 border-dashed;
+
+      &:before {
+       @apply bg-success/10;
+      }
+    }
+
+    &.warning {
+      @apply border border-warning/20 border-dashed;
+
+      &:before {
+        @apply bg-warning/10;
+      }
+    }
+
+    &.info {
+      @apply border border-info/20 border-dashed;
+
+      &:before {
+        @apply bg-info/10;
+      }
+    }
+
+    &.danger {
+      @apply border border-danger/20 border-dashed;
+
+      &:before {
+        @apply bg-danger/10;
+      }
+    }
+
+    &.tealmain {
+       @apply border border-tealmain/20 border-dashed;
+
+
+      &:before {
+        @apply bg-tealmain/10;
+      }
+    }
+  }
+}
+
+@media (max-width: 400px) {
+  .testimonial-style4 {
+    .box {
+      &:before {
+        @apply hidden;
+      }
+
+      .avatar {
+        @apply hidden;
+      }
+
+      .main-content {
+        @apply ps-0 pt-0;
+      }
+    }
+  }
+}
+
+/* End:: reviews */
+
+
+/* Start:: search results */
+.form-control.search-results-input {
+  @apply pe-20;
+}
+
+.other-search-types {
+  @apply flex items-center gap-4 absolute text-xl text-textmuted z-10 end-8 top-[25px];
+  i {
+    @apply text-textmuted;
+  }
+}
+
+ul.search-results-list {
+  @apply mb-0;
+
+  li {
+    @apply mb-8;
+
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+
+  .dropdown li {
+    @apply mb-0;
+    margin-block-end: 0 !important;
+  }
+}
+
+.searched-item-main-link {
+  @apply text-primary;
+
+  &:hover {
+    @apply text-primary underline;
+  }
+}
+
+.related-search-container {
+  @apply border border-defaultborder relative px-4 py-3 border-dashed ps-12;
+
+  &:hover {
+    @apply bg-primary/5 underline border border-primary/10 border-dashed;
+
+    a {
+      @apply text-primary;
+    }
+  }
+
+  &:before {
+    @apply content-["\f0d1"] absolute text-textmuted leading-none text-xl start-4 top-[13px] font-[remixicon];
+  }
+}
+
+
+.search-images-card {
+   @apply transition-all duration-[0.4s];
+
+  &:hover {
+     @apply shadow-[0px_4px_16px_black/10] transition-all duration-[0.4s];
+  }
+}
+
+/* End:: search results */
+
+/* Start:: Full Canendar */
+.full-calendar-image {
+  @apply w-[300px];
+}
+
+/* End:: Full Canendar */
+
+
+/* Start:: Terms & Conditions */
+.terms-list {
+  >li {
+    @apply mb-7;
+
+    &:last-child {
+      @apply mb-0;
+    }
+
+    li {
+      @apply mb-2;
+
+      &:last-child {
+        @apply mb-0;
+      }
+    }
+  }
+}
+
+.terms_conditions_welcome {
+  // background-image: linear-gradient(to right top, #efe6ff, #f3e6fe, #f8e6fc, #fce6fa, #ffe6f8);
+  @apply bg-[linear-gradient(to_right_top,#efe6ff,#f3e6fe,#f8e6fc,#fce6fa,#ffe6f8)];
+}
+
+/* End:: Terms & Conditions */
+
+
+/* Start:: Timeline */
+.timeline,
+.timeline .timeline-container {
+  @apply relative w-full;
+}
+
+.timeline {
+
+  .timeline-end,
+  .timeline-start,
+  .timeline-year {
+    @apply w-full relative z-[1] text-center;
+
+    .avatar {
+      @apply inline-block;
+    }
+  }
+
+  .timeline-year {
+    @apply mx-0 my-[1.875rem];
+  }
+
+  .timeline-continue {
+    @apply relative w-full px-0 py-[3.75rem];
+
+    &::after {
+      @apply content-[""] absolute h-full w-px top-0 start-[50%] bg-defaultborder -ms-[1px];
+    }
+  }
+
+  .row {
+
+    &.timeline-left,
+    &.timeline-right .timeline-date {
+     @apply text-end;
+    }
+
+    &.timeline-right,
+    &.timeline-left .timeline-date {
+      @apply text-start;
+    }
+
+    &.timeline-right .timeline-date::after {
+      @apply -end-[34px];
+      inset-inline-end: -34px !important;
+    }
+
+    &.timeline-left .timeline-date::after {
+      @apply -start-[34px];
+      inset-inline-start: -34px !important;
+    }
+  }
+
+  .timeline-right {
+    .timeline-time-container {
+      @apply me-4;
+    }
+  }
+
+  .timeline-left {
+    .timeline-time-container {
+      @apply ms-4;
+    }
+  }
+
+  .timeline-time-container.primary {
+    .timeline-date::after {
+      @apply bg-customwhite border border-dashed border-primary;
+    }
+  }
+
+  .timeline-time-container.success {
+    .timeline-date::after {
+      @apply bg-customwhite border border-dashed border-success;
+    }
+  }
+
+  .timeline-time-container.warning {
+    .timeline-date::after {
+      @apply bg-customwhite border border-dashed border-warning;
+    }
+  }
+
+  .timeline-time-container.info {
+    .timeline-date::after {
+      @apply bg-customwhite border border-dashed border-info;
+    }
+  }
+
+  .timeline-time-container.danger {
+    .timeline-date::after {
+      @apply bg-customwhite border border-dashed border-danger;
+    }
+  }
+
+  .timeline-time-container.tealmain {
+    .timeline-date::after {
+      @apply bg-customwhite border border-dashed border-tealmain;
+    }
+  }
+
+  .timeline-date {
+    @apply text-sm relative font-normal mt-6 mb-0 mx-0;
+
+    &::after {
+      border-radius: 50%;
+       @apply block content-[''] w-3.5 absolute h-3.5 bg-customwhite z-[1] rounded-[50%] border-2 border-solid border-primary top-[0.1875rem];
+    }
+  }
+
+  .timeline-box {
+    @apply inline-block relative max-w-[400px] shadow-none m-[15px] p-5 rounded-md;
+
+    &.primary {
+      // background: linear-gradient(to bottom, rgba(var(--primary-rgb), 0.05), transparent);
+      // border: 1px dashed rgba(var(--primary-rgb), 0.1);
+      @apply border border-dashed border-primary/10 bg-[linear-gradient(to_bottom,primary/50,transparent)];
+    }
+
+    &.secondary {
+      @apply border border-dashed border-secondary/10 bg-[linear-gradient(to_bottom,secondary/50,transparent)];
+    }
+
+    &.warning {
+      @apply border border-dashed border-warning/10 bg-[linear-gradient(to_bottom,warning/50,transparent)];
+    }
+
+    &.info {
+      @apply border border-dashed border-info/10 bg-[linear-gradient(to_bottom,info/50,transparent)];
+    }
+
+    &.success {
+      @apply border border-dashed border-success/10 bg-[linear-gradient(to_bottom,success/50,transparent)];
+    }
+
+    &.danger {
+      @apply border border-dashed border-danger/10 bg-[linear-gradient(to_bottom,danger/50,transparent)];
+    }
+
+    &.tealmain {
+      @apply border border-dashed border-tealmain/10 bg-[linear-gradient(to_bottom,tealmain/50,transparent)];
+    }
+
+    &::before,
+    &::after {
+       @apply content-[''] block absolute w-0 h-0 border-solid;
+    }
+
+    &::after {
+      @apply border-transparent border-[10px] top-[1.625rem];
+    }
+
+    &::before {
+      @apply border-transparent border-[0.6875rem] top-[1.5625rem];
+    }
+  }
+
+  .row.timeline-left .timeline-box::after,
+  .row.timeline-left .timeline-box::before {
+    @apply start-full;
+  }
+
+  .row.timeline-right .timeline-box::after,
+  .row.timeline-right .timeline-box::before {
+    @apply end-full;
+  }
+
+  .row.timeline-right .timeline-box::after {
+    @apply border-transparent;
+  }
+
+  .row.timeline-right .timeline-box::before {
+    @apply border-transparent;
+  }
+
+  .timeline-box .timeline-text {
+    @apply relative;
+  }
+
+  .timeline-right .timeline-time {
+    @apply text-end;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .timeline-left {
+    @apply relative;
+
+    .timeline-time-container {
+      @apply absolute top-[2px];
+
+      .timeline-date::after {
+        inset-inline-start: -3.4rem !important;
+        @apply -start-[3.4rem];
+      }
+    }
+
+    .timeline-box {
+      @apply mt-[3.5rem];
+    }
+  }
+}
+
+@media (max-width: 767.98px) {
+  .timeline {
+    .timeline-continue::after {
+      @apply start-6;
+    }
+
+    .row.timeline-left .timeline-date::after,
+    .row.timeline-right .timeline-date::after {
+      @apply -start-[2.4rem];
+    }
+
+    .timeline-box,
+    .row.timeline-right .timeline-date,
+    .row.timeline-left .timeline-date,
+    .row.timeline-right .timeline-time,
+    .row.timeline-left .timeline-time {
+      @apply ms-[3.4375rem];
+    }
+
+    .row.timeline-left .timeline-box::after {
+      @apply -start-5 border-[transparent_defultborder_transparent_transparent];
+    }
+
+    .row.timeline-left .timeline-box::before {
+      @apply -start-[22px] border-[transparent_defultborder_transparent_transparent];
+    }
+
+    .row.timeline-left,
+    .row.timeline-right .timeline-date,
+    .row.timeline-right .timeline-time {
+      @apply text-start;
+    }
+
+    .timeline-end,
+    .timeline-start,
+    .timeline-year {
+      @apply text-start;
+    }
+
+    .timeline-date {
+      @apply mt-0;
+    }
+  }
+}
+
+[dir="rtl"] {
+  @media (max-width: 767.98px) {
+    .row.timeline-left .timeline-box::after {
+      @apply  border-[transparent_transparent_transparent_customwhite];
+    }
+
+    .row.timeline-left .timeline-box::before {
+      @apply  border-[transparent_transparent_transparent_defaultborder];
+    }
+  }
+
+  .timeline .row.timeline-right .timeline-box::after {
+    @apply  border-[transparent_transparent_transparent_customwhite];
+  }
+
+  .timeline .row.timeline-right .timeline-box::before {
+     @apply  border-[transparent_transparent_transparent_defaultborder];
+  }
+
+  .timeline .timeline-box::before {
+     @apply  border-[transparent_defaultborder_transparent_transparent];
+  }
+
+  .timeline .timeline-box::after {
+    @apply  border-[transparent_customwhite_transparent_transparent];
+  }
+}
+
+.notification {
+  @apply list-none relative p-0;
+}
+
+.notification:before {
+   @apply content-[''] absolute w-px bg-defaultborder top-[55px] bottom-16 start-[20%];
+}
+
+.notification>li {
+  @apply relative min-h-[50px] px-0 py-[15px];
+}
+
+.notification .notification-time {
+   @apply absolute w-[18%] text-end top-[30px] start-0;
+}
+
+.notification .notification-time .date,
+.notification .notification-time .time {
+  @apply block font-medium;
+}
+
+.notification .notification-time .date {
+   @apply leading-4 text-[11px] text-textmuted mb-1;
+}
+
+.notification .notification-time .time {
+   @apply leading-6 text-lg text-textmuted;
+}
+
+.notification .notification-icon {
+  @apply absolute w-[10%] text-center top-[51px] start-[15%];
+}
+
+.notification .notification-icon a {
+  text-decoration: none;
+  transition: border-color .2s linear;
+  @apply bg-customwhite w-5 h-5 inline-block leading-[10px] text-customwhite text-sm duration-[0.2s] ease-linear rounded-[50%] border-[3px] border-solid border-primary;
+}
+
+.notification .notification-body {
+   @apply border border-defaultborder shadow-[0px_2px_0px_rgba(118,138,254,0.03)] relative p-5 rounded-md border-solid ms-[23%] me-[18%] bg-customwhite;
+}
+
+.notification .notification-body>div+div {
+  @apply mt-[15px];
+}
+
+.timeline {
+  .profile-activity-media img {
+    @apply w-16 h-12 m-1 rounded-lg;
+  }
+}
+
+@media (max-width:576px) {
+  .notification .notification-body:before {
+    @apply hidden;
+  }
+
+  .notification .notification-icon a {
+    @apply hidden;
+  }
+
+  .notification:before {
+    @apply hidden;
+  }
+
+  .notification-body {
+    .media {
+     @apply flex-col;
+
+      .main-img-user {
+        @apply mb-2.5;
+      }
+    }
+  }
+
+  .notification .notification-time {
+    @apply z-[99] w-full absolute top-[15px] end-[15px];
+  inset-inline-start: inherit;
+  }
+
+  .notification .notification-body {
+    @apply ms-0 me-0 relative;
+  }
+
+  .notification-badge {
+    @apply absolute start-2.5 top-2;
+  }
+
+  .notification .notification-time .date,
+  .notification .notification-time .time {
+    @apply inline;
+  }
+
+  .notification .notification-time .time {
+    line-height: 16px;
+    font-size: 11px;
+    margin-inline-start: 5px;
+    margin-inline-end: 10px;
+    @apply text-textmuted;
+  }
+}
+
+.timeline-steps {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 5px;
+  row-gap: 1.5rem;
+}
+
+.timeline-steps .timeline-step {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin: 1rem
+}
+
+@media (min-width:576px) {
+  .timeline-steps .timeline-step:not(:last-child):after {
+     @apply content-[""] block w-[6.46rem] absolute border-t-defaultborder border-t border-dashed top-1 start-[7.5rem];
+  }
+
+  .timeline-steps .timeline-step:not(:first-child):before {
+    @apply content-[""] block w-[6.8125rem] absolute border-t-defaultborder border-t border-dashed top-1 end-[7.5rem];
+  }
+}
+
+.timeline-steps .timeline-content {
+  @apply w-52 text-center;
+}
+
+.timeline-steps .timeline-content .inner-circle {
+  @apply h-2 w-2 inline-flex items-center justify-center rounded-3xl;
+
+  &:before {
+    @apply content-[""] inline-block h-8 w-8 min-w-[2rem] rounded-[6.25rem];
+  }
+
+  &.primary {
+    @apply bg-primary;
+
+    &:before {
+      @apply border border-primary/50 border-dashed;
+    }
+  }
+
+  &.success {
+    @apply bg-success;
+
+    &:before {
+      @apply border border-success/50 border-dashed;
+    }
+  }
+
+  &.warning {
+    @apply bg-warning;
+
+    &:before {
+      @apply border border-warning/50 border-dashed;
+    }
+  }
+
+  &.info {
+    @apply bg-info;
+
+    &:before {
+      @apply border border-info/50 border-dashed;
+    }
+  }
+
+  &.danger {
+    @apply bg-danger;
+
+    &:before {
+      @apply border border-danger/50 border-dashed;
+    }
+  }
+
+  &.secondary {
+    @apply bg-secondary;
+
+    &:before {
+      @apply border border-secondary/50 border-dashed;
+    }
+  }
+}
+
+.timeline-date_time-container {
+  @apply absolute -top-12 start-11;
+}
+
+ul.timeline-list-1 {
+  @apply relative mb-0;
+
+  &:before {
+    @apply content-[""] absolute w-px h-[90%] top-0 start-5 border border-dashed border-defaultborder;
+  }
+
+  li {
+    @apply mb-6 ps-[3.5rem] relative;
+
+    &:last-child {
+      @apply mb-0;
+    }
+
+    &:before {
+      @apply content-[""] absolute w-10 h-10 flex items-center justify-center text-lg text-white rounded-[50%] start-0;
+    }
+
+    &:nth-child(1):before {
+      @apply bg-primary content-["\eed4"] font-[remixicon];
+    }
+
+    &:nth-child(2):before {
+      @apply bg-success content-["\efe0"] font-[remixicon];
+    }
+
+    &:nth-child(3):before {
+      @apply bg-warning content-["\ed54"] font-[remixicon];
+    }
+
+    &:nth-child(4):before {
+      @apply bg-info content-["\ef44"] font-[remixicon];
+    }
+
+    &:nth-child(5):before {
+      @apply bg-danger content-["\ea92"] font-[remixicon];
+    }
+
+    &:nth-child(6):before {
+      @apply bg-tealmain content-["\f439"] font-[remixicon];
+    }
+  }
+}
+
+ul.timeline-list-2 {
+  @apply mb-0 relative;
+
+  &:before {
+    @apply content-[""] absolute w-px h-full start-1 top-0 border-s border-dashed border-defaultborder;
+  }
+
+  li {
+   @apply relative mb-[1.39rem] ps-8;
+
+    &:last-child {
+      @apply mb-0;
+    }
+
+    &:before {
+       @apply content-[""] absolute w-3 h-3 rounded-[50%] border-2 border-solid border-defaultborder -start-[1px] bg-customwhite;
+
+    }
+  }
+}
+
+ul.timeline-list-3 {
+ @apply mb-0;
+
+  li {
+    @apply mb-[1.6rem] ps-7 relative;
+
+    &:last-child {
+     @apply mb-0;
+    }
+
+    &::before {
+      @apply content-[""] absolute w-2.5 h-2.5 rounded-[50%] start-0 top-2;
+    }
+
+    &::after {
+      @apply content-[""] absolute h-full w-px start-1 top-[22px];
+    }
+
+    &:last-child {
+      &::after {
+        @apply hidden;
+      }
+    }
+
+    &:nth-child(1) {
+      &::before {
+        @apply bg-primary shadow-[0px_0px_0px_3px_primary/20];
+      }
+
+      &::after {
+        @apply border-s-primary/20 border-s border-dashed;
+      }
+    }
+
+    &:nth-child(2) {
+      &::before {
+        @apply bg-success shadow-[0px_0px_0px_3px_success/20];
+      }
+
+      &::after {
+        @apply border-s-success/20 border-s border-dashed;
+      }
+    }
+
+    &:nth-child(3) {
+      &::before {
+        @apply bg-warning shadow-[0px_0px_0px_3px_warning/20];
+      }
+
+      &::after {
+        @apply border-s-warning/20 border-s border-dashed;
+      }
+    }
+
+    &:nth-child(4) {
+      &::before {
+        @apply bg-secondary shadow-[0px_0px_0px_3px_secondary/20];
+      }
+
+      &::after {
+        @apply border-s-secondary/20 border-s border-dashed;
+      }
+    }
+
+    &:nth-child(5) {
+      &::before {
+        @apply bg-info shadow-[0px_0px_0px_3px_info/20];
+      }
+
+      &::after {
+        @apply border-s-info/20 border-s border-dashed;
+      }
+    }
+
+    &:nth-child(6) {
+      &::before {
+        @apply bg-danger shadow-[0_0_0_3px_danger/20];
+      }
+
+      &::after {
+        @apply border-s-danger/20 border-s border-dashed;
+      }
+    }
+
+    &:nth-child(7) {
+      &::before {
+        @apply bg-tealmain shadow-[0px_0px_0px_3px_tealmain/20];
+      }
+
+      &::after {
+        @apply border-s-tealmain/20 border-s border-dashed;
+      }
+    }
+
+    &:nth-child(8) {
+      &::before {
+        @apply bg-orangemain shadow-[0px_0px_0px_3px_orangemain/20];
+      }
+
+      &::after {
+        @apply border-s-orangemain/20 border-s border-dashed;
+      }
+    }
+
+    &:nth-child(9) {
+      &::before {
+        @apply bg-purplemain shadow-[0px_0px_0px_3px_purplemain/20];
+      }
+
+      &::after {
+        @apply border-s-purplemain/20 border-s border-dashed;
+      }
+    }
+  }
+}
+
+/* End:: Timeline */

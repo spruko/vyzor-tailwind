@@ -1,0 +1,516 @@
+@SPK@include("partials/mainhead.html")
+
+<link rel="stylesheet" href="../assets/libs/swiper/swiper-bundle.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Candidate Details</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Dashboards</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Jobs</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Candidate Details</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-2 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-9 xl:col-span-8 col-span-12">
+                        <div class="box">
+                            <div class="box-body">
+                                <div class="flex items-center flex-wrap justify-between gap-2">
+                                    <div class="flex flex-wrap gap-2 w-75">
+                                        <div>
+                                            <span class="avatar avatar-xxl">
+                                                <img src="../assets/images/faces/13.jpg" class="img-fluid" alt="">
+                                            </span>
+                                        </div>    
+                                        <div class="ms-3 w-75">
+                                            <h4 class="font-medium mb-0 flex items-center gap-2">
+                                                <a href="javascript:void(0);" class="leading-none">Jhon Doe</a>
+                                                <span class="text-success text-[13px] leading-none"><i class="ti ti-star-filled me-1 text-warning"></i>4.5</span>
+                                            </h4>
+                                            <div class="my-1">
+                                                <a href="javascript:void(0);" class="font-medium"><i class="bi bi-briefcase me-1 align-middle"></i> Software Engineer</a>
+                                            </div>
+                                            <div class="popular-tags">
+                                                <a href="javascript:void(0);" class="badge rounded-pill bg-info-transparent"><i class="bi bi-moon-stars me-1"></i>Full Time</a>
+                                                <a href="javascript:void(0);" class="badge rounded-pill bg-danger-transparent"><i class="bi bi-clock me-1"></i> Immediate Joinee</a>
+                                            </div>
+                                            <div class="grid grid-cols-12 gap-x-6 mt-3 gy-2">
+                                                <div class="xl:col-span-6">
+                                                    <div><i class="bi bi-geo-alt me-2"></i>Hyderabad, India</div>
+                                                </div>
+                                                <div class="xl:col-span-6">
+                                                    <div><i class="bi bi-briefcase me-2"></i>6 Years Experience</div>
+                                                </div>
+                                                <div class="xl:col-span-6">
+                                                    <div>
+                                                        <i class="bi bi-coin me-2"></i>Package (Yearly) : $80,000 - $100,000
+                                                    </div>
+                                                </div>
+                                                <div class="xl:col-span-6">
+                                                    <i class="bi bi-mortarboard me-2"></i>B.Sc. in Computer Science
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="ti-btn-list">
+                                        <a href="javascript:void(0);" class="ti-btn ti-btn-primary"><i class="bi bi-download me-1"></i> Download CV</a>
+                                        <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-primary-light ti-btn-wave">
+                                            <i class="ri-heart-line text-[13px]"></i>
+                                        </a>
+                                        <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-primary-light ti-btn-wave">
+                                            <i class="ri-share-line"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body !p-0">
+                                <ul class="ti-list-group ti-list-group-flush">
+                                    <li class="ti-list-group-item">
+                                        <h6 class="font-semibold mb-3">About</h6>
+                                        <div>
+                                            <p class="text-textmuted">Hi, I'm John Doe, a passionate Software Engineer with over 8 years of experience in developing full-stack applications. My expertise lies in JavaScript, Node.js, and React, which I’ve used to build scalable web applications and optimize performance across various platforms. I am a problem-solver at heart, and I love tackling complex challenges while ensuring my code is clean and efficient.</p>
+                                            <p class="text-textmuted">I believe in continuous learning and always strive to stay updated with the latest technologies in the industry. I am well-versed in both front-end and back-end development, allowing me to contribute to all phases of software development. I’m also passionate about working in agile environments, collaborating with cross-functional teams to meet project goals and deadlines.</p>
+                                            <p class="mb-0 text-textmuted">When I’m not coding, you’ll find me mentoring junior developers, where I share my knowledge and help others grow in their careers. I’m always looking for new opportunities to push the boundaries of technology and contribute to innovative projects. I thrive in a team-oriented environment and am excited to collaborate with others to create impactful solutions.</p>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <h6 class="font-semibold mb-3">Projects</h6>
+                                        <div class="grid grid-cols-12 gap-x-6">
+                                            <div class="xl:col-span-6">
+                                                <div class="box">
+                                                    <div class="box-body">
+                                                        <div class="flex items-start gap-3 mb-4 flex-wrap">
+                                                            <div>
+                                                                <span class="avatar avatar-lg avatar-rounded bg-light">
+                                                                    <img src="../assets/images/company-logos/1.png" alt="">
+                                                                </span>
+                                                            </div>
+                                                            <div class="flex-grow-1 w-50">
+                                                                <a href="javascript:void(0);" class="font-semibold text-[14px] block truncate project-list-title">Weather Forecast Web App</a>
+                                                                <span class="block text-textmuted text-[13px]">A weather forecasting application using React and OpenWeatherMap API.</span>
+                                                            </div>
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-primary-light"><i class="ti ti-eye me-1 align-middle"></i>View</a>
+                                                        </div>
+                                                        <div class="flex items-center flex-wrap justify-between">
+                                                            <div>
+                                                                <span class="text-textmuted text-[11px] block">Assigned Date :</span>
+                                                                <span class="font-semibold block">January 10, 2025</span>
+                                                            </div>
+                                                            <div>
+                                                                <span class="text-textmuted text-[11px] block">Status :</span>
+                                                                <span class="badge bg-success-transparent">Completed</span>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="text-textmuted text-[11px] block">Due Date :</span>
+                                                                <span class="font-semibold block">June 15, 2025</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="xl:col-span-6">
+                                                <div class="box">
+                                                    <div class="box-body">
+                                                        <div class="flex items-start gap-3 mb-4 flex-wrap">
+                                                            <div>
+                                                                <span class="avatar avatar-lg avatar-rounded bg-light">
+                                                                    <img src="../assets/images/company-logos/10.png" alt="">
+                                                                </span>
+                                                            </div>
+                                                            <div class="flex-grow-1 w-50">
+                                                                <a href="javascript:void(0);" class="font-semibold text-[14px] block truncate project-list-title">E-Commerce Website</a>
+                                                                <span class="block text-textmuted text-[13px]">Developed a full-stack e-commerce site using Node.js and MongoDB.</span>
+                                                            </div>
+                                                            <a href="javascript:void(0);" class="ti-btn ti-btn-primary-light"><i class="ti ti-eye me-1 align-middle"></i>View</a>
+                                                        </div>
+                                                        <div class="flex items-center flex-wrap justify-between">
+                                                            <div>
+                                                                <span class="text-textmuted text-[11px] block">Assigned Date :</span>
+                                                                <span class="font-semibold block">March 1, 2025</span>
+                                                            </div>
+                                                            <div>
+                                                                <span class="text-textmuted text-[11px] block">Status :</span>
+                                                                <span class="badge bg-success-transparent">Completed</span>
+                                                            </div>
+                                                            <div class="text-end">
+                                                                <span class="text-textmuted text-[11px] block">Due Date :</span>
+                                                                <span class="font-semibold block">September 30, 2025</span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <div class="grid grid-cols-12 gap-x-6 gy-3">
+                                            <div class="xl:col-span-6">
+                                                <h6 class="font-semibold mb-3">
+                                                    Certifications
+                                                </h6>   
+                                                <ul class="ti-list-group">
+                                                    <li class="ti-list-group-item">
+                                                        <div class="flex items-center gap-3 flex-wrap">
+                                                            <div class="font-medium">Certified JavaScript Developer</div>
+                                                            <div>-</div>
+                                                            <div>Code Academy</div>
+                                                            <div>-</div>
+                                                            <div>2015</div>
+                                                        </div>
+                                                    </li>
+                                                    <li class="ti-list-group-item">
+                                                        <div class="flex items-center gap-3 flex-wrap">
+                                                            <div class="font-medium">Certified Scrum Master</div>
+                                                            <div>-</div>
+                                                            <div>Scrum Alliance</div>
+                                                            <div>-</div>
+                                                            <div>2017</div>
+                                                        </div>
+                                                    </li>
+                                                    <li class="ti-list-group-item">
+                                                        <div class="flex items-center gap-3 flex-wrap">
+                                                            <div class="font-medium">Certified Full-Stack Web Developer</div>
+                                                            <div>-</div>
+                                                            <div>Code Academy</div>
+                                                            <div>-</div>
+                                                            <div>2023</div>
+                                                        </div>
+                                                    </li>
+                                                    <li class="ti-list-group-item">
+                                                        <div class="flex items-center gap-3 flex-wrap">
+                                                            <div class="font-medium">AWS Certified Solutions Architect</div>
+                                                            <div>-</div>
+                                                            <div>Web Services (AWS)</div>
+                                                            <div>-</div>
+                                                            <div>2024</div>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                            <div class="xl:col-span-6">
+                                                <h6 class="font-semibold mb-3">
+                                                    Job Preferences
+                                                </h6>   
+                                                <ul class="ti-list-group">
+                                                    <li class="ti-list-group-item">
+                                                        <div class="flex items-center gap-3 flex-wrap">
+                                                            <div class="font-medium">Preferred Job Type:</div>
+                                                            <div>Full-Time</div>
+                                                        </div>
+                                                    </li>
+                                                    <li class="ti-list-group-item">
+                                                        <div class="flex items-center gap-3 flex-wrap">
+                                                            <div class="font-medium">Preferred Salary:</div>
+                                                            <div>$80,000 - $100,000 per year</div>
+                                                        </div>
+                                                    </li>
+                                                    <li class="ti-list-group-item">
+                                                        <div class="flex items-center gap-3 flex-wrap">
+                                                            <div class="font-medium">Availability:</div>
+                                                            <div>Immediate</div>
+                                                        </div>
+                                                    </li>
+                                                    <li class="ti-list-group-item">
+                                                        <div class="flex items-center gap-3 flex-wrap">
+                                                            <div class="font-medium">Preferred Location:</div>
+                                                            <div>Remote or New York</div>
+                                                        </div>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Experience Overview                                     
+                                </div>
+                            </div>
+                            <div class="box-body !p-0 candidate-edu-timeline">
+                                <div class="p-4 border-bottom border-defaultborder">
+                                    <div class="flex items-start gap-3 flex-wrap sm:flex-nowrap">
+                                        <div>
+                                            <span class="avatar avatar-xl bg-light">
+                                                <img src="../assets/images/company-logos/10.png" alt="">
+                                            </span>
+                                        </div>
+                                        <div>
+                                            <span class="block font-medium text-[14px] mb-1">Software Engineer (June 2014 - Present)</span>
+                                            <div class="flex gap-2 mb-3 flex-wrap">
+                                                <span class="block">Tech Innovations Inc.</span>
+                                                <div class="mb-0 text-[13px] text-textmuted"><i class="bi bi-geo-alt me-1 align-middle"></i>New York, USA</div>
+                                            </div>
+                                            <div class="font-semibold mb-2">Key Responsibilities :</div>
+                                            <ol class="ti-list-group !border-0 list-bullets">
+                                                <li class="border-0 py-1">Develop and maintain web applications.</li>
+                                                <li class="border-0 py-1">Collaborate with cross-functional teams.</li> 
+                                                <li class="border-0 py-1">Write clean and scalable code using JavaScript, React, and Node.js.</li> 
+                                            </ol>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="p-4">
+                                    <div class="flex items-start gap-3 flex-wrap sm:flex-nowrap">
+                                        <div>
+                                            <span class="avatar avatar-xl bg-light">
+                                                <img src="../assets/images/company-logos/4.png" alt="">
+                                            </span>
+                                        </div>
+                                        <div>
+                                            <div class="font-medium text-[14px] mb-1">Junior Developer (May 2012 - May 2014)</div>
+                                            <div class="flex gap-2 mb-3 flex-wrap">
+                                                <div>CodeLabs Pvt Ltd.</div>
+                                                <div class="mb-0 text-[13px] text-textmuted"><i class="bi bi-geo-alt me-1"></i>San Francisco, USA</div>
+                                            </div>
+                                            <div class="font-medium mb-2">Key Responsibilities :</div>
+                                            <ol class="ti-list-group !border-0 list-bullets">
+                                                <li class="border-0 py-1">Assisted in designing and developing software solutions.</li>
+                                                <li class="border-0 py-1">Wrote unit tests and ensured software stability.</li> 
+                                                <li class="border-0 py-1">Supported senior developers in various projects.</li> 
+                                            </ol>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>     
+                    </div>
+                    <div class="2xl:col-span-3 xl:col-span-4 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Personal Information
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <ul class="ti-list-unstyled candidate-personal-info-list">
+                                    <li>
+                                        <div class="flex items-start gap-2 justify-between">
+                                            <span class="block text-textmuted items-center"><i class="ti ti-mail me-2 align-middle text-[16px]"></i>Email</span>
+                                            <span class="font-medium block text-end truncate">johndoe@example.com
+                                            </span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-start gap-2 justify-between">
+                                            <span class="block text-textmuted items-center"><i class="ti ti-phone me-2 align-middle text-[16px]"></i>Phone</span>
+                                            <span class="font-medium block text-end">+1 234 567 8901
+                                            </span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-start gap-2 justify-between">
+                                            <span class="block text-textmuted items-center"><i class="ti ti-gender-female me-2 align-middle text-[16px]"></i>Gender</span>
+                                            <span class="font-medium block text-end">Male
+                                            </span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-start gap-2 justify-between">
+                                            <span class="block text-textmuted items-center"><i class="ti ti-cake me-2 align-middle text-[16px]"></i>Date of Birth</span>
+                                            <span class="font-medium block text-end">January 15, 1990</span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-start gap-2 justify-between">
+                                            <span class="block text-textmuted items-center"><i class="ti ti-flag me-2 align-middle text-[16px]"></i>Nationality</span>
+                                            <span class="font-medium block text-end">American
+                                            </span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-start gap-2 justify-between">
+                                            <span class="block text-textmuted items-center"><i class="ti ti-language me-2 align-middle text-[16px]"></i>Languages Known</span>
+                                            <span class="font-medium block text-end">English, Spanish
+                                            </span>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-start gap-2 justify-between">
+                                            <span class="block text-textmuted items-center personal-info-type"><i class="ti ti-map-pin me-2 align-middle text-[16px]"></i>Address</span>
+                                            <span class="font-medium block text-end">1234 Elm Street,New York,10001,United States
+                                            </span>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Skills
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <ul class="list-unstyled job-candidate-skills-list">
+                                    <li>
+                                        <div class="flex items-center justify-between mb-1">
+                                            <span class="block">
+                                                JavaScript
+                                            </span>
+                                            <span class="block font-medium">80%</span>
+                                        </div>
+                                        <div class="progress progress-xs progress-animate" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar progress-bar-striped" style="width: 80%">
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between mb-1">
+                                            <span class="block">
+                                                Python
+                                            </span>
+                                            <span class="block font-medium">64%</span>
+                                        </div>
+                                        <div class="progress progress-xs progress-animate" role="progressbar" aria-valuenow="64" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar bg-warning progress-bar-striped" style="width: 64%">
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between mb-1">
+                                            <span class="block">
+                                                React
+                                            </span>
+                                            <span class="block font-medium">53%</span>
+                                        </div>
+                                        <div class="progress progress-xs progress-animate" role="progressbar" aria-valuenow="53" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar bg-success progress-bar-striped" style="width: 53%">
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between mb-1">
+                                            <span class="block">
+                                                Node.js
+                                            </span>
+                                            <span class="block font-medium">90%</span>
+                                        </div>
+                                        <div class="progress progress-xs progress-animate" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar bg-info progress-bar-striped" style="width: 90%">
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between mb-1">
+                                            <span class="block">
+                                                Mongo DB
+                                            </span>
+                                            <span class="block font-medium">35%</span>
+                                        </div>
+                                        <div class="progress progress-xs progress-animate" role="progressbar" aria-valuenow="35" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar bg-danger progress-bar-striped" style="width: 35%">
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <div class="flex items-center justify-between mb-1">
+                                            <span class="block">
+                                                My SQL
+                                            </span>
+                                            <span class="block font-medium">70%</span>
+                                        </div>
+                                        <div class="progress progress-xs progress-animate" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                                            <div class="progress-bar bg-secondary progress-bar-striped" style="width: 70%">
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="box overflow-hidden">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Portfolio
+                                </div>
+                            </div>
+                            <div class="box-body flex flex-wrap gap-2">
+                                <div class="ti-btn-list flex"> 
+                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-secondary ti-btn-icon rounded-full"> 
+                                            <i class="ti ti-brand-dribbble"></i>
+                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top" > Dribbble </span> 
+                                        </button> 
+                                    </div> 
+                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-github ti-btn-icon rounded-full"> 
+                                            <i class="ti ti-brand-github"></i> 
+                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Github </span> 
+                                        </button> 
+                                    </div> 
+                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-primary ti-btn-icon rounded-full"> 
+                                            <i class="ti ti-brand-behance"></i> 
+                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Behance </span> 
+                                        </button> 
+                                    </div> 
+                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-success ti-btn-icon rounded-full"> 
+                                            <i class="ti ti-world"></i> 
+                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Web </span> 
+                                        </button> 
+                                    </div> 
+                                    <div class="hs-tooltip ti-main-tooltip"> 
+                                        <button type="button" class="hs-tooltip-toggle ti-btn ti-btn-danger ti-btn-icon rounded-full"> 
+                                            <i class="ti ti-brand-pinterest"></i> 
+                                            <span class="hs-tooltip-content ti-main-tooltip-content py-1 px-2 !bg-black !text-xs !font-medium !text-white shadow-sm hidden rounded-sm" role="tooltip" data-popper-placement="top"> Pinterest </span> 
+                                        </button> 
+                                    </div> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End::row-2 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    <!-- Swiper JS -->
+    <script src="../assets/libs/swiper/swiper-bundle.min.js"></script>
+
+    <!-- Candidate Details JS -->
+    <script src="../assets/js/job-candidate-details.js"></script>
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

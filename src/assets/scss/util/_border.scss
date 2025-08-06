@@ -1,0 +1,7 @@
+
+/* Start::vr */
+.vr {
+    @apply bg-defaultborder opacity-100 inline-block min-h-4 self-stretch;
+    width: var(--bs-border-width);
+}
+/* End::vr */

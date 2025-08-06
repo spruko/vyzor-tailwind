@@ -1,0 +1,103 @@
+
+// @import "../../../node_modules/tailwindcss/index.css";
+// @import "../../../node_modules/tailwindcss/theme.css";
+
+// :root {
+// 	--color-bodybg: #f8f9fd;
+// 	--color-primary: #985ffd;
+// 	--color-secondary: #ff49cd;
+// 	--color-warning: #fdaf22;
+// 	--color-info: #00c9ff;
+// 	--color-success: #32d484;
+// 	--color-danger: #ff6757;
+// 	--color-light: #faf8fd;
+// 	--color-dark:#0a0a0a;
+// 	--color-defaulttextcolor: #011a42;
+// 	--color-defaultborder: #e2e8ee;
+// 	--color-defaultbackground: #f9f7fc;
+// 	--color-menubg: #fff;
+// 	--color-menuprimecolor: #302d36;
+// 	--color-menuiconcolor: #6c7e96;
+// 	--color-headericoncolor: #6c7e96;
+// 	--color-menubordercolor: #e2e8ee;
+// 	--color-headerbg: #fff;
+// 	--color-headerprimecolor: #302d36;
+// 	--color-headerbordercolor: #e2e8ee;
+// 	--color-bootstrapcardborder: #e2e8ee;
+// 	--color-listhoverfocusbg: #f5f6f7;
+// 	--color-textmuted: #5d6576;
+// 	--color-inputborder: #e2e8ee;
+// 	--color-formcontrolbg: #ffffff;
+
+// 	/* Gray set */
+// 	--color-gray-1: #f9fafb;
+// 	--color-gray-2: #f2f4f5;
+// 	--color-gray-3: #e6eaeb;
+// 	--color-gray-4: #dbdfe1;
+// 	--color-gray-5: #949eb7;
+// 	--color-gray-6: #7987a1;
+// 	--color-gray-7: #4d5875;
+// 	--color-gray-8: #383853;
+// 	--color-gray-9: #323251;
+// 	--font-defaultfont: "Space Grotesk", sans-serif;
+// 	--radius-defaultradius: 0.3rem;
+// 	--shadow-boxshadow: 0px .125rem .25rem rgba(0, 0, 0, 0.05);
+// 	--color-orangemain: #fa8128;
+// 	--color-pinkmain: #ff69b4;
+// 	--color-tealmain: #35b5aa;
+// 	--color-purplemain: #be2beb;
+// 	--color-greenmain: #00c9a7;
+// 	--color-redmain: #d03d46;
+// 	--color-bluemain: #0082FF;
+// 	--color-cyanmain: #00D1D1;
+// 	--color-indigomain: #4d5ddb;
+// 	--color-graymain: #8699A3;
+// 	--color-blackmain: #0d0913;
+// 	--color-yellowmain: #fff621;
+// 	/* social icons colors */
+// 	--color-facebook: #316ff6;
+// 	--color-twitter: #14171A;
+// 	--color-github: #333;
+// 	--color-google: #CF4E43;
+// 	--color-youtube: #FF0000;
+// 	--color-telegram: #2AABEE;
+// 	--color-whatsapp: #25D366; 
+// 	--animate-pulsesecondary: pulse-secondary 1s ease-in-out infinite;
+
+// 	@keyframes pulse-secondary {
+// 		0% {
+// 			-moz-box-shadow: 0 0 0 0 rgba(var(--secondary-rgb), 0.4);
+// 			box-shadow: 0 0 0 0 rgba(var(--secondary-rgb), 0.4);
+// 		}
+
+// 		70% {
+// 			-moz-box-shadow: 0 0 0 10px rgba(var(--secondary-rgb), 0);
+// 			box-shadow: 0 0 0 10px rgba(var(--secondary-rgb), 0);
+// 		}
+
+// 		100% {
+// 			-moz-box-shadow: 0 0 0 0 rgba(var(--secondary-rgb), 0);
+// 			box-shadow: 0 0 0 0 rgba(var(--secondary-rgb), 0);
+// 		}
+// 	}
+// }
+
+// /* dark mode */
+// [data-theme-mode="dark"] {
+// 	--color-bodybg: #161623;
+// 	--color-bodybg2: #262634;
+// 	--color-light: #262634;
+// 	--shadow-defaultshadow:"0px .125rem .25rem rgba(255, 255, 25, 0.05)";
+// 	color-scheme: dark;
+
+// 	/* Gray Set */
+// 	--color-gray-1: #110f0f;
+// 	--color-gray-2: #17171c;
+// 	--color-gray-3: #393946;
+// 	--color-gray-4: #505062;
+// 	--color-gray-5: #73738c;
+// 	--color-gray-6: #8f8fa3;
+// 	--color-gray-7: #ababba;
+// 	--color-gray-8: #c7c7d1;
+// 	--color-gray-9: #e3e3e8;
+// }

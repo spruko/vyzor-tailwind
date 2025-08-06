@@ -1,0 +1,175 @@
+@use "variables";
+.file-manager-navigation,
+.file-manager-folders,
+.selected-file-details {
+  @apply bg-customwhite;
+}
+
+.files-main-nav {
+  @apply max-h-[calc(100vh_-_17.5rem)];
+}
+
+@media (min-width: 576px) {
+  .file-manager-navigation {
+    @apply w-[30rem];
+  }
+}
+.file-format-icon svg {
+  @apply w-[2.2rem] h-[2.2rem];
+}
+
+.folder-svg-container svg {
+  @apply w-12 h-12;
+}
+
+.file-details img {
+  @apply w-[150px] h-[150px] bg-light rounded-[50%];
+}
+
+@media (max-width: 1200px) {
+  .selected-file-details.open {
+    @apply w-[19.5rem] absolute block shadow-[0_0.125rem_0_rgba(10,10,10,0.04)] end-0 top-2 border-s border-solid border-defaultborder;
+  }
+}
+
+.file-manager-navigation.close {
+  @apply hidden;
+}
+
+.file-manager-folders.open {
+  @apply block;
+}
+
+@media (max-width: 365px) {
+  .file-manager-container .file-folders-container {
+    @apply max-h-[calc(100vh_-_12.9rem)];
+  }
+}
+
+ul.files-main-nav {
+  @apply mb-0;
+
+  li {
+    @apply py-2 px-3 rounded-defaultradius mb-1;
+    svg {
+      @apply w-5 h-5;
+    }
+    i {
+      @apply text-xl;
+    }
+    svg,i {
+      @apply text-textmuted fill-textmuted;
+    }
+    &.active,&:hover {
+      svg,i {
+        @apply text-primary fill-primary;
+      }
+    }
+    &:last-child {
+      @apply mb-0;
+    }
+
+    div {
+      @apply text-textmuted;
+    }
+
+    &:hover {
+      div {
+        @apply text-primary;
+      }
+    }
+
+    &.active {
+      @apply bg-primary/10;
+
+      div {
+        @apply text-primary;
+      }
+    }
+
+    div.filemanager-upgrade-storage {
+      @apply w-[235px] h-auto bg-light border-2 border-dashed border-defaultborder rounded-defaultradius text-center text-defaulttextcolor p-4;
+
+      img {
+        @apply w-[150px] h-[150px];
+      }
+    }
+  }
+}
+#file-manager-storage {
+  .apexcharts-pie line, .apexcharts-pie circle {
+    @apply stroke-transparent;
+  }
+  .apexcharts-datalabels-group {
+    .apexcharts-text.apexcharts-datalabel-label {
+      @apply fill-textmuted;
+    }
+  }
+}
+#file-manager-storage {
+  .apexcharts-datalabels-group .apexcharts-text.apexcharts-datalabel-value {
+    @apply fill-defaulttextcolor;
+  }
+}
+.file-important {
+  svg {
+    @apply w-[18px] h-[18px] text-textmuted fill-textmuted cursor-pointer;
+    &:hover {
+      @apply text-warning fill-warning;
+    }
+  }
+  &.true {
+    svg {
+      @apply text-warning fill-warning; 
+    }
+  }
+}
+.box.file-category-card {
+  @apply relative z-[1] border-0;
+  &:before {
+     @apply content-[""] absolute w-full h-full z-[-1] rounded-[0.3rem] start-0 top-0;
+  }
+  &.primary:before {
+    @apply bg-primary/10;
+  }
+  &.info:before {
+     @apply bg-info/10;
+  }
+  &.warning:before {
+     @apply bg-warning/10;
+  }
+  .file-img{
+    svg {
+       @apply w-14 h-14;
+    }
+  }
+} 
+.file-icons {
+  @apply relative z-[2];
+}
+ul.files-media-list {
+  @apply mb-0;
+  li {
+   @apply mb-4;
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}
+.file-manager-upgrade-img {
+  img {
+    @apply max-h-[150px];
+  }
+}
+ul.file-manager-activity-list {
+  @apply mb-0 relative;
+  &:before {
+    @apply content-[""] absolute w-[0.0938rem] h-full bg-defaultborder top-0 start-5;
+  }
+  li {
+    @apply mb-[1.2rem];
+    &:last-child {
+      @apply mb-0;
+    }
+  }
+}

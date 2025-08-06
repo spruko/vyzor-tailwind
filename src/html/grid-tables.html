@@ -1,0 +1,194 @@
+@SPK@include("partials/mainhead.html")
+
+<link rel="stylesheet" href="../assets/libs/gridjs/theme/mermaid.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Grid Js</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Tables</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Grid Js</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!--Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Basic Table
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="grid-example1"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+                <!--Start:: row-2 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Table With Pagination
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="grid-pagination"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-2 -->
+                
+                <!--Start:: row-3 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Table With Search
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="grid-search"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End:: row-3 -->
+
+                <!--Start:: row-4 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Table Sorting
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="grid-sorting"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End:: row-4 -->
+
+                <!--Start:: row-5 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Table Loading
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="grid-loading"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End:: row-5 -->
+
+                <!--Start:: row-6 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Wide Table 
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="grid-wide"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End:: row-6 -->
+
+                <!--Start:: row-7 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Fixed Header
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="grid-header-fixed"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End:: row-7 -->
+
+                <!--    Start:: row-8 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Hidden Columns
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                <div id="grid-hidden-column"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-8 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Grid JS -->
+    <script src="../assets/libs/gridjs/gridjs.umd.js"></script>
+
+    <!-- Internal Grid JS -->
+    <script src="../assets/js/grid.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

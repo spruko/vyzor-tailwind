@@ -1,0 +1,241 @@
+@use "variables";
+[data-vertical-style="detached"] {
+  @media (min-width: 1600px) {
+    &[data-width="default"] {
+      .page {
+        @apply w-[95%] my-0 mx-auto ps-[10.25rem];
+      }
+      .main-content {
+        @apply pt-0 pe-40 pb-0 ps-3;
+      }
+      &[dir="rtl"] {
+        .main-content {
+          @apply pt-0 pe-3 pb-0 ps-40;
+        }
+      }
+    }
+  }
+  @media (min-width: 992px) {
+    .page {
+      @apply w-[95%] my-0 mx-auto ps-5;
+    }
+    .app-sidebar {
+        @apply rounded-defaultradius border border-menubordercolor bottom-6 h-[90%] top-[calc(64px+0.5rem)];
+      inset-inline-start: inherit;
+      & {
+        @apply before:rounded-sm;
+      }
+
+      .main-sidebar-header {
+        @apply hidden;
+      }
+    }
+    .app-header {
+      .sidemenu-toggle.header-link.animated-arrow.hor-toggle.horizontal-navtoggle {
+        @apply ms-5;
+      }
+    }
+
+    .main-sidebar {
+      @apply h-full mt-0 shadow-none;
+    }
+
+    .app-content {
+      @apply ms-64 relative;
+    }
+
+    &[data-page-style="classic"] {
+      .app-sidebar {
+        @apply border border-menubordercolor;
+      }
+    }
+
+    &[data-theme-mode="light"] {
+      &[data-header-styles="dark"] {
+        .horizontal-logo {
+          .header-logo {
+            .desktop-logo,
+            .toggle-logo,
+            .toggle-dark {
+              @apply hidden;
+            }
+
+            .desktop-dark {
+              display: block;
+            }
+          }
+        }
+      }
+
+      &[data-header-styles="color"],
+      &[data-header-styles="gradient"] {
+        .horizontal-logo {
+          .header-logo {
+            .desktop-logo,
+            .toggle-logo,
+            .toggle-dark {
+              @apply hidden;
+            }
+
+            .desktop-dark {
+              display: block;
+            }
+          }
+        }
+      }
+    }
+
+    &[data-theme-mode="dark"] {
+      .horizontal-logo {
+        .header-logo {
+          .desktop-logo,
+          .toggle-logo,
+          .toggle-dark {
+            @apply hidden;
+          }
+
+          .desktop-dark {
+            display: block;
+          }
+        }
+      }
+
+      &[data-header-styles="light"] {
+        .horizontal-logo {
+          .header-logo {
+            .desktop-dark,
+            .toggle-logo,
+            .toggle-dark {
+              @apply hidden;
+            }
+
+            .desktop-logo {
+              display: block;
+            }
+          }
+        }
+      }
+    }
+
+    &[data-toggled="detached-close"] {
+      &:not([data-icon-overlay="open"]) {
+        .app-sidebar {
+          @apply w-20;
+
+          .side-menu__label,
+          .side-menu__angle,
+          .category-name,
+          .slide-menu,
+          .side-menu__item .badge {
+           @apply hidden;
+          }
+          .main-menu{
+            @apply px-2;
+          }
+          .slide {
+            @apply p-0;
+          }
+          .side-menu__item {
+            @apply justify-center;
+
+            .side-menu__icon {
+              @apply me-0;
+            }
+          }
+
+          .slide__category {
+            @apply relative py-[1.2rem] px-[1.65rem];
+            &:before{
+                @apply text-menuprimecolor content-["\f3c2"] font-[remixicon] absolute text-[8px] opacity-[1] start-7 end-0 top-4 bottom-[0];
+            }
+          }
+        }
+      }
+
+      .app-content {
+        @apply ms-20 relative;
+      }
+
+      &[data-icon-overlay="open"] {
+        .app-sidebar {
+            @apply w-3xs;
+
+          .main-sidebar-header {
+            @apply w-3xs;
+
+            .header-logo {
+              .desktop-logo {
+                @apply block;
+              }
+
+              .desktop-dark,
+              .toggle-logo,
+              .toggle-dark {
+                @apply hidden;
+              }
+            }
+          }
+
+          .side-menu__item {
+            @apply justify-self-start;
+          }
+
+          .side-menu__icon {
+            @apply me-2.5;
+          }
+
+          .slide__category {
+            @apply py-3 px-[1.65rem];
+
+            & {
+             @apply before:hidden;
+            }
+          }
+        }
+      }
+    }
+
+    .app-header {
+      @apply ps-0;
+
+      .main-header-container {
+        @apply w-[94%];
+      }
+
+      .horizontal-logo {
+        @apply py-4 px-0 block;
+
+        img {
+          @apply h-6 leading-6;
+        }
+
+        .desktop-logo {
+          @apply block;
+        
+
+        .desktop-dark,
+        .toggle-logo,
+        .toggle-dark {
+          @apply hidden;
+        }
+      }
+    }
+
+    .footer {
+      @apply shadow-none bg-transparent border-t-0;
+    }
+
+    &[data-menu-styles="dark"] {
+      &[data-bg-img="bgimg3"],
+      &[data-bg-img="bgimg1"],
+      &[data-bg-img="bgimg2"],
+      &[data-bg-img="bgimg4"],
+      &[data-bg-img="bgimg5"] {
+        .app-sidebar {
+          @apply before:rounded-t-sm;
+        }
+      }
+    }
+  }
+}
+}

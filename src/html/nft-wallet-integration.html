@@ -1,0 +1,258 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Wallet Integration</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Dashboards</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">NFT</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Wallet Integration</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-3 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-header">
+                                <div class="box-title">
+                                    Choose Network
+                                </div>
+                            </div>
+                            <div class="box-body !p-0">
+                                <ul class="ti-list-group ti-list-group-flush nft-list">
+                                    <li class="ti-list-group-item">
+                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                        <div class="flex items-center gap-2">
+                                            <div>
+                                                <span class="avatar avatar-rounded avatar-sm bg-light p-1">
+                                                    <img src="../assets/images/nft-images/34.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="text-[14px] font-medium">Etherium</div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                        <div class="flex items-center gap-2">
+                                            <div>
+                                                <span class="avatar avatar-rounded avatar-sm bg-light p-1">
+                                                    <img src="../assets/images/nft-images/33.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="text-[14px] font-medium">Binance</div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                        <div class="flex items-center gap-2">
+                                            <div>
+                                                <span class="avatar avatar-rounded avatar-sm bg-light p-1">
+                                                    <img src="../assets/images/nft-images/32.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="text-[14px] font-medium">Solana</div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                        <div class="flex items-center gap-2">
+                                            <div>
+                                                <span class="avatar avatar-rounded avatar-sm bg-light p-1">
+                                                    <img src="../assets/images/nft-images/28.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="text-[14px] font-medium">Tezos</div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                        <div class="flex items-center gap-2">
+                                            <div>
+                                                <span class="avatar avatar-rounded avatar-sm bg-light p-1">
+                                                    <img src="../assets/images/nft-images/30.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="text-[14px] font-medium">Avalanche</div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="javascript:void(0);" class="stretched-link"></a>
+                                        <div class="flex items-center gap-2">
+                                            <div>
+                                                <span class="avatar avatar-rounded avatar-sm bg-light p-1">
+                                                    <img src="../assets/images/nft-images/29.png" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="text-[14px] font-medium">Cardano</div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="xl:col-span-9 col-span-12">
+                        <div class="box">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Choose Wallet
+                                </div>
+                                <div>
+                                    <button class="ti-btn ti-btn-secondary ti-btn-wave">Add New Wallet</button>
+                                </div>
+                            </div>
+                            <div class="box-body !p-4">
+                                <div class="grid grid-cols-12 gap-x-6 justify-center">
+                                    <div class="2xl:col-span-3">
+                                        <div class="box nft-wallet active">
+                                            <div class="box-body !p-3">
+                                                <a href="javascript:void(0);" class="stretched-link"></a>
+                                                <div class="flex items-center justify-center gap-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-rounded p-2 bg-light">
+                                                            <img src="../assets/images/nft-images/22.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="font-medium mb-0">MetaMask</h6>  
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3">
+                                        <div class="box nft-wallet">
+                                            <div class="box-body !p-3">
+                                                <a href="javascript:void(0);" class="stretched-link"></a>
+                                                <div class="flex items-center justify-center gap-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-rounded p-2 bg-light">
+                                                            <img src="../assets/images/nft-images/23.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="font-medium mb-0">Enjin Wallet</h6>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3">
+                                        <div class="box nft-wallet">
+                                            <div class="box-body !p-3">
+                                                <a href="javascript:void(0);" class="stretched-link"></a>
+                                                <div class="flex items-center justify-center gap-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-rounded bg-light">
+                                                            <img src="../assets/images/nft-images/20.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="font-medium mb-0">Trust Wallet</h6>  
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3">
+                                        <div class="box nft-wallet">
+                                            <div class="box-body !p-3">
+                                                <a href="javascript:void(0);" class="stretched-link"></a>
+                                                <div class="flex items-center justify-center gap-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-rounded bg-light p-2">
+                                                            <img src="../assets/images/nft-images/24.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="font-medium mb-0">Coinbase Wallet</h6>  
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3">
+                                        <div class="box nft-wallet">
+                                            <div class="box-body !p-3">
+                                                <a href="javascript:void(0);" class="stretched-link"></a>
+                                                <div class="flex items-center justify-center gap-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-rounded bg-light p-2">
+                                                            <img src="../assets/images/nft-images/19.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="font-medium mb-0">Lido</h6>  
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="2xl:col-span-3">
+                                        <div class="box nft-wallet">
+                                            <div class="box-body !p-3">
+                                                <a href="javascript:void(0);" class="stretched-link"></a>
+                                                <div class="flex items-center justify-center gap-3">
+                                                    <div class="leading-none">
+                                                        <span class="avatar avatar-rounded bg-light">
+                                                            <img src="../assets/images/nft-images/27.png" alt="">
+                                                        </span>
+                                                    </div>
+                                                    <div>
+                                                        <h6 class="font-medium mb-0">Huobi Wallet</h6>  
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box-footer">
+                                <div>
+                                    <button class="ti-btn ti-btn-success float-end ti-btn-wave">Connect</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

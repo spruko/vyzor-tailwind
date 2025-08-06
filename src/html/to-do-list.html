@@ -1,0 +1,835 @@
+@SPK@include("partials/mainhead.html")
+
+<link rel="stylesheet" href="../assets/libs/dragula/dragula.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")  
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">To Do List</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Pages</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">To Do List</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                    <!-- Start::row-1 -->
+                    <div class="grid grid-cols-12 gap-x-6">
+                        <div class="xl:col-span-3">
+                            <div class="box">
+                                <div class="box-body !p-0">
+                                    <div class="p-3 task-navigation border-b border-defaultborder border-dashed"> 
+                                        <div class="grid">
+                                            <button class="ti-btn ti-btn-outline-light rounded-pill flex items-center justify-center ti-btn-primary !text-white" data-hs-overlay="#addtask">
+                                                <i class="ri-add-circle-line text-[16px] align-middle me-1"></i>Create New Task
+                                            </button>
+                                        </div>
+                                        <ul class="list-unstyled task-main-nav mb-0 mt-3">
+                                            <li class="px-0 pt-0">
+                                                <span class="text-[11px] text-muted opacity-70 font-medium">Tasks</span>
+                                            </li>
+                                            <li class="active">
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center">
+                                                        <span class="me-2 leading-none todo-menu-icon">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><rect x="40" y="40" width="176" height="176" rx="8" opacity="0.2"/><polyline points="88 136 112 160 168 104" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><rect x="40" y="40" width="176" height="176" rx="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            All Tasks
+                                                        </span>
+                                                        <span class="badge bg-success rounded-pill">55</span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center">
+                                                        <span class="me-2 leading-none todo-menu-icon">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><circle cx="128" cy="96" r="64" opacity="0.2"/><circle cx="128" cy="96" r="64" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M32,216c19.37-33.47,54.55-56,96-56s76.63,22.53,96,56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            Assigned
+                                                        </span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center">
+                                                        <span class="me-2 leading-none todo-menu-icon">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M128,189.09l54.72,33.65a8.4,8.4,0,0,0,12.52-9.17l-14.88-62.79,48.7-42A8.46,8.46,0,0,0,224.27,94L160.36,88.8,135.74,29.2a8.36,8.36,0,0,0-15.48,0L95.64,88.8,31.73,94a8.46,8.46,0,0,0-4.79,14.83l48.7,42L60.76,213.57a8.4,8.4,0,0,0,12.52,9.17Z" opacity="0.2"/><path d="M128,189.09l54.72,33.65a8.4,8.4,0,0,0,12.52-9.17l-14.88-62.79,48.7-42A8.46,8.46,0,0,0,224.27,94L160.36,88.8,135.74,29.2a8.36,8.36,0,0,0-15.48,0L95.64,88.8,31.73,94a8.46,8.46,0,0,0-4.79,14.83l48.7,42L60.76,213.57a8.4,8.4,0,0,0,12.52,9.17Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            Starred
+                                                        </span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center">
+                                                        <span class="me-2 leading-none todo-menu-icon">
+                                                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M200,56V208a8,8,0,0,1-8,8H64a8,8,0,0,1-8-8V56Z" opacity="0.2"/><line x1="216" y1="56" x2="40" y2="56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><line x1="104" y1="104" x2="104" y2="168" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><line x1="152" y1="104" x2="152" y2="168" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M200,56V208a8,8,0,0,1-8,8H64a8,8,0,0,1-8-8V56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M168,56V40a16,16,0,0,0-16-16H104A16,16,0,0,0,88,40V56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            Deleted
+                                                        </span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li class="px-0 pt-2">
+                                                <span class="text-[11px] text-muted opacity-70 font-medium">Categories</span>
+                                            </li>
+                                            <li>
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center flex-wrap">
+                                                        <span class="me-2 leading-none">
+                                                            <i class="ri-circle-fill text-[8px] font-medium text-primary"></i>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            Personal
+                                                        </span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center flex-wrap">
+                                                        <span class="me-2 leading-none">
+                                                            <i class="ri-circle-fill text-[8px] font-medium text-secondary"></i>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            Work
+                                                        </span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center flex-wrap">
+                                                        <span class="me-2 leading-none">
+                                                            <i class="ri-circle-fill text-[8px] font-medium text-warning"></i>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            Health & Fitness
+                                                        </span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li>
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center flex-wrap">
+                                                        <span class="me-2 leading-none">
+                                                            <i class="ri-circle-fill text-[8px] font-medium text-success"></i>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            Daily Goals
+                                                        </span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                            <li> 
+                                                <a href="javascript:void(0);">
+                                                    <div class="flex items-center flex-wrap">
+                                                        <span class="me-2 leading-none">
+                                                            <i class="ri-circle-fill text-[8px] font-medium text-danger"></i>
+                                                        </span>
+                                                        <span class="flex-grow-1 text-nowrap">
+                                                            Financial Management
+                                                        </span>
+                                                    </div>
+                                                </a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="p-3 text-center">
+                                        <img src="../assets/images/media/media-66.png" alt="" class="custom-todo-list">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="xl:col-span-9">
+                           <div class="box">
+                                <div class="box-header justify-between">
+                                    <div> 
+                                        <input class="form-control" type="text" placeholder="Search Here" aria-label=".form-control-sm example"> 
+                                    </div> 
+                                    <div class="flex flex-wrap gap-2"> 
+                                        <div class="ti-dropdown hs-dropdown"> 
+                                            <a href="javascript:void(0);" class="ti-btn ti-btn-primary ti-btn-wave" data-bs-toggle="dropdown" aria-expanded="false"> Sort By<i class="ri-arrow-down-s-line align-middle ms-1 inline-block"></i> 
+                                            </a> 
+                                            <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">New</a></li> 
+                                                <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Popular</a></li> 
+                                                <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Relevant</a></li> 
+                                            </ul> 
+                                        </div> 
+                                    </div>
+                                </div>
+                                <div class="box-body !p-0 position-relative" id="todo-content">
+                                    <div>
+                                        <div class="table-responsive">
+                                            <table class="table text-nowrap ti-custom-table ti-custom-table-head">
+                                                <thead>
+                                                    <tr>
+                                                        <th>
+                                                            <input class="form-check-input check-all" type="checkbox" id="all-tasks" value="" aria-label="...">
+                                                        </th>
+                                                        <th class="todolist-handle-drag">
+    
+                                                        </th>
+                                                        <th scope="col">Task Title</th>
+                                                        <th scope="col">Assigned To</th>
+                                                        <th scope="col">Priority</th>
+                                                        <th scope="col">Due Date</th>
+                                                        <th scope="col">Status</th>
+                                                        <th scope="col">Created On</th>
+                                                        <th scope="col" class="todolist-progress">Progress</th>
+                                                        <th scope="col" class="text-end">Action</th>
+                                                    </tr>
+                                                </thead>
+                                                <tbody id="todo-drag">
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Design Homepage</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/12.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">John Doe</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-danger"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>High</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-10
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-success-transparent">In Progress</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-01
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 40%"></div>
+                                                                </div>
+                                                                <div class="ms-2">40%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Develop Login Page</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/4.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">Jane Smith</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-warning"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Medium</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-15
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-warning-transparent">Pending</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-02
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="20" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 20%"></div>
+                                                                </div>
+                                                                <div class="ms-2">20%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Write Documentation</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/6.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">Sarah Lee</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-success"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Low</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-20
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-primary-transparent">Completed</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-03
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 100%"></div>
+                                                                </div>
+                                                                <div class="ms-2">100%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Test Payment Gateway</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/10.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">Michael Brown</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-danger"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>High</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-18
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-success-transparent">In Progress</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-05
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="40" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 40%"></div>
+                                                                </div>
+                                                                <div class="ms-2">40%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Fix UI Bugs</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/7.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">Emily Clark</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-danger"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>High</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-12
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-warning-transparent">Pending</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-02
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 10%"></div>
+                                                                </div>
+                                                                <div class="ms-2">10%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Update Blog Section</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/11.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">Chris Martin</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-danger"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>High</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-12
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-warning-transparent">Pending</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-02
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="10" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 10%"></div>
+                                                                </div>
+                                                                <div class="ms-2">10%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Set Up Email Campaign</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/5.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">Olivia White</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-warning"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Medium</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-22
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-success-transparent">In Progress</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-03
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 50%"></div>
+                                                                </div>
+                                                                <div class="ms-2">50%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Review SEO Reports</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/15.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">James Brown</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-success"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Low</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-17
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-warning-transparent">Pending</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-01
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 0%"></div>
+                                                                </div>
+                                                                <div class="ms-2">0%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Prepare Client Demo</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/8.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">Sophia Green</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-danger"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>High</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-14
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-success-transparent">In Progress</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-02
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 80%"></div>
+                                                                </div>
+                                                                <div class="ms-2">80%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                    <tr class="todo-box">
+                                                        <td class="task-checkbox"><input class="form-check-input" type="checkbox" value="" aria-label="..."></td>
+                                                        <td>
+                                                            <button class="ti-btn ti-btn-icon ti-btn-sm ti-btn-wave ti-btn-light todo-handle">: :</button>
+                                                        </td>
+                                                        <td>
+                                                            <a href="javascript:void(0);" class="font-medium">Update User Profiles</a>
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center gap-2">
+                                                                <div class="leading-none">
+                                                                    <span class="avatar avatar-xs avatar-rounded">
+                                                                        <img src="../assets/images/faces/16.jpg" alt="">
+                                                                    </span>
+                                                                </div>
+                                                                <div class="font-medium">Noah Wilson</div>
+                                                            </div>
+                                                        </td>
+                                                        <td>
+                                                            <span class="font-medium text-success"><i class="ri-circle-line font-semibold text-[7px] me-2 leading-none align-middle"></i>Low</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-28
+                                                        </td>
+                                                        <td>
+                                                            <span class="badge bg-warning-transparent">Pending</span>
+                                                        </td>
+                                                        <td>
+                                                            2025-03-06
+                                                        </td>
+                                                        <td>
+                                                            <div class="flex items-center">
+                                                                <div class="progress progress-animate progress-xs w-100" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+                                                                    <div class="progress-bar progress-bar-striped progress-bar-animated bg-primary" style="width: 0%"></div>
+                                                                </div>
+                                                                <div class="ms-2">0%</div>
+                                                            </div>
+                                                        </td>
+                                                        <td class="text-end">
+                                                            <div class="ti-dropdown hs-dropdown"> 
+                                                                <a aria-label="anchor" class="ti-btn ti-btn-light ti-btn-icon ti-btn-sm ti-btn-wave" href="javascript:void(0);" data-bs-toggle="dropdown"> 
+                                                                    <i class="ri-more-2-fill text-muted"></i>
+                                                                </a> 
+                                                                <ul class="hs-dropdown-menu ti-dropdown-menu hidden" role="menu"> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-edit-line me-2"></i>Edit</a></li> 
+                                                                    <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);"><i class="ri-delete-bin-5-line me-2"></i>Delete</a></li> 
+                                                                </ul> 
+                                                            </div>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="box-footer border-t-0"> 
+                                    <div class="flex items-center justify-between flex-wrap gap-2"> 
+                                        <div> Showing 10 Entries <i class="bi bi-arrow-right ms-2 font-semibold"></i> </div>
+                                        <div> 
+                                            <nav aria-label="Page navigation" class="pagination-style-4"> 
+                                                <ul class="ti-pagination mb-0"> 
+                                                    <li class="page-item disabled"> <a class="page-link" href="javascript:void(0);"> Prev </a> </li>
+                                                    <li class="page-item active"><a class="page-link" href="javascript:void(0);">1</a></li> 
+                                                    <li class="page-item"><a class="page-link" href="javascript:void(0);">2</a></li> 
+                                                    <li class="page-item"> <a class="page-link text-primary" href="javascript:void(0);"> next </a> </li> 
+                                                </ul> 
+                                            </nav> 
+                                        </div> 
+                                    </div> 
+                                </div>
+                           </div>
+                        </div>
+                    </div>
+                    <!--End::row-1 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        <!-- Start:: Add new task modal -->
+        <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500 modal-lg" id="addtask" tabindex="-1" aria-hidden="true">
+            <div class="hs-overlay-open:mt-7 ti-modal-box max-w-[500px] mx-auto mt-0 ease-out flex items-center min-h-[calc(100%_-_1.75rem_*_2)] lg:!max-w-4xl m-3">
+                <div class="ti-modal-content">
+                    <div class="ti-modal-header">
+                        <h6 class="ti-modal-title" id="mail-ComposeLabel">Create Task</h6>
+                        <button type="button" class="ti-btn-close" data-bs-dismiss="modal"
+                            aria-label="Close"></button>
+                    </div>
+                    <div class="ti-modal-body px-4">
+                        <div class="grid grid-cols-12 gap-x-6 gap-y-2">
+                            <div class="xl:col-span-12">
+                                <label for="task-name" class="form-label">Task Name</label>
+                                <input type="text" class="form-control" id="task-name" placeholder="Task Name">
+                            </div>
+                            <div class="xl:col-span-12">
+                                <label class="form-label">Assigned To</label>
+                                <select class="form-control" name="choices-multiple-remove-button" id="choices-multiple-remove-button" multiple>
+                                    <option value="Choice 1" selected>Angelina May</option>
+                                    <option value="Choice 2">Kiara advain</option>
+                                    <option value="Choice 3">Hercules Jhon</option>
+                                    <option value="Choice 4">Mayor Kim</option>
+                                </select>
+                            </div>
+                            <div class="xl:col-span-6">
+                                <label class="form-label">Assigned Date</label>
+                                <div class="form-group">
+                                    <div class="input-group">
+                                        <div class="input-group-text text-muted"> <i class="ri-calendar-line"></i> </div>
+                                        <input type="text" class="form-control" id="addignedDate" placeholder="Choose date and time">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-6">
+                                <label class="form-label">Target Date</label>
+                                <div class="form-group">
+                                    <div class="input-group">
+                                        <div class="input-group-text text-muted"> <i class="ri-calendar-line"></i> </div>
+                                        <input type="text" class="form-control" id="targetDate" placeholder="Choose date and time">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-6">
+                                <label class="form-label">Status</label>
+                                <select class="form-control" data-trigger name="choices-single-default1" id="choices-single-default1">
+                                    <option value="">Select</option>
+                                    <option value="one">In Progress</option>
+                                    <option value="two">Not Started</option>
+                                    <option value="three">Completed</option>
+                                    <option value="four">Pending</option>
+                                </select>
+                            </div>
+                            <div class="xl:col-span-6">
+                                <label class="form-label">Priority</label>
+                                <select class="form-control" data-trigger name="choices-single-default" id="choices-single-default">
+                                    <option value="">Select</option>
+                                    <option value="Critical">Critical</option>
+                                    <option value="High">High</option>
+                                    <option value="Medium">Medium</option>
+                                    <option value="Low">Low</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ti-modal-footer">
+                        <button type="button" class="ti-btn ti-btn-light hs-dropdown-toggle" data-hs-overlay="addtask">Cancel</button>
+                        <button type="button" class="ti-btn ti-btn-primary">Create</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End:: Add new task modal -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Flatpickr JS -->
+    <script src="../assets/libs/flatpickr/flatpickr.min.js"></script>
+
+    <!-- Dragula JS -->
+    <script src="../assets/libs/dragula/dragula.min.js"></script>
+
+    <!-- Internal To-Do-List JS -->
+    <script src="../assets/js/todolist.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,625 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Projects List</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Apps</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Projects</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Projects List</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-body !p-3">
+                                <div class="flex items-center justify-between flex-wrap gap-3">
+                                    <div class="flex flex-wrap gap-1 project-list-main">
+                                        <a href="projects-create.html" class="ti-btn ti-btn-primary me-2"><i class="ri-add-line me-1 font-medium align-middle"></i>New Project</a>
+                                        <select class="form-control" data-trigger name="choices-single-default" id="choices-single-default">
+                                            <option value="">Sort By</option>
+                                            <option value="Newest">Newest</option>
+                                            <option value="Date Added">Date Added</option>
+                                            <option value="Type">Type</option>
+                                            <option value="A - Z">A - Z</option>
+                                        </select>
+                                    </div>
+                                    <div class="avatar-list-stacked">
+                                        <span class="avatar avatar-sm avatar-rounded">
+                                            <img src="../assets/images/faces/1.jpg" alt="img">
+                                        </span>
+                                        <span class="avatar avatar-sm avatar-rounded">
+                                            <img src="../assets/images/faces/2.jpg" alt="img">
+                                        </span>
+                                        <span class="avatar avatar-sm avatar-rounded">
+                                            <img src="../assets/images/faces/8.jpg" alt="img">
+                                        </span>
+                                        <span class="avatar avatar-sm avatar-rounded">
+                                            <img src="../assets/images/faces/12.jpg" alt="img">
+                                        </span>
+                                        <span class="avatar avatar-sm avatar-rounded">
+                                            <img src="../assets/images/faces/10.jpg" alt="img">
+                                        </span>
+                                        <span class="avatar avatar-sm avatar-rounded">
+                                            <img src="../assets/images/faces/4.jpg" alt="img">
+                                        </span>
+                                        <span class="avatar avatar-sm avatar-rounded">
+                                            <img src="../assets/images/faces/5.jpg" alt="img">
+                                        </span>
+                                        <span class="avatar avatar-sm avatar-rounded">
+                                            <img src="../assets/images/faces/13.jpg" alt="img">
+                                        </span>
+                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                            +8
+                                        </a>
+                                    </div>
+                                    <div class="flex custom-project-list" role="search">
+                                        <input class="form-control me-2" type="search" placeholder="Search Project" aria-label="Search">
+                                        <button class="ti-btn ti-btn-light" type="submit">Search</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End::row-1 -->
+
+                <!-- Start::row-2 -->
+
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-body !p-0">
+                                <div class="table-responsive">
+                                    <table class="table text-nowrap ti-custom-table ti-custom-table-head">
+                                        <thead>
+                                            <tr>
+                                                <th>Project Name</th>
+                                                <th>Client Name</th>
+                                                <th>Start Date</th>
+                                                <th>End Date</th>
+                                                <th>Status</th>
+                                                <th>Budget (USD)</th>
+                                                <th>Assigned Team</th>
+                                                <th>Priority</th>
+                                                <th>Actions</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td>Website Redesign</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/1.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            ABC Corp
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-01-10</td>
+                                                <td>2025-03-15</td>
+                                                <td><span class="badge bg-info-transparent">In Progress</span></td>
+                                                <td>$15,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/2.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/8.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/2.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/10.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +2
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-danger flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>High</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Mobile App</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/2.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            XYZ Ltd
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-02-01</td>
+                                                <td>2025-04-20</td>
+                                                <td><span class="badge bg-success-transparent">Completed</span></td>
+                                                <td>$25,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/12.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/9.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/11.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +4
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-warning flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>Medium</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>E-commerce Platform</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/3.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            FutureTech
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-03-05</td>
+                                                <td>2025-05-30</td>
+                                                <td><span class="badge bg-info-transparent">In Progress</span></td>
+                                                <td>$50,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/5.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/6.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +1
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-danger flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>High</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>CRM System</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/4.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Innovate Solutions
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-01-15</td>
+                                                <td>2025-04-05</td>
+                                                <td><span class="badge bg-warning-transparent">Delayed</span></td>
+                                                <td>$20,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/3.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/9.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/12.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/11.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +2
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-primary flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>Low</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Content Management System</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/5.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            DesignWorks
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-02-20</td>
+                                                <td>2025-05-01</td>
+                                                <td><span class="badge bg-success-transparent">Completed</span></td>
+                                                <td>$18,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/10.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/2.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/1.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +1
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-info flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>Medium</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>Analytics Dashboard</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/6.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            GreenTech
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-03-01</td>
+                                                <td>2025-06-15</td>
+                                                <td><span class="badge bg-info-transparent">In Progress</span></td>
+                                                <td>$30,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/7.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/13.jpg" alt="img">
+                                                        </span>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-danger flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>High</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>AI Integration</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/7.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Tech Innovations
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-03-10</td>
+                                                <td>2025-07-01</td>
+                                                <td><span class="badge bg-light text-default">Not Started</span></td>
+                                                <td>$40,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/5.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/14.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/15.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +2
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-danger flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>High</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>SEO Optimization</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/8.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Creativa Solutions
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-01-25</td>
+                                                <td>2025-03-10</td>
+                                                <td><span class="badge bg-success-transparent">Completed</span></td>
+                                                <td>$8,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/13.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/16.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +2
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-info flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>Medium</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td>HR Management System</td>
+                                                <td>
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/9.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            Innovators Inc
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td>2025-04-01</td>
+                                                <td>2025-07-01</td>
+                                                <td><span class="badge bg-info-transparent">In Progress</span></td>
+                                                <td>$12,000</td>
+                                                <td>
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/1.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/15.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/12.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/8.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +7
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td><span class="text-info flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>Medium</span></td>
+                                                <td>
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                            <tr>
+                                                <td class="border-b-0">Project Management Tool</td>
+                                                <td class="border-b-0">
+                                                    <div class="flex items-center gap-1">
+                                                        <div class="leading-none">
+                                                            <span class="avatar avatar-sm avatar-rounded">
+                                                                <img src="../assets/images/company-logos/10.png" alt="">
+                                                            </span>
+                                                        </div>
+                                                        <div>
+                                                            GreenFuture
+                                                        </div>
+                                                    </div>
+                                                </td>
+                                                <td class="border-b-0">2025-02-10</td>
+                                                <td class="border-b-0">2025-02-10</td>
+                                                <td class="border-b-0"><span class="badge bg-warning-transparent">Delayed</span></td>
+                                                <td class="border-b-0">$22,000</td>
+                                                <td class="border-b-0">
+                                                    <div class="avatar-list-stacked">
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/5.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/11.jpg" alt="img">
+                                                        </span>
+                                                        <span class="avatar avatar-sm avatar-rounded">
+                                                            <img src="../assets/images/faces/13.jpg" alt="img">
+                                                        </span>
+                                                        <a class="avatar avatar-sm bg-primary avatar-rounded text-fixed-white" href="javascript:void(0);">
+                                                            +4
+                                                        </a>
+                                                    </div>
+                                                </td>
+                                                <td class="border-b-0"><span class="text-primary flex items-center"><i class="ri-circle-fill me-1 text-[10px] leading-none"></i>Low</span></td>
+                                                <td class="border-b-0">
+                                                    <div class="ti-dropdown hs-dropdown"> 
+                                                        <button aria-label="anchor" href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="ti-dropdown hs-dropdown" aria-expanded="false">
+                                                            <i class="fe fe-more-vertical"></i> 
+                                                        </button> 
+                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden"> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-eye me-1 align-middle"></i>View</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-edit me-1 align-middle"></i>Edit</a></li> 
+                                                            <li><a class="ti-dropdown-item inline-flex items-center" href="javascript:void(0);"><i class="ti ti-trash me-1 align-middle"></i>Delete</a></li> 
+                                                        </ul> 
+                                                    </div>
+                                                </td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End::row-2 -->
+                <ul class="ti-pagination justify-end mb-5">
+                    <li class="page-item disabled">
+                        <a class="page-link">Previous</a>
+                    </li>
+                    <li class="page-item"><a class="page-link" href="javascript:void(0);">1</a></li>
+                    <li class="page-item"><a class="page-link" href="javascript:void(0);">2</a></li>
+                    <li class="page-item">
+                        <a class="page-link" href="javascript:void(0);">Next</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

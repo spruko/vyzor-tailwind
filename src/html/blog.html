@@ -1,0 +1,513 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Blog</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item">
+                                <a href="javascript:void(0);">
+                                    Pages
+                                </a>
+                            </li>
+                            <li class="breadcrumb-item">
+                                <a href="javascript:void(0);">
+                                    Blog
+                                </a>
+                            </li>
+                            <li class="breadcrumb-item active" aria-current="page">Blog Details</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start:: row-1 -->
+                <div class="sm:grid grid-cols-12 gap-x-6 col-span-12">
+                    <div class="2xl:col-span-5 col-span-12">
+                        <div class="box overlay-card blog-card">
+                            <a href="blog-details.html" class="stretched-link"></a>
+                            <img src="../assets/images/media/blog/1.jpg" class="card-img" alt="...">
+                            <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                <div class="box-body !text-white">
+                                    <div class="!text-white text-[14px] mb-2">
+                                        FEATURED POST
+                                    </div>
+                                    <div class="card-text mb-2 text-[2px] font-semibold lh-sm">Exploring the Future of Artificial Intelligence</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-4 col-span-12">
+                        <div class="sm:grid grid-cols-12 gap-x-6">
+                            <div class="xl:col-span-6 col-span-12">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/2.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Automation</span>
+                                        <h6 class="mb-0 blog-title lh-base">The Future of Automation: A Robot at Work</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-6 col-span-12">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/3.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Digital Trends</span>
+                                        <h6 class="mb-0 blog-title lh-base">How Platforms are Shaping Digital Communication</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-6 col-span-12">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/4.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Robotics</span>
+                                        <h6 class="mb-0 blog-title lh-base">The Role of Robotic Hands in Modern Technology</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-6 col-span-12">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/5.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Gadgets</span>
+                                        <h6 class="mb-0 blog-title lh-base">Exploring the Latest Innovations in Headphone Technology.</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-3 col-span-12">
+                        <div class="box">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Top Stories
+                                </div>
+                                <a href="javascript:void(0);" class="text-[13px] !text-textmuted underline">View All <i class="ti ti-arrow-narrow-right"></i></a>
+                            </div>
+                            <div class="box-body">
+                                <ul class="list-unstyled blog-top-stories-list">
+                                    <li>
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/6.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="badge bg-primary-transparent">Technology & Innovation</span>
+                                                <h6 class="font-semibold mb-0 lh-base top-stories-title mt-1">How 5G is Revolutionizing Connectivity Across the Globe</h6>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/7.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="badge bg-secondary-transparent">Health & Wellness</span>
+                                                <h6 class="font-semibold mb-0 lh-base top-stories-title mt-1">The Benefits of a Plant-Based Diet: What You Need to Know</h6>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/8.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="badge bg-warning-transparent">Business & Finance</span>
+                                                <h6 class="font-semibold mb-0 lh-base top-stories-title mt-1">2025 Financial Trends: How to Prepare for a Changing Market</h6>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/9.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="badge bg-success-transparent">Travel & Adventure</span>
+                                                <h6 class="font-semibold mb-0 lh-base top-stories-title mt-1">The Future of Travel Post-Pandemic: What to Expect</h6>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li>
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/10.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <span class="badge bg-info-transparent">Entertainment & Culture</span>
+                                                <h6 class="font-semibold mb-0 lh-base top-stories-title">How Social Media is Shaping the Entertainment Industry</h6>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-1 -->
+
+                <!-- Start:: row-2 -->
+                <div class="xl:col-span-12 col-span-12">
+                    <div class="flex !justify-between !items-center mb-3">
+                        <h5 class="mb-0 font-semibold">Popular Topics</h5>
+                        <p class="mb-0 font-semibold">
+                            <a href="javascript:void(0);" class="text-primary"><u>View All</u></a>
+                        </p>
+                    </div>
+                    <div class="popular-cards items-center flex gap-3 flex-wrap justify-between">
+                        <div class="col">
+                            <a href="javascript:void(0);">
+                                <div class="box overlay-card blog-card !text-white">
+                                    <img src="../assets/images/media/blog/11.jpg" class="card-img" alt="...">
+                                    <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                        <div class="box-footer !border-top-0 text-center">
+                                            <h6 class="font-semibold mb-0 !text-white">Technology</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="javascript:void(0);">
+                                <div class="box overlay-card blog-card !text-white">
+                                    <img src="../assets/images/media/blog/12.jpg" class="card-img" alt="...">
+                                    <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                        <div class="box-footer !border-top-0 text-center">
+                                            <h6 class="font-semibold mb-0 !text-white">Health</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="javascript:void(0);">
+                                <div class="box overlay-card blog-card !text-white">
+                                    <img src="../assets/images/media/blog/13.jpg" class="card-img" alt="...">
+                                    <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                        <div class="box-footer !border-top-0 text-center">
+                                            <h6 class="font-semibold mb-0 !text-white">Business</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="javascript:void(0);">
+                                <div class="box overlay-card blog-card !text-white">
+                                    <img src="../assets/images/media/blog/14.jpg" class="card-img" alt="...">
+                                    <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                        <div class="box-footer !border-top-0 text-center">
+                                            <h6 class="font-semibold mb-0 !text-white">Lifestyle</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="javascript:void(0);">
+                                <div class="box overlay-card blog-card !text-white">
+                                    <img src="../assets/images/media/blog/15.jpg" class="card-img" alt="...">
+                                    <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                        <div class="box-footer !border-top-0 text-center">
+                                            <h6 class="font-semibold mb-0 !text-white">Travel</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="javascript:void(0);">
+                                <div class="box overlay-card blog-card !text-white">
+                                    <img src="../assets/images/media/blog/16.jpg" class="card-img" alt="...">
+                                    <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                        <div class="box-footer !border-top-0 text-center">
+                                            <h6 class="font-semibold mb-0 !text-white">Entertainment</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="javascript:void(0);">
+                                <div class="box overlay-card blog-card !text-white">
+                                    <img src="../assets/images/media/blog/17.jpg" class="card-img" alt="...">
+                                    <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                        <div class="box-footer !border-top-0 text-center">
+                                            <h6 class="font-semibold mb-0 !text-white">Food & Recipes</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                        <div class="col">
+                            <a href="javascript:void(0);">
+                                <div class="box overlay-card blog-card !text-white">
+                                    <img src="../assets/images/media/blog/18.jpg" class="card-img" alt="...">
+                                    <div class="card-img-overlay flex flex-column p-0 over-content-bottom">
+                                        <div class="box-footer !border-top-0 text-center">
+                                            <h6 class="font-semibold mb-0 !text-white">Animals</h6>
+                                        </div>
+                                    </div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+                <!-- End:: row-2 -->
+
+                <!-- Start:: row-3 -->
+                <div class="sm:grid grid-cols-12 gap-x-6">
+                    <div class="2xl:col-span-9 col-span-12">
+                        <div class="sm:grid grid-cols-12 gap-x-6">
+                            <div class="xl:col-span-3 lg:col-span-4 md:col-span-6">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/19.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Technology</span>
+                                        <h6 class="mb-0 blog-title lh-base">Tech Innovations and Future Trends</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-3 lg:col-span-4 md:col-span-6">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/20.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Health & Wellness</span>
+                                        <h6 class="mb-0 blog-title lh-base">How to Stay Fit and Healthy in 2025</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-3 lg:col-span-4 md:col-span-6">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/21.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Business & Finance</span>
+                                        <h6 class="mb-0 blog-title lh-base">The Ultimate Guide to Personal Finance for Beginners</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-3 lg:col-span-4 md:col-span-6">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/22.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Lifestyle</span>
+                                        <h6 class="mb-0 blog-title lh-base">The Art of Minimalism: Simplify Your Life</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-3 lg:col-span-4 md:col-span-6">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/23.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Productivity</span>
+                                        <h6 class="mb-0 blog-title lh-base">The Secret to Effective Time Management</h6>
+                                    </div>  
+                                </div>
+                            </div>
+                            <div class="xl:col-span-3 lg:col-span-4 md:col-span-6">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/24.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Travel</span>
+                                        <h6 class="mb-0 blog-title lh-base">Top 10 Hidden Travel Gems You Need to Visit</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-3 lg:col-span-4 md:col-span-6">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/25.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Entertainment</span>
+                                        <h6 class="mb-0 blog-title lh-base">Breaking Down the Latest Blockbuster Movies of 2025</h6>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-3 lg:col-span-4 md:col-span-6">
+                                <div class="box !border-0 blog-card shadow-none">
+                                    <div class="box-body !p-0">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="blog-image mb-3">
+                                            <img src="../assets/images/media/blog/26.jpg" class="card-img" alt="...">
+                                        </div>
+                                        <span class="block mb-1 text-primary blog-category">Food & Recipes</span>
+                                        <h6 class="mb-0 blog-title lh-base">Healthy and Delicious Recipes for Every Meal</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="2xl:col-span-3 col-span-12">
+                        <div class="box overflow-hidden">
+                            <div class="box-header justify-between">
+                                <div class="box-title">
+                                    Popular Blogs
+                                </div>
+                                <a href="javascript:void(0);" class="text-[13px] !text-textmuted underline">View All <i class="ti ti-arrow-narrow-right"></i></a>
+                            </div>
+                            <div class="box-body !p-0">
+                                <ul class="ti-list-group ti-list-group-flush">
+                                    <li class="ti-list-group-item">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/11.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <div class="popular-blogs-title font-semibold mb-1">Building a Sustainable Future: How Green Technology is Changing the World</div>
+                                                <span class="block !text-textmuted text-[13px] font-normal">Mar 15,2025 - 1.8k Views</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/10.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <div class="popular-blogs-title font-semibold mb-1">Exploring the Rise of Remote Work: Trends and Best Practices</div>
+                                                <span class="block !text-textmuted text-[13px] font-normal">Apr 3, 2025 - 2.3k Views</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/9.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <div class="popular-blogs-title font-semibold mb-1">Digital Marketing Trends: What You Need to Know for 2025</div>
+                                                <span class="block !text-textmuted text-[13px] font-normal">May 10, 2025 - 3.1k Views</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/4.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <div class="popular-blogs-title font-semibold mb-1">Top 5 Budget-Friendly Home Improvement Projects</div>
+                                                <span class="block !text-textmuted text-[13px] font-normal">Jun 22, 2025 - 4.0k Views</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="ti-list-group-item">
+                                        <a href="blog-details.html" class="stretched-link"></a>
+                                        <div class="flex items-center gap-3">
+                                            <div class="leading-none">
+                                                <span class="avatar avatar-xl">
+                                                    <img src="../assets/images/media/blog/7.jpg" alt="">
+                                                </span>
+                                            </div>
+                                            <div class="flex-grow-1">
+                                                <div class="popular-blogs-title font-semibold mb-1">Mastering the Art of Public Speaking</div>
+                                                <span class="block !text-textmuted text-[13px] font-normal">Jul 19, 2025 - 850 Views</span>
+                                            </div>
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End:: row-3 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

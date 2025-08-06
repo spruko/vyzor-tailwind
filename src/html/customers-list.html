@@ -1,0 +1,164 @@
+@SPK@include("partials/mainhead.html")
+
+<link rel="stylesheet" href="../assets/libs/gridjs/theme/mermaid.min.css">
+
+<link rel="stylesheet" href="../assets/libs/sweetalert2/sweetalert2.min.css">
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Customers List</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Dashboards</a></li>
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Ecommerce</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Customers List</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6">
+                    <div class="xl:col-span-12 col-span-12">
+                        <div class="box">
+                            <div class="box-header justify-between border-b-0 flex">
+                                <!-- Search Bar -->
+                                <div class="sm:w-[25%]">
+                                  <input class="form-control" type="search" id="search-input" placeholder="Search Customer" aria-label="search-customer">
+                                </div>
+                              
+                                <!-- Filters Section -->
+                                <div class="flex gap-4 flex-wrap sm:w-[50%] justify-start sm:justify-end">
+                                    
+                                  <!-- Stock Filter -->
+                                    <div class="">
+                                        <select class="form-control" data-trigger name="choices-single-default" id="status-filter">
+                                            <option value="">Customer Status</option>
+                                            <option value="all">All Status</option>
+                                            <option value="active">Active</option>
+                                            <option value="blocked">Blocked</option>
+                                        </select>
+                                    </div>
+                                    <div class="">
+                                        <div class="hs-dropdown ti-dropdown grid">
+                                            <button class="ti-btn ti-btn-primary-light dropdown-toggle" type="button"
+                                                id="dropdownMenuButton1" data-bs-toggle="dropdown" aria-expanded="false">
+                                                <i class="ri-upload-2-line me-1"></i>Export
+                                            </button>
+                                            <ul class="hs-dropdown-menu ti-dropdown-menu hidden" aria-labelledby="dropdownMenuButton1">
+                                                <li><a class="ti-dropdown-item" href="javascript:void(0);"><i class="bi bi-file-earmark-excel me-2"></i>Excel</a></li>
+                                                <li><a class="ti-dropdown-item" href="javascript:void(0);"><i class="bi bi-file-earmark-excel me-2"></i>Csv</a></li>
+                                                <li><a class="ti-dropdown-item" href="javascript:void(0);"><i class="bi bi-filetype-pdf me-2"></i>PDF</a></li>
+                                                <li><a class="ti-dropdown-item" href="javascript:void(0);"><i class="bi bi-file-zip me-2"></i>Zip</a></li>
+                                            </ul>
+                                        </div>
+                                    </div>
+                              
+                                  <!-- Sort By Filter -->
+                                    <div class=" grid">
+                                        <button class="ti-btn ti-btn-primary"  data-hs-overlay="#addtask"><i class="ri ri-add-line me-1"></i>Add Customer</button>
+                                    </div>
+                                </div>
+                              </div>
+                              
+                              <!-- Table inside the box-body -->
+                            <div class="box-body !p-0">
+                                <div id="customers-list" class="grid-card-table"></div> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        <!-- Start:: Add new customer modal -->
+        <div class="hs-overlay hidden ti-modal modal-style-1 ti-modal-3 hs-overlay-open:opacity-100 hs-overlay-open:duration-500" id="addtask" tabindex="-1" aria-hidden="true">
+            <div class="hs-overlay-open:mt-7 ti-modal-box mt-0  translate-x-0 translate-y-[-50px] transition-transform duration-[0.3s] ease-[ease-out] max-w-[500px] mx-auto flex items-center min-h-[calc(100%_-_1.75rem_*_2)]">
+                <div class="ti-modal-content">
+                    <div class="ti-modal-header">
+                        <h6 class="ti-modal-title" id="mail-ComposeLabel">Add Customer</h6>
+                        <button type="button" class="btn-close hs-dropdown-toggle" data-hs-overlay="#addtask"
+                            aria-label="Close"></button>
+                    </div>
+                    <div class="ti-modal-body !px-4">
+                        <div class="grid grid-cols-12 gap-x-6 gap-y-2">
+                            <div class="xl:col-span-12 col-span-12">
+                                <label for="customer-name" class="form-label">Customer Name</label>
+                                <input type="text" class="form-control" id="customer-name" placeholder="Customer Name">
+                            </div>
+                            <div class="xl:col-span-12 col-span-12">
+                                <label for="customer-email" class="form-label">Customer Email</label>
+                                <input type="email" class="form-control" id="customer-email" placeholder="Customer Email">
+                            </div>
+                            <div class="xl:col-span-12 col-span-12">
+                                <label class="form-label">Joined Date</label>
+                                <div class="form-group">
+                                    <div class="input-group">
+                                        <div class="input-group-text text-textmuted"> <i class="ri-calendar-line"></i> </div>
+                                        <input type="text" class="form-control" id="joiningDate" placeholder="Choose date and time">
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="xl:col-span-12 col-span-12">
+                                <label class="form-label">Status</label>
+                                <select class="form-control" data-trigger name="choices-single-default1" id="choices-single-default1">
+                                    <option value="">Select</option>
+                                    <option value="one">Active</option>
+                                    <option value="two">Block</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ti-modal-footer">
+                        <button type="button" class="ti-btn ti-btn-light hs-dropdown-toggle" data-hs-overlay="#addtask">Cancel</button>
+                        <button type="button" class="ti-btn ti-btn-primary">Add Customer</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- End:: Add new customer modal -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Sweetalerts JS -->
+    <script src="../assets/libs/sweetalert2/sweetalert2.min.js"></script>
+
+    <!-- Grid JS -->
+    <script src="../assets/libs/gridjs/gridjs.umd.js"></script>
+
+    <!-- Internal Customers List JS -->
+    <script src="../assets/js/customers-list.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>
+
+</body>
+
+</html>

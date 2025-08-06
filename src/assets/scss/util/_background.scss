@@ -1,0 +1,843 @@
+
+/* Start:: background */
+.color-container {
+  @apply w-12 h-12 shadow-[0px_0.125rem_0.25rem_rgba(0,0,0,0.05)] flex items-center justify-center leading-[3rem] rounded-lg;
+}
+.text-container {
+  @apply rounded-md shadow-boxshadow px-2 py-1;
+}
+/* Start::background color */
+.bg-body {
+    @apply bg-bodybg ;
+}
+/* End::background color */
+
+
+/* Start::gradient colors */
+// .bg-primary-gradient {
+//   @apply bg-primarygradient text-white ;
+// }
+// .bg-secondary-gradient {
+//   @apply bg-secondarygradient text-white ;
+// }
+// .bg-warning-gradient {
+//   @apply bg-warninggradient text-white ;
+// }
+// .bg-info-gradient {
+//   @apply bg-infogradient text-white ;
+// }
+// .bg-success-gradient {
+//   @apply bg-successgradient text-white ;
+// }
+// .bg-danger-gradient {
+//   @apply bg-dangergradient text-white ;
+// }
+// .bg-orange-gradient {
+//   @apply bg-orangegradient text-white ;
+// }
+// .bg-purple-gradient {
+//   @apply bg-purplegradient text-white ;
+// }
+// .bg-teal-gradient {
+//   @apply bg-orangegradient text-white ;
+// }
+// .bg-light-gradient {
+//   @apply bg-lightgradient text-white ;
+// }
+// .bg-dark-gradient {
+//   @apply bg-darkgradient text-white ;
+// }
+/* End::gradient colors */
+
+/* Start:: outline colors */
+.bg-outline-primary {
+  @apply bg-white dark:bg-bodybg border text-primary border-solid border-primary;
+}
+.bg-outline-secondary {
+  @apply bg-white dark:bg-bodybg border text-secondary border-solid border-secondary;
+}
+.bg-outline-warning {
+  @apply bg-white dark:bg-bodybg border text-warning border-solid border-warning;
+}
+.bg-outline-info {
+  @apply bg-white dark:bg-bodybg border text-info border-solid border-info;
+}
+.bg-outline-success {
+  @apply bg-white dark:bg-bodybg border text-success border-solid border-success;
+}
+.bg-outline-danger {
+  @apply bg-white dark:bg-bodybg border text-danger border-solid border-danger;
+}
+.bg-outline-dark {
+  @apply bg-white dark:bg-bodybg border text-dark border-solid;
+}
+.bg-outline-light {
+  @apply bg-white dark:bg-bodybg border text-black border-solid border-light;
+}
+
+/* End:: outline colors */
+
+/* Start::background transparent */
+.bg-primary-transparent {
+  @apply bg-primary/15;
+  &{
+    @apply text-primary;
+  }
+    &:hover {
+      @apply bg-primary/10;
+      &{
+        @apply text-primary;
+      }
+    }
+}
+.bg-secondary-transparent {
+  @apply bg-secondary/15;
+  &{
+    @apply text-secondary;
+  }
+    &:hover {
+      @apply bg-secondary/10;
+      &{
+        @apply text-secondary;
+      }
+    }
+}
+.bg-info-transparent {
+  @apply bg-info/15;
+  &{
+    @apply  text-info;
+  }
+    &:hover {
+      @apply bg-info/10;
+      &{
+        @apply  text-info;
+      }
+    }
+}
+.bg-success-transparent {
+  @apply bg-success/15;
+  &{
+    @apply text-success;
+  }
+    &:hover {
+      @apply bg-success/10;
+      &{
+        @apply text-success;
+      }
+    }
+}
+.bg-warning-transparent {
+  @apply bg-warning/15;
+  &{
+    @apply text-warning;
+  }
+    &:hover {
+      @apply bg-warning/10;
+      &{
+        @apply text-warning;
+      }
+    }
+}
+.bg-danger-transparent {
+  @apply bg-danger/15;
+  &{
+    @apply text-danger;
+  }
+    &:hover {
+      @apply bg-danger/10;
+      &{
+        @apply text-danger;
+      }
+    }
+}
+.bg-light-transparent {
+  @apply bg-light/15;
+  &{
+    @apply text-light;
+  }
+    &:hover {
+      @apply bg-light/10;
+      &{
+        @apply text-light;
+      }
+    }
+}
+.bg-dark-transparent {
+  @apply bg-dark/15;
+  &{
+    @apply  text-dark;
+  }
+    &:hover {
+      @apply bg-dark/10;
+      &{
+        @apply  text-dark;
+      }
+    }
+}
+.bg-pink-transparent {
+  @apply bg-pinkmain/15;
+  &{
+    @apply text-pinkmain;
+  }
+    &:hover {
+      @apply bg-pinkmain/10;
+      &{
+        @apply text-pinkmain;
+      }
+    }
+}
+.bg-orange-transparent {
+  @apply bg-orangemain/15;
+  &{
+    @apply text-orangemain;
+  }
+    &:hover {
+      @apply bg-orangemain/10;
+      &{
+        @apply text-orangemain;
+      }
+    }
+}
+.bg-purple-transparent {
+  @apply bg-purplemain/15;
+  &{
+    @apply text-purplemain;
+  }
+    &:hover {
+      @apply bg-purplemain/10;
+      &{
+        @apply text-purplemain;
+      }
+    }
+}
+.bg-teal-transparent {
+  @apply bg-tealmain/15;
+  &{
+    @apply text-tealmain;
+  }
+    &:hover {
+      @apply bg-tealmain/10;
+      &{
+        @apply text-tealmain;
+      }
+    }
+}
+.bg-green-transparent {
+    @apply bg-greenmain/15 ;
+    &:hover {
+        @apply bg-greenmain/10 ;
+    }
+}
+.bg-indigo-transparent {
+  @apply bg-indigo-500 text-indigo-900 ;
+    &:hover {
+      @apply bg-indigo-100 text-indigo-900 ;
+    }
+}
+.bg-yellow-transparent {
+  @apply bg-yellow-500 text-yellow-900 ;
+    &:hover {
+      @apply bg-yellow-100 text-yellow-900 ;
+    }
+}
+.bg-blue-transparent {
+  @apply bg-blue-500 text-blue-900 ;
+    &:hover {
+      @apply bg-blue-100 text-blue-900 ;
+    }
+}
+.bg-white-transparent {
+  @apply bg-white/15;
+  &{
+    @apply text-white;
+  }
+    &:hover {
+        @apply bg-white/10;
+        &{
+          @apply text-white;
+        }
+    }
+}
+.bg-black-transparent {
+  @apply bg-black/15;
+  &{
+    @apply text-black;
+  }
+    &:hover {
+      @apply bg-black/10;
+      &{
+        @apply text-black;
+      }
+    }
+}
+/* End::background transparent */
+
+/* Start::backgrounds with colors */
+.text-bg-primary {
+  @apply bg-primary text-white ;
+}
+.text-bg-secondary {        
+  @apply bg-secondary text-white ;
+}
+.text-bg-warning {
+  @apply bg-warning text-white ;
+}
+.text-bg-info {
+  @apply bg-info text-white ;
+}
+.text-bg-success {
+  @apply bg-success text-white ;
+}
+.text-bg-danger {
+  @apply bg-danger text-white ;
+}
+.text-bg-light {
+  @apply bg-light text-white ;
+}
+.text-bg-dark {
+  @apply bg-dark text-white ;
+}
+/* End::backgrounds with colors */
+
+/* Start::svg colors */
+.svg-primary svg{
+    @apply fill-primary;
+}
+.svg-secondary svg{
+  @apply fill-secondary;
+}
+.svg-success svg{
+  @apply fill-success;
+}
+.svg-danger svg{
+  @apply fill-danger;
+}
+.svg-warning svg{
+  @apply fill-warning;
+}
+.svg-white svg{
+  @apply fill-white;
+}
+.svg-black svg{
+  @apply fill-black;
+}
+.svg-pink svg{
+  @apply fill-pinkmain;
+}
+.svg-orange svg{
+  @apply fill-orangemain;
+}
+.svg-purple svg{
+  @apply fill-purplemain;
+}
+.svg-indigo svg{
+  @apply fill-indigo-500;
+}
+.svg-info svg{
+  @apply fill-info;
+}
+.svg-yellow svg{
+  @apply fill-yellow-500;
+}
+.svg-light svg{
+  @apply fill-light;
+}
+.svg-dark svg{
+  @apply fill-dark;
+}
+.svg-teal svg{
+  @apply fill-tealmain;
+}
+.svg-default svg{
+  @apply fill-defaulttextcolor;
+}
+/* End::svg colors */
+
+/* Start::Colors */
+/* Start::blue set */
+.bd-blue-100 {
+  @apply bg-blue-100 text-defaulttextcolor;
+  }
+  .bd-blue-200 {
+    @apply bg-blue-200 text-defaulttextcolor;
+  }
+  .bd-blue-300 {
+    @apply bg-blue-300 text-defaulttextcolor;
+  }
+  .bd-blue-400 {
+    @apply bg-blue-400 text-defaulttextcolor;
+  }
+  .bd-blue-500 {
+    @apply bg-blue-500 text-defaulttextcolor;
+  }
+  .bd-blue-600 {
+    @apply bg-blue-600 text-defaulttextcolor;
+  }
+  .bd-blue-700 {
+    @apply bg-blue-700 text-defaulttextcolor;
+  }
+  .bd-blue-800 {
+    @apply bg-blue-800 text-defaulttextcolor;
+  }
+  .bd-blue-900 {
+    @apply bg-blue-900 text-defaulttextcolor;
+  }
+  .bd-blue {
+    @apply bg-blue-900 text-defaulttextcolor;
+  }
+  /* Start::blue set */
+  
+  /* Start::indigo set */
+  .bd-indigo-100 {
+    @apply bg-indigo-100 text-defaulttextcolor;
+  }
+  .bd-indigo-200 {
+    @apply bg-indigo-200 text-defaulttextcolor;
+  }
+  .bd-indigo-300 {
+    @apply bg-indigo-300 text-defaulttextcolor;
+  }
+  .bd-indigo-400 {
+    @apply bg-indigo-400 text-defaulttextcolor;
+  }
+  .bd-indigo-500 {
+    @apply bg-indigo-500 text-defaulttextcolor;
+  }
+  .bd-indigo-600 {
+    @apply bg-indigo-600 text-defaulttextcolor;
+  }
+  .bd-indigo-700 {
+    @apply bg-indigo-700 text-defaulttextcolor;
+  }
+  .bd-indigo-800 {
+    @apply bg-indigo-800 text-defaulttextcolor;
+  }
+  .bd-indigo-900 {
+    @apply bg-indigo-900 text-defaulttextcolor;
+  }
+  .bd-indigo {
+    @apply bg-indigo-900 text-defaulttextcolor;
+  }
+  /* Start::indigo set */
+  
+  /* Start::purple set */
+  .bd-purple-100 {
+    @apply bg-purplemain/10;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-purple-200 {
+    @apply bg-purplemain/20;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-purple-300 {
+    @apply bg-purplemain/30;
+    &{
+      @apply text-defaulttextcolor
+    }
+  }
+  .bd-purple-400 {
+    @apply bg-purplemain/40;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-purple-500 {
+    @apply bg-purplemain/50;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-purple-600 {
+    @apply  text-defaulttextcolor;
+    &{
+      @apply bg-purplemain/60;
+    }
+  }
+  .bd-purple-700 {
+    @apply bg-purplemain/70;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-purple-800 {
+    @apply bg-purplemain/80;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-purple-900 {
+    @apply bg-purplemain/90;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-purple {
+    @apply bg-purplemain text-defaulttextcolor;
+  }
+  /* Start::purple set */
+  
+  /* Start::pink set */
+  .bd-pink-100 {
+    @apply bg-pinkmain/10;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-pink-200 {
+    @apply bg-pinkmain/20;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-pink-300 {
+    @apply bg-pinkmain/30;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-pink-400 {
+    @apply bg-pinkmain/40;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-pink-500 {
+    @apply bg-pinkmain/50;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-pink-600 {
+    @apply bg-pinkmain/60;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-pink-700 {
+    @apply bg-pinkmain/70;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-pink-800 {
+    @apply bg-pinkmain/80;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-pink-900 {
+    @apply bg-pinkmain/90;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-pink {
+    @apply bg-pinkmain text-white;
+  }
+  /* Start::pink set */
+  
+  /* Start::red set */
+  .bd-red-100 {
+    @apply bg-red-100 text-defaulttextcolor;
+  }
+  .bd-red-200 {
+    @apply bg-red-200 text-defaulttextcolor;
+  }
+  .bd-red-300 {
+    @apply bg-red-300 text-defaulttextcolor;
+  }
+  .bd-red-400 {
+    @apply bg-red-400 text-defaulttextcolor;
+  }
+  .bd-red-500 {
+    @apply bg-red-500 text-defaulttextcolor;
+  }
+  .bd-red-600 {
+    @apply bg-red-600 text-white;
+  }
+  .bd-red-700 {
+    @apply bg-red-700 text-white;
+  }
+  .bd-red-800 {
+    @apply bg-red-800 text-white;
+  }
+  .bd-red-900 {
+    @apply bg-red-900 text-white;
+  }
+  .bd-red {
+    @apply bg-red-900 text-white;
+  }
+  /* Start::red set */
+  
+  /* Start::orange set */
+  .bd-orange-100 {
+    @apply bg-orangemain/10;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-orange-200 {
+    @apply bg-orangemain/20;
+    &{
+      @apply  text-defaulttextcolor;
+    }
+  }
+  .bd-orange-300 {
+    @apply bg-orangemain/30;
+    &{
+      @apply  text-defaulttextcolor;
+    }
+  }
+  .bd-orange-400 {
+    @apply bg-orangemain/40;
+    &{
+      @apply  text-defaulttextcolor;
+    }
+  }
+  .bd-orange-500 {
+    @apply bg-orangemain/50;
+    &{
+      @apply  text-defaulttextcolor;
+    }
+  }
+  .bd-orange-600 {
+    @apply bg-orangemain/60;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-orange-700 {
+    @apply bg-orangemain/70;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-orange-800 {
+    @apply bg-orangemain/80;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-orange-900 {
+    @apply bg-orangemain/90;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-orange {
+    @apply bg-orangemain;
+    &{
+      @apply text-white;
+    }
+  }
+  /* Start::orange set */
+  
+  /* Start::yellow set */
+  .bd-yellow-100 {
+    @apply bg-yellow-100 text-defaulttextcolor;
+  }
+  .bd-yellow-200 {
+    @apply bg-yellow-200 text-defaulttextcolor;
+  }
+  .bd-yellow-300 {
+    @apply bg-yellow-300 text-defaulttextcolor;
+  }
+  .bd-yellow-400 {
+    @apply bg-yellow-400 text-defaulttextcolor;
+  }
+  .bd-yellow-500 {
+    @apply bg-yellow-500 text-defaulttextcolor;
+  }
+  .bd-yellow-600 {
+    @apply bg-yellow-600 text-white;
+  }
+  .bd-yellow-700 {
+    @apply bg-yellow-700 text-white;
+  }
+  .bd-yellow-800 {
+    @apply bg-yellow-800 text-white;
+  }
+  .bd-yellow-900 {
+    @apply bg-yellow-900 text-white;
+  }
+  .bd-yellow {
+    @apply bg-yellow-900 text-white;
+  }
+  /* Start::yellow set */
+  
+  /* Start::green set */
+  .bd-green-100 {
+    @apply bg-greenmain/10;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-green-200 {
+    @apply bg-greenmain/20;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-green-300 {
+    @apply bg-greenmain/30;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-green-400 {
+    @apply bg-greenmain/40;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-green-500 {
+    @apply bg-greenmain/50;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-green-600 {
+    @apply bg-greenmain/60;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-green-700 {
+    @apply bg-greenmain/70;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-green-800 {
+    @apply bg-greenmain/80;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-green-900 {
+    @apply bg-greenmain/90;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-green {
+    @apply bg-greenmain;
+    &{
+      @apply text-white;
+    }
+  }
+  /* Start::green set */
+  
+  /* Start::teal set */
+  .bd-teal-100 {
+    @apply bg-tealmain/10;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-teal-200 {
+    @apply bg-tealmain/20;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-teal-300 {
+    @apply bg-tealmain/30;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-teal-400 {
+    @apply bg-tealmain/40;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-teal-500 {
+    @apply bg-tealmain/50;
+    &{
+      @apply text-defaulttextcolor;
+    }
+  }
+  .bd-teal-600 {
+    @apply bg-tealmain/60;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-teal-700 {
+    @apply bg-tealmain/70;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-teal-800 {
+    @apply bg-tealmain/80;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-teal-900 {
+    @apply bg-tealmain/90;
+    &{
+      @apply text-white;
+    }
+  }
+  .bd-teal {
+    @apply bg-tealmain;
+    &{
+      @apply text-white;
+    }
+  }
+  /* Start::teal set */
+  
+  /* Start::cyan set */
+  .bd-cyan-100 {
+    @apply bg-cyan-100 text-defaulttextcolor;
+  }
+  .bd-cyan-200 {
+    @apply bg-cyan-200 text-defaulttextcolor;
+  }
+  .bd-cyan-300 {
+    @apply bg-cyan-300 text-defaulttextcolor;
+  }
+  .bd-cyan-400 {
+    @apply bg-cyan-400 text-defaulttextcolor;
+  }
+  .bd-cyan-500 {
+    @apply bg-cyan-500 text-defaulttextcolor;
+  }
+  .bd-cyan-600 {
+    @apply bg-cyan-600 text-white;
+  }
+  .bd-cyan-700 {
+    @apply bg-cyan-700 text-white;
+  }
+  .bd-cyan-800 {
+    @apply bg-cyan-800 text-white;
+  }
+  .bd-cyan-900 {
+    @apply bg-cyan-900 text-white;
+  }
+  .bd-cyan {
+    @apply bg-cyan-900 text-white;
+  }
+  /* Start::cyan set */
+  
+  /* Start::Colors */
+
+  /* Start:: filter */
+  [class = "dark"] {
+    .invert-1 {
+      @apply invert-[1];
+    }
+  }
+  .backdrop-blur {
+    @apply backdrop-blur-[30px];
+  }
+  /* End:: filter */
+  /* End:: background */

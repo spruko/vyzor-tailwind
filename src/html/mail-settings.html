@@ -1,0 +1,987 @@
+@SPK@include("partials/mainhead.html")
+
+</head>
+
+<body>
+	<div class="progress-top-bar"></div>
+
+    @SPK@include("partials/switcher.html")
+   @SPK@include("partials/loader.html")
+
+    <div class="page">
+        @SPK@include("partials/header.html")
+         @SPK@include("partials/sidebar.html")
+
+        <!-- Start::app-content -->
+       <div class="main-content app-content">
+            <div class="container-fluid page-container main-body-container">
+
+                <!-- Start::page-header -->
+                <div class="page-header-breadcrumb mb-3">
+                    <div class="flex align-center justify-between flex-wrap">
+                        <h1 class="page-title font-medium !text-[18px] mb-0">Mail Settings</h1>
+                        <ol class="breadcrumb mb-0">
+                            <li class="breadcrumb-item"><a href="javascript:void(0);">Email</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">Mail Settings</li>
+                        </ol>
+                    </div>
+                </div>
+                <!-- End::page-header -->
+
+                <!-- Start::row-1 -->
+                <div class="grid grid-cols-12 gap-x-6 mb-5">
+                    <div class="xl:col-span-3">
+                        <div class="box">
+                            <div class="box-body text-center p-4">
+                                <span class="avatar avatar-xxl avatar-rounded">
+                                    <img src="../assets/images/faces/9.jpg" alt="" id="profile-img">
+                                    <span class="badge rounded-pill bg-primary avatar-badge">
+                                        <input type="file" name="photo" class="absolute w-full h-full opacity-0" id="profile-change">
+                                        <i class="fe fe-camera"></i>
+                                    </span>
+                                </span>
+                                <h6 class="font-semibold mt-3 mb-1">Jhon Doe</h6>
+                                <span class="block text-[13px] tex-muted">jhondoe3125@gmail.com</span>
+                                <div class="ti-btn-list mt-3">
+                                    <button class="ti-btn ti-btn-sm ti-btn-w-sm ti-btn-primary">Edit</button>
+                                    <button class="ti-btn ti-btn-sm ti-btn-w-sm ti-btn-danger">Delete</button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="box">
+                            <div class="box-body">
+                                <ul class="nav nav-tabs flex space-x-2 rtl:space-x-reverse !sm:flex-nowrap flex-wrap mail-sesttings-tab" aria-label="Tabs" role="tablist">
+                                    <li type="button" class="hs-tab-active:bg-primary/10 hs-tab-active:text-primary p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white active w-full" data-hs-tab="#personal-info">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M216,48H40a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H216a8,8,0,0,0,8-8V56A8,8,0,0,0,216,48ZM96,144a24,24,0,1,1,24-24A24,24,0,0,1,96,144Z" opacity="0.2"/><line x1="152" y1="112" x2="192" y2="112" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><line x1="152" y1="144" x2="192" y2="144" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><rect x="32" y="48" width="192" height="160" rx="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><circle cx="96" cy="120" r="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M64,168c3.55-13.8,17.09-24,32-24s28.46,10.19,32,24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Personal Information
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary/10 hs-tab-active:text-primary p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#account-settings">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M207.86,123.18l16.78-21a99.14,99.14,0,0,0-10.07-24.29l-26.7-3a81,81,0,0,0-6.81-6.81l-3-26.71a99.43,99.43,0,0,0-24.3-10l-21,16.77a81.59,81.59,0,0,0-9.64,0l-21-16.78A99.14,99.14,0,0,0,77.91,41.43l-3,26.7a81,81,0,0,0-6.81,6.81l-26.71,3a99.43,99.43,0,0,0-10,24.3l16.77,21a81.59,81.59,0,0,0,0,9.64l-16.78,21a99.14,99.14,0,0,0,10.07,24.29l26.7,3a81,81,0,0,0,6.81,6.81l3,26.71a99.43,99.43,0,0,0,24.3,10l21-16.77a81.59,81.59,0,0,0,9.64,0l21,16.78a99.14,99.14,0,0,0,24.29-10.07l3-26.7a81,81,0,0,0,6.81-6.81l26.71-3a99.43,99.43,0,0,0,10-24.3l-16.77-21A81.59,81.59,0,0,0,207.86,123.18ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z" opacity="0.2"/><circle cx="128" cy="128" r="40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M41.43,178.09A99.14,99.14,0,0,1,31.36,153.8l16.78-21a81.59,81.59,0,0,1,0-9.64l-16.77-21a99.43,99.43,0,0,1,10.05-24.3l26.71-3a81,81,0,0,1,6.81-6.81l3-26.7A99.14,99.14,0,0,1,102.2,31.36l21,16.78a81.59,81.59,0,0,1,9.64,0l21-16.77a99.43,99.43,0,0,1,24.3,10.05l3,26.71a81,81,0,0,1,6.81,6.81l26.7,3a99.14,99.14,0,0,1,10.07,24.29l-16.78,21a81.59,81.59,0,0,1,0,9.64l16.77,21a99.43,99.43,0,0,1-10,24.3l-26.71,3a81,81,0,0,1-6.81,6.81l-3,26.7a99.14,99.14,0,0,1-24.29,10.07l-21-16.78a81.59,81.59,0,0,1-9.64,0l-21,16.77a99.43,99.43,0,0,1-24.3-10l-3-26.71a81,81,0,0,1-6.81-6.81Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Account Settings
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary/10 hs-tab-active:text-primary p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#email-settings">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><polygon points="224 56 128 144 32 56 224 56" opacity="0.2"/><path d="M32,56H224a0,0,0,0,1,0,0V192a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V56A0,0,0,0,1,32,56Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><polyline points="224 56 128 144 32 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Email
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary/10 hs-tab-active:text-primary p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#labels">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M42.34,138.34A8,8,0,0,1,40,132.69V40h92.69a8,8,0,0,1,5.65,2.34l99.32,99.32a8,8,0,0,1,0,11.31L153,237.66a8,8,0,0,1-11.31,0Z" opacity="0.2"/><path d="M42.34,138.34A8,8,0,0,1,40,132.69V40h92.69a8,8,0,0,1,5.65,2.34l99.32,99.32a8,8,0,0,1,0,11.31L153,237.66a8,8,0,0,1-11.31,0Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><circle cx="84" cy="84" r="12"/></svg>
+                                        Labels
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary/10 hs-tab-active:text-primary p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#notification-settings">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M56,104a72,72,0,0,1,144,0c0,35.82,8.3,64.6,14.9,76A8,8,0,0,1,208,192H48a8,8,0,0,1-6.88-12C47.71,168.6,56,139.81,56,104Z" opacity="0.2"/><path d="M96,192a32,32,0,0,0,64,0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M56,104a72,72,0,0,1,144,0c0,35.82,8.3,64.6,14.9,76A8,8,0,0,1,208,192H48a8,8,0,0,1-6.88-12C47.71,168.6,56,139.81,56,104Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Notifications
+                                    </li>
+                                    <li type="button" class="hs-tab-active:bg-primary/10 hs-tab-active:text-primary p-[0.5rem] inline-flex gap-2 bg-transparent text-sm font-medium text-defaulttextcolor rounded-sm hover:text-primary dark:text-white/50 dark:hover:text-white w-full" data-hs-tab="#security">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><rect x="40" y="88" width="176" height="128" rx="8" opacity="0.2"/><rect x="40" y="88" width="176" height="128" rx="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><circle cx="128" cy="152" r="12"/><path d="M88,88V56a40,40,0,0,1,80,0V88" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Security
+                                    </li>
+                                </ul>
+                                <!-- <ul class="nav nav-tabs flex-column nav-tabs-header mb-0 mail-sesttings-tab" role="tablist">
+                                    <li class="nav-item m-1">
+                                        <a class="nav-link active" data-bs-toggle="tab" role="tab" aria-current="page"
+                                        href="#personal-info" aria-selected="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M216,48H40a8,8,0,0,0-8,8V200a8,8,0,0,0,8,8H216a8,8,0,0,0,8-8V56A8,8,0,0,0,216,48ZM96,144a24,24,0,1,1,24-24A24,24,0,0,1,96,144Z" opacity="0.2"/><line x1="152" y1="112" x2="192" y2="112" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><line x1="152" y1="144" x2="192" y2="144" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><rect x="32" y="48" width="192" height="160" rx="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><circle cx="96" cy="120" r="24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M64,168c3.55-13.8,17.09-24,32-24s28.46,10.19,32,24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Personal Information</a>
+                                    </li>
+                                    <li class="nav-item m-1">
+                                        <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page"
+                                        href="#account-settings" aria-selected="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M207.86,123.18l16.78-21a99.14,99.14,0,0,0-10.07-24.29l-26.7-3a81,81,0,0,0-6.81-6.81l-3-26.71a99.43,99.43,0,0,0-24.3-10l-21,16.77a81.59,81.59,0,0,0-9.64,0l-21-16.78A99.14,99.14,0,0,0,77.91,41.43l-3,26.7a81,81,0,0,0-6.81,6.81l-26.71,3a99.43,99.43,0,0,0-10,24.3l16.77,21a81.59,81.59,0,0,0,0,9.64l-16.78,21a99.14,99.14,0,0,0,10.07,24.29l26.7,3a81,81,0,0,0,6.81,6.81l3,26.71a99.43,99.43,0,0,0,24.3,10l21-16.77a81.59,81.59,0,0,0,9.64,0l21,16.78a99.14,99.14,0,0,0,24.29-10.07l3-26.7a81,81,0,0,0,6.81-6.81l26.71-3a99.43,99.43,0,0,0,10-24.3l-16.77-21A81.59,81.59,0,0,0,207.86,123.18ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z" opacity="0.2"/><circle cx="128" cy="128" r="40" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M41.43,178.09A99.14,99.14,0,0,1,31.36,153.8l16.78-21a81.59,81.59,0,0,1,0-9.64l-16.77-21a99.43,99.43,0,0,1,10.05-24.3l26.71-3a81,81,0,0,1,6.81-6.81l3-26.7A99.14,99.14,0,0,1,102.2,31.36l21,16.78a81.59,81.59,0,0,1,9.64,0l21-16.77a99.43,99.43,0,0,1,24.3,10.05l3,26.71a81,81,0,0,1,6.81,6.81l26.7,3a99.14,99.14,0,0,1,10.07,24.29l-16.78,21a81.59,81.59,0,0,1,0,9.64l16.77,21a99.43,99.43,0,0,1-10,24.3l-26.71,3a81,81,0,0,1-6.81,6.81l-3,26.7a99.14,99.14,0,0,1-24.29,10.07l-21-16.78a81.59,81.59,0,0,1-9.64,0l-21,16.77a99.43,99.43,0,0,1-24.3-10l-3-26.71a81,81,0,0,1-6.81-6.81Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Account Settings</a>
+                                    </li>
+                                    <li class="nav-item m-1">
+                                        <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page"
+                                        href="#email-settings" aria-selected="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><polygon points="224 56 128 144 32 56 224 56" opacity="0.2"/><path d="M32,56H224a0,0,0,0,1,0,0V192a8,8,0,0,1-8,8H40a8,8,0,0,1-8-8V56A0,0,0,0,1,32,56Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><polyline points="224 56 128 144 32 56" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Email</a>
+                                    </li>
+                                    <li class="nav-item m-1">
+                                        <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page"
+                                        href="#labels" aria-selected="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M42.34,138.34A8,8,0,0,1,40,132.69V40h92.69a8,8,0,0,1,5.65,2.34l99.32,99.32a8,8,0,0,1,0,11.31L153,237.66a8,8,0,0,1-11.31,0Z" opacity="0.2"/><path d="M42.34,138.34A8,8,0,0,1,40,132.69V40h92.69a8,8,0,0,1,5.65,2.34l99.32,99.32a8,8,0,0,1,0,11.31L153,237.66a8,8,0,0,1-11.31,0Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><circle cx="84" cy="84" r="12"/></svg>
+                                        Labels</a>
+                                    </li>
+                                    <li class="nav-item m-1">
+                                        <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page"
+                                        href="#notification-settings" aria-selected="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><path d="M56,104a72,72,0,0,1,144,0c0,35.82,8.3,64.6,14.9,76A8,8,0,0,1,208,192H48a8,8,0,0,1-6.88-12C47.71,168.6,56,139.81,56,104Z" opacity="0.2"/><path d="M96,192a32,32,0,0,0,64,0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><path d="M56,104a72,72,0,0,1,144,0c0,35.82,8.3,64.6,14.9,76A8,8,0,0,1,208,192H48a8,8,0,0,1-6.88-12C47.71,168.6,56,139.81,56,104Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Notifications</a>
+                                    </li>
+                                    <li class="nav-item m-1">
+                                        <a class="nav-link" data-bs-toggle="tab" role="tab" aria-current="page"
+                                        href="#security" aria-selected="true">
+                                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256"><rect width="256" height="256" fill="none"/><rect x="40" y="88" width="176" height="128" rx="8" opacity="0.2"/><rect x="40" y="88" width="176" height="128" rx="8" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/><circle cx="128" cy="152" r="12"/><path d="M88,88V56a40,40,0,0,1,80,0V88" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="16"/></svg>
+                                        Security</a>
+                                    </li>
+                                </ul> -->
+                            </div>
+                        </div>
+                    </div>
+                    <div class="xl:col-span-9">
+                        <div class="box">
+                            <div class="box-body todo-tab !p-0"> 
+                                <div class="">
+                                    <div id="personal-info" class="!p-5" role="tabpanel">
+                                        <div>
+                                            <h6 class="font-medium mb-3">
+                                                Profile :
+                                            </h6>
+                                            <div class="grid grid-cols-12 gap-x-6 gap-y-4 mb-4">
+                                                <div class="xl:col-span-6">
+                                                    <label for="first-name" class="form-label">First Name</label>
+                                                    <input type="text" class="form-control" id="first-name" placeholder="First Name">
+                                                </div>
+                                                <div class="xl:col-span-6">
+                                                    <label for="last-name" class="form-label">Last Name</label>
+                                                    <input type="text" class="form-control" id="last-name" placeholder="Last Name">
+                                                </div>
+                                                <div class="xl:col-span-12">
+                                                    <label class="form-label">User Name</label>
+                                                    <div class="input-group mb-3">
+                                                        <span class="input-group-text" id="basic-addon3">user2413@gmail.com</span>
+                                                        <input type="text" class="form-control" id="basic-url" aria-describedby="basic-addon3">
+                                                    </div>
+                                                </div>  
+                                            </div>
+                                            <h6 class="font-medium mb-3">
+                                                Personal information :
+                                            </h6>
+                                            <div class="grid grid-cols-12 gap-x-6 gap-y-4">
+                                                <div class="xl:col-span-6">
+                                                    <label for="email-address" class="form-label">Email Address :</label>
+                                                    <input type="text" class="form-control" id="email-address" placeholder="xyz@gmail.com">
+                                                </div>
+                                                <div class="xl:col-span-6">
+                                                    <label for="phone-no" class="form-label">Phone No :</label>
+                                                    <input type="text" class="form-control" id="phone-no" placeholder="Enter Phone No">
+                                                </div>
+                                                <div class="xl:col-span-6">
+                                                    <label for="language" class="form-label">Language :</label>
+                                                    <select class="form-control" name="language" id="language" multiple>
+                                                    <option value="Choice 1" selected>English</option>
+                                                    <option value="Choice 2">French</option>
+                                                    <option value="Choice 3">Arabic</option>
+                                                    <option value="Choice 4">Hindi</option>
+                                                    </select>
+                                                </div>
+                                                <div class="xl:col-span-6">
+                                                    <label class="form-label">Country :</label>
+                                                    <select class="form-control" data-trigger name="country-select" id="country-select">
+                                                        <option value="Choice 1">Usa</option>
+                                                        <option value="Choice 2">Australia</option>
+                                                        <option value="Choice 3">Dubai</option>
+                                                    </select>
+                                                </div>
+                                                <div class="xl:col-span-12">
+                                                    <label for="bio" class="form-label">Bio :</label>
+                                                    <textarea class="form-control" id="bio" rows="5">Lorem ipsum dolor sit amet consectetur adipisicing elit. At sit impedit, officiis non minima saepe voluptates a magnam enim sequi porro veniam ea suscipit dolorum vel mollitia voluptate iste nemo!</textarea>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="account-settings" class="hidden !p-5" role="tabpanel">
+                                        <div class="grid grid-cols-12 gap-x-6 gap-y-3">
+                                            <div class="2xl:col-span-7">
+                                                <div class="box shadow-none mb-0 border">
+                                                    <div class="box-body">
+                                                        <div class="sm:flex block items-top mb-4 justify-between">
+                                                            <div class="w-75">
+                                                                <p class="text-[14px] mb-1 font-medium">Two Step Verification</p>
+                                                                <p class="text-[13px] text-textmuted mb-0">Two step verificatoin is very secured and restricts in happening faulty practices.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-primary on mb-0" id="two-step-verification">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="sm:flex block items-top mb-4 justify-between">
+                                                            <div class="mb-sm-0 mb-2 w-75">
+                                                                <p class="text-[14px] mb-2 font-medium">Authentication</p>
+                                                                <div class="mb-0 authentication-ti-btn-group">
+                                                                    <div class="ti-btn-group !p-0" role="group" aria-label="Basic radio toggle button group">
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio1" checked="">
+                                                                        <label class="ti-btn ti-btn-outline-light" for="btnradio1"><i class="ri-lock-unlock-line me-2 inline-block"></i>Pin</label>
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio2">
+                                                                        <label class="ti-btn ti-btn-outline-light" for="btnradio2"><i class="ri-lock-password-line me-2 inline-block"></i>Password</label>
+                                                                        <input type="radio" class="btn-check" name="btnradio" id="btnradio3">
+                                                                        <label class="ti-btn ti-btn-outline-light" for="btnradio3"><i class="ri-fingerprint-line me-2 inline-block"></i>Finger Print</label>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                            <div class="toggle toggle-primary on mb-0 ms-0 mt-sm-0 mt-2" id="authentication">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="sm:flex block items-top mb-4 justify-between">
+                                                            <div class="w-75">
+                                                                <p class="text-[14px] mb-1 font-medium">Recovery Mail</p>
+                                                                <p class="text-[13px] text-textmuted mb-0">Incase of forgetting password mails are sent to  heifo@gmail.com</p>
+                                                            </div>
+                                                            <div class="toggle toggle-primary on mb-0 ms-0 mt-sm-0 mt-2" id="recovery-mail">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="sm:flex block items-top mb-4 justify-between">
+                                                            <div>
+                                                                <p class="text-[14px] mb-1 font-medium">SMS Recovery</p>
+                                                                <p class="text-[13px] text-textmuted mb-0">SMS are sent to 9102312xx in case of recovery</p>
+                                                            </div>
+                                                            <div class="toggle toggle-primary on mb-0 ms-0 mt-sm-0 mt-2" id="sms-recovery">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="flex items-top justify-between">
+                                                            <div>
+                                                                <p class="text-[14px] mb-1 font-medium">Reset Password</p>
+                                                                <p class="text-[13px] text-textmuted">Password should be min of <b class="text-success">8 digits<sup>*</sup></b>,atleast <b class="text-success">One Capital letter<sup>*</sup></b> and <b class="text-success">One Special Character<sup>*</sup></b> included.</p>
+                                                                <div class="mb-2">
+                                                                    <label for="current-password" class="form-label">Current Password</label>
+                                                                    <input type="text" class="form-control" id="current-password" placeholder="Current Password">
+                                                                </div>
+                                                                <div class="mb-2">
+                                                                    <label for="new-password" class="form-label">New Password</label>
+                                                                    <input type="text" class="form-control" id="new-password" placeholder="New Password">
+                                                                </div>
+                                                                <div class="mb-0">
+                                                                    <label for="confirm-password" class="form-label">Confirm Password</label>
+                                                                    <input type="text" class="form-control" id="confirm-password" placeholder="Confirm Password">
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-5">
+                                                <div class="box shadow-none mb-0 border">
+                                                    <div class="box-header justify-between sm:flex block">
+                                                        <div class="box-title">Registered Devices</div>
+                                                        <div class="mt-sm-0 mt-2">
+                                                            <button class="ti-btn ti-btn-sm ti-btn-primary">Signout from all devices</button>
+                                                        </div>
+                                                    </div>
+                                                    <div class="box-body">
+                                                        <ul class="ti-list-group">
+                                                            <li class="ti-list-group-item">
+                                                                <div class="sm:flex block items-top">
+                                                                    <div class="leading-none mb-sm-0 mb-2"><i class="bi bi-phone me-3 text-[16px] align-middle text-textmuted"></i></div>
+                                                                    <div class="leading-none flex-grow-1">
+                                                                        <p class="mb-1">
+                                                                            <span class="font-medium">Mobile-LG-1023</span>
+                                                                        </p>
+                                                                        <p class="mb-0">
+                                                                            <span class="text-textmuted text-[13px]">Manchester, UK-Nov 30, 04:45PM</span>
+                                                                        </p>
+                                                                    </div>
+                                                                    <div class="ti-dropdown hs-dropdown mt-sm-0 mt-2">
+                                                                        <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="dropdown" aria-expanded="false">
+                                                                            <i class="fe fe-more-vertical"></i>
+                                                                        </a>
+                                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden">
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Action</a></li>
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Another action</a></li>
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Something else here</a></li>
+                                                                        </ul>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="ti-list-group-item">
+                                                                <div class="sm:flex block items-top">
+                                                                    <div class="leading-none mb-sm-0 mb-2"><i class="bi bi-laptop me-3 text-[16px] align-middle text-textmuted"></i></div>
+                                                                    <div class="leading-none flex-grow-1">
+                                                                        <p class="mb-1">
+                                                                            <span class="font-medium">Lenovo-1291203</span>
+                                                                        </p>
+                                                                        <p class="mb-0">
+                                                                            <span class="text-textmuted text-[13px]">England, UK-Aug 12, 12:25PM</span>
+                                                                        </p>
+                                                                    </div>
+                                                                    <div class="ti-dropdown hs-dropdown mt-sm-0 mt-2">
+                                                                        <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="dropdown" aria-expanded="false">
+                                                                            <i class="fe fe-more-vertical"></i>
+                                                                        </a>
+                                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden">
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Action</a></li>
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Another action</a></li>
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Something else here</a></li>
+                                                                        </ul>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="ti-list-group-item">
+                                                                <div class="sm:flex block items-top">
+                                                                    <div class="leading-none mb-sm-0 mb-2"><i class="bi bi-laptop me-3 text-[16px] align-middle text-textmuted"></i></div>
+                                                                    <div class="leading-none flex-grow-1">
+                                                                        <p class="mb-1">
+                                                                            <span class="font-medium">Macbook-Suzika</span>
+                                                                        </p>
+                                                                        <p class="mb-0">
+                                                                            <span class="text-textmuted text-[13px]">Brightoon, UK-Jul 18, 8:34AM</span>
+                                                                        </p>
+                                                                    </div>
+                                                                    <div class="ti-dropdown hs-dropdown mt-sm-0 mt-2">
+                                                                        <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="dropdown" aria-expanded="false">
+                                                                            <i class="fe fe-more-vertical"></i>
+                                                                        </a>
+                                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden">
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Action</a></li>
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Another action</a></li>
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Something else here</a></li>
+                                                                        </ul>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                            <li class="ti-list-group-item">
+                                                                <div class="sm:flex block items-top">
+                                                                    <div class="leading-none mb-sm-0 mb-2"><i class="bi bi-pc-display-horizontal me-3 text-[16px] align-middle text-textmuted"></i></div>
+                                                                    <div class="leading-none flex-grow-1">
+                                                                        <p class="mb-1">
+                                                                            <span class="font-medium">Apple-Desktop</span>
+                                                                        </p>
+                                                                        <p class="mb-0">
+                                                                            <span class="text-textmuted text-[13px]">Darlington, UK-Jan 14, 11:14AM</span>
+                                                                        </p>
+                                                                    </div>
+                                                                    <div class="ti-dropdown hs-dropdown mt-sm-0 mt-2">
+                                                                        <a href="javascript:void(0);" class="ti-btn ti-btn-icon ti-btn-sm ti-btn-light" data-bs-toggle="dropdown" aria-expanded="false">
+                                                                            <i class="fe fe-more-vertical"></i>
+                                                                        </a>
+                                                                        <ul class="ti-dropdown-menu hs-dropdown-menu hidden">
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Action</a></li>
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Another action</a></li>
+                                                                            <li><a class="ti-dropdown-item inline-flex" href="javascript:void(0);">Something else here</a></li>
+                                                                        </ul>
+                                                                    </div>
+                                                                </div>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div id="email-settings" class="hidden" role="tabpanel">
+                                        <ul class="ti-list-group ti-list-group-flush rounded">
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-2 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3 lg:col-span-3 md:col-span-3 sm:col-span-12">
+                                                        <span class="text-[14px] font-medium mb-0">Menu View :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="flexRadioDefault" id="flexRadioDefault1">
+                                                            <label class="form-check-label" for="flexRadioDefault1">
+                                                                Default View
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="flexRadioDefault" id="flexRadioDefault2" checked="">
+                                                            <label class="form-check-label" for="flexRadioDefault2">
+                                                                Advanced View
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="toggle toggle-danger on mb-0 float-sm-end" id="menu-view">
+                                                            <span></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-3 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3">
+                                                        <span class="text-[14px] font-medium mb-0">Language :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <label for="mail-language" class="form-label">Languages :</label>
+                                                        <select class="form-control" name="mail-language" id="mail-language" multiple>
+                                                        <option value="Choice 1" selected>English</option>
+                                                        <option value="Choice 2" selected>French</option>
+                                                        <option value="Choice 3">Arabic</option>
+                                                        <option value="Choice 4">Hindi</option>
+                                                        </select>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="toggle toggle-success mb-0 float-sm-end" id="mail-languages">
+                                                            <span></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-2 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3">
+                                                        <span class="text-[14px] font-medium mb-0">Images :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="images-open" id="images-open1">
+                                                            <label class="form-check-label" for="images-open1">
+                                                                Always Open Images
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="images-open" id="images-hide2" checked="">
+                                                            <label class="form-check-label" for="images-hide2">
+                                                                Ask For Permission
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="toggle toggle-success mb-0 float-sm-end" id="mails-images">
+                                                            <span></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-2 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3">
+                                                        <span class="text-[14px] font-medium mb-0">Keyboard Shortcuts :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="keyboard-enable" id="keyboard-enable1">
+                                                            <label class="form-check-label" for="keyboard-enable1">
+                                                                Keyboard Shortcuts Enable
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="keyboard-enable" id="keyboard-disable2" checked="">
+                                                            <label class="form-check-label" for="keyboard-disable2">
+                                                                Keyboard Shortcuts Disable
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="toggle toggle-success mb-0 float-sm-end" id="keyboard-shortcuts">
+                                                            <span></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-2 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3">
+                                                        <span class="text-[14px] font-medium mb-0">Notifications :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="checkbox" value="" id="desktop-notifications" checked="">
+                                                            <label class="form-check-label" for="desktop-notifications">
+                                                                Desktop Notifications
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="checkbox" value="" id="mobile-notifications">
+                                                            <label class="form-check-label" for="mobile-notifications">
+                                                                Mobile Notifications
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="float-sm-end">
+                                                            <a href="javascript:void(0)" class="ti-btn ti-btn-success-ghost ti-btn-sm">Learn-more</a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-3 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3">
+                                                        <span class="text-[14px] font-medium mb-0">Maximum Mails Per Page :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <select class="form-control" data-trigger name="mail-per-page" id="mail-per-page">
+                                                        <option value="Choice 1" selected>10</option>
+                                                        <option value="Choice 2">50</option>
+                                                        <option value="Choice 3">100</option>
+                                                        <option value="Choice 3">120</option>
+                                                        </select>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="toggle toggle-success mb-0 float-sm-end" id="mails-per-page">
+                                                            <span></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-2 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3">
+                                                        <span class="text-[14px] font-medium mb-0">Mail Composer :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="mail-composer" id="mail-composeron1">
+                                                            <label class="form-check-label" for="mail-composeron1">
+                                                                Mail Composer On
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="mail-composer" id="mail-composeroff2" checked="">
+                                                            <label class="form-check-label" for="mail-composeroff2">
+                                                                Mail Composer Off
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="toggle toggle-success mb-0 float-sm-end" id="mail-composer">
+                                                            <span></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-2 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3">
+                                                        <span class="text-[14px] font-medium mb-0">Auto Correct :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="auto-correct" id="auto-correcton1">
+                                                            <label class="form-check-label" for="auto-correcton1">
+                                                                Auto Correct On
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="radio" name="auto-correct" id="auto-correctoff2" checked="">
+                                                            <label class="form-check-label" for="auto-correctoff2">
+                                                                Auto Correct Off
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="toggle toggle-success mb-0 float-sm-end" id="auto-correct">
+                                                            <span></span>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-2 sm:flex items-center justify-between">
+                                                    <div class="xl:col-span-3">
+                                                        <span class="text-[14px] font-medium mb-0">Mail Send Action :</span>
+                                                    </div>
+                                                    <div class="xl:col-span-4">
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="checkbox" value="" id="on-keyboard" checked="">
+                                                            <label class="form-check-label" for="on-keyboard">
+                                                                On Keyboard Action
+                                                            </label>
+                                                        </div>
+                                                        <div class="form-check">
+                                                            <input class="checkbox" type="checkbox" value="" id="on-buttonclick">
+                                                            <label class="form-check-label" for="on-buttonclick">
+                                                                On Button Click
+                                                            </label>
+                                                        </div>
+                                                    </div>
+                                                    <div class="xl:col-span-5">
+                                                        <div class="float-sm-end">
+                                                            <a href="javascript:void(0)" class="ti-btn ti-btn-success-ghost ti-btn-sm">Learn-more</a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div id="labels" class="hidden !p-5" role="tabpanel">
+                                        <p class="text-[14px] font-medium mb-3">Mail Labels :</p>
+                                        <div class="grid grid-cols-12 gap-x-6 gap-y-2">
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-all-mails">All Mails</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-all-mails" checked=""> 
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-sent">Inbox</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-sent" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-sent2">Sent</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-sent2" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-drafts">Drafts</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-drafts" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-spam">Spam</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-spam" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-important">Important</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-important" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-trash">Trash</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-trash" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-archive">Archive</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-archive" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-starred">Starred</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-starred" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <p class="text-[14px] font-medium mb-3">Settings :</p>
+                                        <div class="grid grid-cols-12 gap-x-6 gap-y-2">
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-settings">Settings</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-settings" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>    
+                                        <p class="text-[14px] font-medium mb-3">Custom Labels :</p>
+                                        <div class="grid grid-cols-12 gap-x-6 gap-y-2">
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-mail">Mail</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-mail" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-home">Home</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-home" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-work">Work</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-work" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="2xl:col-span-3 xl:col-span-6 lg:col-span-4 md:col-span-4 sm:col-span-6 col-span-12">
+                                                <div class="box shadow-none">
+                                                    <div class="box-body flex items-center justify-between flex-wrap gap-2">
+                                                        <div class="flex items-center"> 
+                                                            <label class="form-check-label" for="label-friends">Wriends</label>
+                                                        </div> 
+                                                        <input type="checkbox" class="ti-switch ti-switch-sm relative inline-block w-11 h-6 cursor-pointer" id="label-friends" checked="">
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>    
+                                    </div>
+                                    <div id="notification-settings" class="hidden" role="tabpanel">
+                                        <ul class="ti-list-group ti-list-group-flush list-unstyled rounded">
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-5 gap-y-3">
+                                                    <div class="xl:col-span-5">
+                                                        <p class="text-[16px] mb-1 font-medium">Email Notifications</p>
+                                                        <p class="text-[13px] mb-0 text-textmuted">Email notifications are the notifications you will receeive when you are offline, you can customize them by enabling or disabling them.</p>
+                                                    </div>
+                                                    <div class="xl:col-span-7">
+                                                        <div class="flex items-top justify-between mt-sm-0 mt-3">
+                                                            <div class="mail-notification-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">Updates & Features</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Notifications about new updates and their features.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success on mb-0 float-sm-end" id="update-features">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="flex items-top justify-between mt-3">
+                                                            <div class="mail-notification-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">Early Access</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Users are selected for beta testing of new update,notifications relating or participate in any of paid product promotion.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success mb-0 float-sm-end" id="early-access">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="flex items-top justify-between mt-3">
+                                                            <div class="mail-notification-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">Email Shortcuts</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Shortcut notifications for email.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success on mb-0 float-sm-end" id="email-shortcut">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="flex items-top justify-between mt-3">
+                                                            <div class="mail-notification-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">New Mails</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Notifications related to new mails received.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success on mb-0 float-sm-end" id="new-mails">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="flex items-top justify-between mt-3">
+                                                            <div class="mail-notification-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">Mail Chat Messages</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Any of new messages are received will be updated through notifications.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success on mb-0 float-sm-end" id="mail-chat-messages">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-5 gap-y-3">
+                                                    <div class="xl:col-span-5">
+                                                        <p class="text-[16px] mb-1 font-medium">Push Notifications</p>
+                                                        <p class="text-[13px] mb-0 text-textmuted">Push notifications are recieved when you are online, you can customize them by enabling or disabling them.</p>
+                                                    </div>
+                                                    <div class="xl:col-span-7">
+                                                        <div class="flex items-top justify-between mt-sm-0 mt-3">
+                                                            <div class="mail-notification-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">New Mails</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Notifications related to new mails received.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success on mb-0 float-sm-end" id="push-new-mails">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="flex items-top justify-between mt-3">
+                                                            <div class="mail-notification-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">Mail Chat Messages</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Any of new messages are received will be updated through notifications.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success on mb-0 float-sm-end" id="push-mail-chat-messages">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="flex items-top justify-between mt-3">
+                                                            <div class="mail-notification-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">Mail Extensions</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Notifications related to the extensions received by new emails and thier propertied also been displayed.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success mb-0 float-sm-end" id="mail-extensions">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div id="security" class="hidden" role="tabpanel">
+                                        <ul class="ti-list-group ti-list-group-flush list-unstyled rounded">
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-5 gap-y-3">
+                                                    <div class="xl:col-span-4">
+                                                        <p class="text-[16px] mb-1 font-medium">Logging In</p>
+                                                        <p class="text-[13px] mb-0 text-textmuted">Security settings related to logging into our email account and taking down account if any mischevious action happended.</p>
+                                                    </div>
+                                                    <div class="xl:col-span-8">
+                                                        <div class="sm:flex block items-top justify-between mt-sm-0 mt-3">
+                                                            <div class="mail-security-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">Max Limit for login attempts</p>
+                                                                <p class="text-[13px] text-textmuted sm:mb-0 mb-2">Account will freeze for 24hrs while attempt to login with wrong credentials for selected number of times</p>
+                                                            </div>
+                                                            <div>
+                                                                <select class="form-control" data-trigger name="max-login-attempts" id="max-login-attempts">
+                                                                <option value="Choice 1" selected>3 Attempts</option>
+                                                                <option value="Choice 2">5 Attempts</option>
+                                                                <option value="Choice 3">10 Attempts</option>
+                                                                <option value="Choice 3">20 Attempts</option>
+                                                                </select>
+                                                            </div>
+                                                        </div>
+                                                        <div class="sm:flex block items-top justify-between mt-3">
+                                                            <div>
+                                                                <p class="text-[14px] mb-1 font-medium">Account Freeze time management</p>
+                                                                <p class="text-[13px] text-textmuted mb-sm-0 mb-2">You can change the time for the account freeze when attempts for </p>
+                                                            </div>
+                                                            <div>
+                                                                <select class="form-control" data-trigger name="account-freeze-time-format" id="account-freeze-time-format">
+                                                                <option value="Choice 1" selected>1 Day</option>
+                                                                <option value="Choice 2">1 Hour</option>
+                                                                <option value="Choice 3">1 Month</option>
+                                                                <option value="Choice 3">1 Year</option>
+                                                                </select>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-5 gap-y-3">
+                                                    <div class="xl:col-span-4">
+                                                        <p class="text-[16px] mb-1 font-medium">Password Requirements</p>
+                                                        <p class="text-[13px] mb-0 text-textmuted">Security settings related to password strength.</p>
+                                                    </div>
+                                                    <div class="xl:col-span-8">
+                                                        <div class="sm:flex block items-top justify-between mt-sm-0 mt-3 gap-3">
+                                                            <div class="mail-security-settings">
+                                                                <p class="text-[14px] mb-1 font-medium">Minimum number of characters in the password</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">There should be a minimum number of characters for a password to be validated that shouls be set here.</p>
+                                                            </div>
+                                                            <div>
+                                                                <input type="text" class="form-control" value="8">
+                                                            </div>
+                                                        </div>
+                                                        <div class="sm:flex block items-top justify-between mt-3">
+                                                            <div>
+                                                                <p class="text-[14px] mb-1 font-medium">Contain A Number</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Password should contain a number.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success on mb-0 float-sm-end" id="password-number">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="sm:flex block items-top justify-between mt-3">
+                                                            <div>
+                                                                <p class="text-[14px] mb-1 font-medium">Contain A Special Character</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Password should contain a special Character.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success on mb-0 float-sm-end" id="password-special-character">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="sm:flex block items-top justify-between mt-3">
+                                                            <div>
+                                                                <p class="text-[14px] mb-1 font-medium">Atleast One Capital Letter</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Password should contain atleast one capital letter.</p>
+                                                            </div>
+                                                            <div class="toggle toggle-success mb-0 float-sm-end" id="password-capital">
+                                                                <span></span>
+                                                            </div>
+                                                        </div>
+                                                        <div class="sm:flex block items-top justify-between mt-3">
+                                                            <div>
+                                                                <p class="text-[14px] mb-1 font-medium">Maximum Password Length</p>
+                                                                <p class="text-[13px] mb-0 text-textmuted">Maximum password lenth should be selected here.</p>
+                                                            </div>
+                                                            <div>
+                                                                <input type="text" class="form-control" value="16">
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                            <li class="ti-list-group-item">
+                                                <div class="grid grid-cols-12 gap-x-6 gap-y-3">
+                                                    <div class="xl:col-span-4">
+                                                        <p class="text-[16px] mb-1 font-medium">Unknown Chats</p>
+                                                        <p class="text-[13px] mb-0 text-textmuted">Security settings related to unknown chats.</p>
+                                                    </div>
+                                                    <div class="xl:col-span-8">
+                                                        <div class="ti-btn-group sm:float-end !p-0" role="group" aria-label="Basic radio toggle button group">
+                                                            <input type="radio" class="btn-check" name="ti-btnunknownchats" id="unknown-chats-show" checked="">
+                                                            <label class="ti-btn ti-btn-outline-light" for="unknown-chats-show">Show</label>
+                                                            <input type="radio" class="btn-check" name="ti-btnunknownchats" id="unknown-chats-hide">
+                                                            <label class="ti-btn ti-btn-outline-light" for="unknown-chats-hide">Hide</label>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </li>
+                                        </ul>    
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="box-footer">
+                                <div class="float-end">
+                                    <button class="ti-btn ti-btn-light m-1">
+                                        Restore Defaults
+                                    </button>
+                                    <button class="ti-btn ti-btn-primary m-1">
+                                        Save Changes
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!--End::row-1 -->
+
+            </div>
+        </div>
+        <!-- End::app-content -->
+
+        
+       @SPK@include("partials/footer.html")
+        @SPK@include("partials/responsive-search-modal.html")
+
+    </div>
+
+   @SPK@include("partials/commonjs.html")
+
+    @SPK@include("partials/custom_switcherjs.html")
+
+    <!-- Mail Settings -->
+    <script src="../assets/js/mail-settings.js"></script>
+
+    <!-- Custom JS -->
+    <script src="../assets/js/custom.js"></script>  
+
+</body>
+
+</html>
